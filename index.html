@@ -105,6 +105,18 @@ html.l-en .L{display:none}html.l-en .L[data-lang=en]{display:block}
 .stats img{width:100%;border-radius:10px;border:1px solid var(--line)}
 .stats figcaption{font-size:14.5px;margin-top:8px}
 .feat+h3{margin-top:28px}
+.contact .ci{color:inherit;margin:0;white-space:nowrap}
+.ai h3{margin-bottom:10px}
+.galbar{gap:12px}
+.galbar>div{display:flex;gap:8px;flex:none}
+nav .wrap{flex-wrap:nowrap;gap:8px 16px}
+nav b{margin-right:0;flex:none}
+nav .links{display:flex;gap:16px;min-width:0;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav .links.fade{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+nav .links::-webkit-scrollbar{display:none}
+nav .links a{white-space:nowrap;flex:none}
+nav .sw{flex:none;margin-left:0}
+@media(max-width:760px){nav .wrap{flex-wrap:wrap}nav .sw{margin-left:auto}nav .links{order:3;flex:1 1 100%;margin-left:0}}
 .steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 @media(min-width:861px){.cols .ai{align-self:start;position:sticky;top:84px}}
 .tile.sq,.hero.sq{background:#1e0f3e}
@@ -116,12 +128,12 @@ html.l-en .L{display:none}html.l-en .L[data-lang=en]{display:block}
 </head>
 <body>
 <div class="L" data-lang="en" lang="en">
-<nav><div class="wrap"><b>Stanislav</b><a href="#en-ecstasy">ECSTASY</a><a href="#en-doctor">Zomboid Doctor</a><a href="#en-mage">Mage Wars</a><a href="#en-flower">My Little Flower</a><a href="#en-storms">50 Storms</a><a href="#en-doner">Döner Nacht</a><a href="#en-proof">Proof</a><a href="#en-contact">Contact</a><div class="sw" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="true">EN</button><button type="button" data-set="de" aria-pressed="false">DE</button><button type="button" data-set="ru" aria-pressed="false">RU</button></div></div></nav>
+<nav><div class="wrap"><b>Stanislav</b><span class="links"><a href="#en-ecstasy">ECSTASY</a><a href="#en-doctor">Zomboid Doctor</a><a href="#en-mage">Mage Wars</a><a href="#en-flower">My Little Flower</a><a href="#en-storms">50 Storms</a><a href="#en-doner">Döner Nacht</a><a href="#en-proof">Proof</a><a href="#en-contact">Contact</a></span><div class="sw" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="true">EN</button><button type="button" data-set="de" aria-pressed="false">DE</button><button type="button" data-set="ru" aria-pressed="false">RU</button></div></div></nav>
 
 <header class="band"><div class="wrap">
 <h1>Six games and services built with AI, from idea to release</h1>
 <p class="lead">My name is Stanislav. I am a producer and game designer who builds products with AI models doing the hands-on work. I set the task, write the rules for the models and accept every step against tests and audits. I decide what ships. October to December 2026: two live web services, three Roblox games and a mobile game on Google Play.</p>
-<p class="contact"><span>Phone</span><a href="tel:+4917683083831">+49 176 83083831</a> <span>Email</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></p>
+<p class="contact"><span class="ci"><span>Phone</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Email</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p>
 <div class="mosaic">
 <a class="tile" href="#en-ecstasy"><img src="img/ec-card-isle.jpg" alt="ECSTASY cover for The Isle Evrima"><span>ECSTASY<small>Platform for The Isle servers</small></span></a>
 <a class="tile" href="#en-doctor"><img src="img/pz-card.jpg" alt="Cover of the Project Zomboid service"><span>Zomboid Doctor<small>Mod update guard</small></span></a>
@@ -462,15 +474,15 @@ html.l-en .L{display:none}html.l-en .L[data-lang=en]{display:block}
 </tbody></table></div>
 </div></section>
 
-<footer id="en-contact" class="band"><div class="wrap"><h2>Contact</h2><p class="lead">Open to work as a producer, game designer or AI game developer. Write or call.</p><p class="contact"><span>Phone</span><a href="tel:+4917683083831">+49 176 83083831</a> <span>Email</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></p><p class="note">Stanislav · portfolio, December 2026 · all projects built from scratch by a human and AI together</p></div></footer>
+<footer id="en-contact" class="band"><div class="wrap"><h2>Contact</h2><p class="lead">Open to work as a producer, game designer or AI game developer. Write or call.</p><p class="contact"><span class="ci"><span>Phone</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Email</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Stanislav · portfolio, December 2026 · all projects built from scratch by a human and AI together</p></div></footer>
 </div>
 <div class="L" data-lang="de" lang="de">
-<nav><div class="wrap"><b>Stanislav</b><a href="#de-ecstasy">ECSTASY</a><a href="#de-doctor">Zomboid Doctor</a><a href="#de-mage">Mage Wars</a><a href="#de-flower">My Little Flower</a><a href="#de-storms">50 Storms</a><a href="#de-doner">Döner Nacht</a><a href="#de-proof">Nachweise</a><a href="#de-contact">Kontakt</a><div class="sw" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="de" aria-pressed="true">DE</button><button type="button" data-set="ru" aria-pressed="false">RU</button></div></div></nav>
+<nav><div class="wrap"><b>Stanislav</b><span class="links"><a href="#de-ecstasy">ECSTASY</a><a href="#de-doctor">Zomboid Doctor</a><a href="#de-mage">Mage Wars</a><a href="#de-flower">My Little Flower</a><a href="#de-storms">50 Storms</a><a href="#de-doner">Döner Nacht</a><a href="#de-proof">Nachweise</a><a href="#de-contact">Kontakt</a></span><div class="sw" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="de" aria-pressed="true">DE</button><button type="button" data-set="ru" aria-pressed="false">RU</button></div></div></nav>
 
 <header class="band"><div class="wrap">
 <h1>Sechs Spiele und Dienste, mit KI gebaut, von der Idee bis zum Release</h1>
 <p class="lead">Ich heiße Stanislav. Ich bin Producer und Game Designer und baue Produkte, bei denen KI-Modelle die Handarbeit machen. Ich stelle die Aufgabe, schreibe die Regeln für die Modelle und nehme jeden Schritt anhand von Tests und Audits ab. Was veröffentlicht wird, entscheide ich. Oktober bis Dezember 2026: zwei laufende Webdienste, drei Roblox-Spiele und ein Mobilspiel bei Google Play.</p>
-<p class="contact"><span>Telefon</span><a href="tel:+4917683083831">+49 176 83083831</a> <span>E-Mail</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></p>
+<p class="contact"><span class="ci"><span>Telefon</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>E-Mail</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p>
 <div class="mosaic">
 <a class="tile" href="#de-ecstasy"><img src="img/ec-card-isle.jpg" alt="ECSTASY-Cover für The Isle Evrima"><span>ECSTASY<small>Plattform für The-Isle-Server</small></span></a>
 <a class="tile" href="#de-doctor"><img src="img/pz-card.jpg" alt="Cover des Dienstes für Project Zomboid"><span>Zomboid Doctor<small>Wächter für Mod-Updates</small></span></a>
@@ -811,15 +823,15 @@ html.l-en .L{display:none}html.l-en .L[data-lang=en]{display:block}
 </tbody></table></div>
 </div></section>
 
-<footer id="de-contact" class="band"><div class="wrap"><h2>Kontakt</h2><p class="lead">Offen für Arbeit als Producer, Game Designer oder KI-Spieleentwickler. Schreiben Sie mir oder rufen Sie an.</p><p class="contact"><span>Telefon</span><a href="tel:+4917683083831">+49 176 83083831</a> <span>E-Mail</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></p><p class="note">Stanislav · Portfolio, Dezember 2026 · alle Projekte von Grund auf im Zusammenspiel von Mensch und KI entstanden</p></div></footer>
+<footer id="de-contact" class="band"><div class="wrap"><h2>Kontakt</h2><p class="lead">Offen für Arbeit als Producer, Game Designer oder KI-Spieleentwickler. Schreiben Sie mir oder rufen Sie an.</p><p class="contact"><span class="ci"><span>Telefon</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>E-Mail</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Stanislav · Portfolio, Dezember 2026 · alle Projekte von Grund auf im Zusammenspiel von Mensch und KI entstanden</p></div></footer>
 </div>
 <div class="L" data-lang="ru" lang="ru">
-<nav><div class="wrap"><b>Станислав</b><a href="#ru-ecstasy">ECSTASY</a><a href="#ru-doctor">Zomboid Doctor</a><a href="#ru-mage">Mage Wars</a><a href="#ru-flower">My Little Flower</a><a href="#ru-storms">50 Storms</a><a href="#ru-doner">Döner Nacht</a><a href="#ru-proof">Доказательства</a><a href="#ru-contact">Контакты</a><div class="sw" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="de" aria-pressed="false">DE</button><button type="button" data-set="ru" aria-pressed="true">RU</button></div></div></nav>
+<nav><div class="wrap"><b>Станислав</b><span class="links"><a href="#ru-ecstasy">ECSTASY</a><a href="#ru-doctor">Zomboid Doctor</a><a href="#ru-mage">Mage Wars</a><a href="#ru-flower">My Little Flower</a><a href="#ru-storms">50 Storms</a><a href="#ru-doner">Döner Nacht</a><a href="#ru-proof">Доказательства</a><a href="#ru-contact">Контакты</a></span><div class="sw" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="de" aria-pressed="false">DE</button><button type="button" data-set="ru" aria-pressed="true">RU</button></div></div></nav>
 
 <header class="band"><div class="wrap">
 <h1>Шесть игр и сервисов, собранных с ИИ от идеи до релиза</h1>
 <p class="lead">Меня зовут Станислав. Я продюсер и геймдизайнер, который строит продукты руками нейросетей. Ставлю задачу, пишу правила для моделей, принимаю каждый шаг по тестам и аудитам. Сам решаю, что уходит в релиз. Октябрь — декабрь 2026: два живых веб-сервиса, три игры на Roblox и мобильная игра в Google Play.</p>
-<p class="contact"><span>Телефон</span><a href="tel:+4917683083831">+49 176 83083831</a> <span>Почта</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></p>
+<p class="contact"><span class="ci"><span>Телефон</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Почта</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p>
 <div class="mosaic">
 <a class="tile" href="#ru-ecstasy"><img src="img/ec-card-isle.jpg" alt="Обложка ECSTASY для The Isle Evrima"><span>ECSTASY<small>Платформа для серверов The Isle</small></span></a>
 <a class="tile" href="#ru-doctor"><img src="img/pz-card.jpg" alt="Обложка сервиса для Project Zomboid"><span>Zomboid Doctor<small>Страж обновлений модов</small></span></a>
@@ -1160,7 +1172,7 @@ html.l-en .L{display:none}html.l-en .L[data-lang=en]{display:block}
 </tbody></table></div>
 </div></section>
 
-<footer id="ru-contact" class="band"><div class="wrap"><h2>Контакты</h2><p class="lead">Открыт к работе продюсером, геймдизайнером или AI-разработчиком игр. Пишите или звоните.</p><p class="contact"><span>Телефон</span><a href="tel:+4917683083831">+49 176 83083831</a> <span>Почта</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></p><p class="note">Станислав · портфолио, декабрь 2026 · все проекты созданы с нуля в связке человек + ИИ</p></div></footer>
+<footer id="ru-contact" class="band"><div class="wrap"><h2>Контакты</h2><p class="lead">Открыт к работе продюсером, геймдизайнером или AI-разработчиком игр. Пишите или звоните.</p><p class="contact"><span class="ci"><span>Телефон</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Почта</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Станислав · портфолио, декабрь 2026 · все проекты созданы с нуля в связке человек + ИИ</p></div></footer>
 </div>
 <script>
 {
@@ -1172,12 +1184,15 @@ html.l-en .L{display:none}html.l-en .L[data-lang=en]{display:block}
     document.title = {en: 'Stanislav Portfolio', de: 'Portfolio Stanislav', ru: 'Портфолио Станислава'}[l];
     if (save) { try { localStorage.setItem('pf-lang', l); } catch (e) {} }
   };
+  const fade = () => { for (const n of document.querySelectorAll('nav .links')) n.classList.toggle('fade', n.scrollLeft + n.clientWidth < n.scrollWidth - 2); };
+  for (const n of document.querySelectorAll('nav .links')) n.addEventListener('scroll', fade, {passive: true});
+  addEventListener('resize', fade);
   const fromHash = () => { const h = location.hash.slice(1, 3); return langs.includes(h) ? h : null; };
   let start = fromHash();
   if (!start) { try { start = localStorage.getItem('pf-lang'); } catch (e) {} }
-  apply(start || 'en', false);
-  addEventListener('hashchange', () => { const h = fromHash(); if (h) apply(h, true); });
-  for (const b of document.querySelectorAll('.sw button')) b.addEventListener('click', () => { apply(b.dataset.set, true); history.replaceState(null, '', '#' + b.dataset.set); scrollTo(0, 0); });
+  apply(start || 'en', false); fade();
+  addEventListener('hashchange', () => { const h = fromHash(); if (h) { apply(h, true); fade(); } });
+  for (const b of document.querySelectorAll('.sw button')) b.addEventListener('click', () => { apply(b.dataset.set, true); fade(); history.replaceState(null, '', '#' + b.dataset.set); scrollTo(0, 0); });
   for (const g of document.querySelectorAll('.gal')) {
     const s = g.querySelector('.strip');
     const go = d => s.scrollBy({left: d * s.clientWidth * 0.8, behavior: 'smooth'});
