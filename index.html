@@ -3,7 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stanislav Portfolio</title>
+<title>Stanislav, Technical Producer for Games and Game Services</title>
+<meta name="description" content="Portfolio: two live web services and four games built with AI agents in Oct–Dec 2026. Case studies, numbers and proof in EN, DE and RU.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alowalow1.github.io/portfolio/">
+<meta property="og:title" content="Stanislav, Technical Producer for Games and Game Services">
+<meta property="og:description" content="Portfolio: two live web services and four games built with AI agents in Oct–Dec 2026. Case studies, numbers and proof in EN, DE and RU.">
+<meta property="og:image" content="https://alowalow1.github.io/portfolio/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -105,6 +114,18 @@ html.l-en .L{display:none}html.l-en .L[data-lang=en]{display:block}
 .stats img{width:100%;border-radius:10px;border:1px solid var(--line)}
 .stats figcaption{font-size:14.5px;margin-top:8px}
 .feat+h3{margin-top:28px}
+.role{font-size:13.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 12px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 4px}
+.cta a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 18px;border:1px solid var(--line);border-radius:99px}
+.cta a:hover{border-color:var(--ink)}
+.cta a.pri{background:var(--red);border-color:var(--red);color:#fff}
+.cta a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.demo{margin-top:34px;padding:24px;border:1px solid var(--line);border-radius:10px;background:var(--panel);scroll-margin-top:80px}
+.demo h3{margin:0 0 10px}
+.demo p{max-width:860px}
+.demo pre{overflow-x:auto;font-size:12.5px;line-height:1.6;padding:16px 18px;border-radius:8px;background:#07080a;color:#d8dde3;margin:18px 0 10px}
+section[id],footer[id]{scroll-margin-top:64px}
+@media(max-width:600px){.demo{padding:16px}.demo pre{font-size:11px;padding:12px}}
 .contact .ci{color:inherit;margin:0;white-space:nowrap}
 .ai h3{margin-bottom:10px}
 .galbar{gap:12px}
@@ -128,52 +149,77 @@ nav .sw{flex:none;margin-left:0}
 </head>
 <body>
 <div class="L" data-lang="en" lang="en">
-<nav><div class="wrap"><b>Stanislav</b><span class="links"><a href="#en-ecstasy">ECSTASY</a><a href="#en-doctor">Zomboid Doctor</a><a href="#en-mage">Mage Wars</a><a href="#en-flower">My Little Flower</a><a href="#en-storms">50 Storms</a><a href="#en-doner">Döner Nacht</a><a href="#en-proof">Proof</a><a href="#en-contact">Contact</a></span><div class="sw" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="true">EN</button><button type="button" data-set="de" aria-pressed="false">DE</button><button type="button" data-set="ru" aria-pressed="false">RU</button></div></div></nav>
+<nav><div class="wrap"><b>Stanislav</b><span class="links"><a href="#en-doctor">Zomboid Doctor</a><a href="#en-ecstasy">ECSTASY</a><a href="#en-mage">Mage Wars</a><a href="#en-flower">My Little Flower</a><a href="#en-storms">50 Storms</a><a href="#en-doner">Döner Nacht</a><a href="#en-proof">Proof</a><a href="#en-contact">Contact</a></span><div class="sw" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="true">EN</button><button type="button" data-set="de" aria-pressed="false">DE</button><button type="button" data-set="ru" aria-pressed="false">RU</button></div></div></nav>
 
 <header class="band"><div class="wrap">
-<h1>Six games and services built with AI, from idea to release</h1>
-<p class="lead">My name is Stanislav. I am a producer and game designer who builds products with AI models doing the hands-on work. I set the task, write the rules for the models and accept every step against tests and audits. I decide what ships. October to December 2026: two live web services, three Roblox games and a mobile game on Google Play.</p>
+<p class="role">Portfolio · December 2026</p>
+<h1>Stanislav, technical producer for games and game services</h1>
+<p class="lead">I design game systems, set the acceptance criteria and decide what ships. Code, 3D models and copy are written by AI agents under my rules. One example: for Project Zomboid servers I built a service that tests a mod update on a separate stand before the server restarts. October to December 2026: two live services, two Roblox games, the first act of a third and a game on Google Play.</p>
+<p class="cta"><a href="#en-bench" class="pri">Zomboid Doctor diagnosis benchmark</a><a href="#en-mage">How combat works in Mage Wars</a><a href="#en-contact">Get in touch</a></p>
 <p class="contact"><span class="ci"><span>Phone</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Email</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p>
 <div class="mosaic">
-<a class="tile" href="#en-ecstasy"><img src="img/ec-card-isle.jpg" alt="ECSTASY cover for The Isle Evrima"><span>ECSTASY<small>Platform for The Isle servers</small></span></a>
-<a class="tile" href="#en-doctor"><img src="img/pz-card.jpg" alt="Cover of the Project Zomboid service"><span>Zomboid Doctor<small>Mod update guard</small></span></a>
-<a class="tile" href="#en-mage"><img src="img/mw-cover.jpg" alt="Mage Wars: Ascension cover"><span>Mage Wars: Ascension<small>PvP mage arena, Roblox</small></span></a>
-<a class="tile" href="#en-flower"><img src="img/mlf-talk.jpg" alt="Talking sunflower from My Little Flower"><span>My Little Flower<small>Caring for a living flower, Roblox</small></span></a>
-<a class="tile" href="#en-storms"><img src="img/st-thumb1.jpg" alt="A crew on the lighthouse facing a monster, 50 Storms"><span>50 Storms<small>Co-op lighthouse survival, Roblox</small></span></a>
-<a class="tile sq" href="#en-doner"><img src="img/dn-icon.jpg" alt="Döner Nacht app icon from Google Play"><span>Döner Nacht<small>Mobile game, Android</small></span></a>
+<a class="tile" href="#en-doctor"><img src="img/pz-card.jpg" alt="Cover of the Project Zomboid service"><span>Zomboid Doctor<small>Live service since 1 December</small></span></a>
+<a class="tile" href="#en-ecstasy"><img src="img/ec-card-isle.jpg" alt="ECSTASY cover for The Isle Evrima"><span>ECSTASY<small>Live service since 20 October</small></span></a>
+<a class="tile" href="#en-mage"><img src="img/mw-cover.jpg" alt="Mage Wars: Ascension cover"><span>Mage Wars: Ascension<small>Released on Roblox, 19 November</small></span></a>
+<a class="tile" href="#en-flower"><img src="img/mlf-talk.jpg" alt="Talking sunflower from My Little Flower"><span>My Little Flower<small>Published on Roblox, version 537</small></span></a>
+<a class="tile" href="#en-storms"><img src="img/st-thumb1.jpg" alt="A crew on the lighthouse facing a monster, 50 Storms"><span>50 Storms<small>Roblox: first act playable</small></span></a>
+<a class="tile sq" href="#en-doner"><img src="img/dn-icon.jpg" alt="Döner Nacht app icon from Google Play"><span>Döner Nacht<small>Google Play, version 1.3</small></span></a>
 </div>
 <div class="figs">
 <div><strong>370k+</strong>lines of code in four projects, translation dictionaries excluded</div>
 <div><strong>570+</strong>git commits in 6 weeks</div>
 <div><strong>≈1,200</strong>automated tests in the two web services</div>
-<div><strong>4</strong>games published: Roblox and Google Play</div>
+<div><strong>3 + 1</strong>games published, the fourth has a playable first act</div>
 <div><strong>5</strong>pipelines of my own on the Claude API</div>
 <div><strong>6+</strong>AI tools working as one chain</div>
 </div>
 </div></header>
 
-<section class="band method"><div class="wrap">
-<h2>How I direct AI</h2>
-<p class="lead">The model writes the code, the 3D models and the copy, but decisions, acceptance and responsibility stay with me. The process is the same in all six projects, and its traces are in the repositories.</p>
-<div class="steps">
-<div><h3>Project contract</h3><p>The game projects carry a <code>CLAUDE.md</code> and an <code>AGENTS.md</code>: current state, architecture and my standing rules. For example: “never publish, only save”, “keys only in environment variables”, “log every decision in the register”.</p></div>
-<div><h3>Cross-review</h3><p>Code written by Claude is reviewed by Codex under my brief: read only, no edits, do not open secrets. Every finding needs a code line and a concrete scenario. Fixes land as a separate commit that cites the review.</p></div>
-<div><h3>Sceptic pass</h3><p>What one model finds, a second one tries to refute. In the My Little Flower market audit, 30 of 37 findings were confirmed, and only those went into work.</p></div>
-<div><h3>Decision register and audits</h3><p>Every finding and every decision of mine gets a number. The Mage Wars quality register has grown to 450+ entries, and 8 themed audits ran before release. In the ECSTASY code, 626 comments cite a decision of mine with its date.</p></div>
-<div><h3>Checks in the real environment</h3><p>Automated tests, benchmarks, runs in Roblox Studio over MCP, a mod check on a server with no player. Before a large change a backup is made, and the journal records separately what was verified and what was not yet.</p></div>
-<div><h3>A budget in dollars</h3><p>My Claude API scripts do not start a task unless there is money left for its review. The five My Little Flower pipelines cost $84.21. Of that, 19 development tasks produced 10,470 lines of code for $40.68.</p></div>
+<section id="en-doctor" class="band proj"><div class="wrap">
+<div class="head"><div>
+<h2>Zomboid Doctor: a mod update guard for Project Zomboid</h2>
+<p class="kicker">Live service · zomboid.ecstasyevrima.com · 1–3 December 2026</p>
+<p>After a mod updates on Steam, a Project Zomboid server often fails to start. The service runs a copy of the customer’s server on its own stand with the new mod versions and tells the owner on Discord: “safe to restart” or “this will break, mod X is at fault, here is the line and the fix”.</p>
+<ul class="tags"><li>Node.js 24 + TypeScript</li><li>Steam Web API</li><li>SteamCMD</li><li>Discord webhooks</li><li>Stripe</li><li>Pterodactyl / Pelican</li><li>PowerShell + Bash</li></ul>
+<div class="facts">
+<div><strong>30/30</strong>breakage scenarios: right cause first, no innocent mod blamed</div>
+<div><strong>9 of 17</strong>logs where “blame the last mod” would be wrong</div>
+<div><strong>612</strong>tests pass in 30 seconds</div>
+<div><strong>143</strong>findings from two reviews closed</div>
+<div><strong>0</strong>third-party libraries at runtime</div>
+<div><strong>≈40k</strong>lines of code, 16k of them tests</div>
+</div></div>
+<div class="hero"><img src="img/pz-home.jpg" alt="Current Zomboid Doctor home page"></div></div>
+<div class="cols"><div>
+<h3>Implementation highlights</h3>
+<ul class="feat">
+<li><b>Free log and config check</b><span>a parser for logs, ini and mod files tells 72 kinds of problems apart and shows the corrected lines right in the report.</span></li>
+<li><b>Malicious Lua scanner</b><span>8 kinds of suspicious code in mods: encoded inserts, a hard-coded foreign admin, network access.</span></li>
+<li><b>A stand copy of the server</b><span>separate ports, no passwords, a fresh world; runs to <code>SERVER STARTED</code> or to an error, then cleans up. The stand runs under a separate Windows user with no access to other folders.</span></li>
+<li><b>Culprit bisection and rollback</b><span>the breaking mod is found by halving, in at most log2(N) runs; then a return to the last working version.</span></li>
+<li><b>A sweep of popular mods</b><span>up to 600 of the most-subscribed Workshop mods are tested one at a time. One proven break warns every connected server.</span></li>
+<li><b>Priority queue</b><span>6 ranks, task ageing and deadlines.</span></li>
+<li><b>Pre-release branch check</b><span>the owner learns about a break before the stable build ships.</span></li>
+<li><b>Restart through the panel</b><span>Pterodactyl and Pelican: warnings to players 10, 5 and 1 minute ahead, then a restart that saves the world.</span></li>
+<li><b>Abuse protection</b><span>hand-written protection against SSRF and DNS rebinding, customer secrets sealed with AES-256-GCM, input limits, request budgets for Steam and Discord.</span></li>
+<li><b>Payments in own code</b><span>Stripe signature checks, idempotent webhooks, refunds and disputes are written with no third-party libraries. There is a cabinet for hosters.</span></li>
+</ul>
 </div>
-<div class="scroll"><table class="stack">
-<thead><tr><th>Tool</th><th>What I use it for</th></tr></thead>
-<tbody>
-<tr><td data-l="Tool"><b>Claude Code</b></td><td data-l="What I use it for">Main development: web, backend, Luau, mods in Lua and C++, installers; a custom skill and parallel worktree branches</td></tr>
-<tr><td data-l="Tool"><b>Codex / GPT</b></td><td data-l="What I use it for">Independent review, optimisation, a work journal (<code>GPT.md</code>), covers and art from my briefs</td></tr>
-<tr><td data-l="Tool"><b>Claude API</b></td><td data-l="What I use it for">Five Python pipelines of my own: Batch API, JSON-schema output, prompt caching, a budget cap</td></tr>
-<tr><td data-l="Tool"><b>Claude Agent SDK</b></td><td data-l="What I use it for">A script that runs audits and tasks from files with a dollar limit: 23 task files, 22 run logs</td></tr>
-<tr><td data-l="Tool"><b>Meshy AI</b></td><td data-l="What I use it for">3D models of heroes, creatures and bosses: batch generation over the API, rigs and animations</td></tr>
-<tr><td data-l="Tool"><b>Blender + Roblox Studio MCP</b></td><td data-l="What I use it for">Building, rigging and checking models; tests and scenes right in Studio; uploads through Open Cloud</td></tr>
-<tr><td data-l="Tool"><b>Image, video and music generation</b></td><td data-l="What I use it for">Covers, icons, banners, 13 ad videos for TikTok, a song for the trailer</td></tr>
-</tbody></table></div>
+<div class="ai"><h3>How AI was used</h3>
+<p>The service was built in three days with Claude Code and Codex together: 45 commits are authored as Claude, and all 100 carry its co-author line. I write Codex a brief for an independent review: read only, do not open secrets, do not touch production, a code line and a scenario for every finding.</p>
+<p>The 1 December review produced 51 confirmed findings, and a separate abuse review another 92; all are closed. The comparison with a competitor was run on four real logs.</p>
+<ul class="proof"><li>git: 100 commits, 45 of them authored as Claude</li><li><code>docs/review-2026-12-01.md</code>, <code>docs/abuse-2026-12-01.md</code></li><li><code>docs/review-task-codex-2026-12-02.md</code>: rules for the reviewer</li><li><code>bench/</code>: a reproducible benchmark</li><li><code>docs/compare-supercraft-2026-12-01.md</code></li></ul></div></div>
+<div class="demo" id="en-bench"><h3>Diagnosis benchmark: 30 breakage scenarios</h3><p>It holds 30 typical ways a Project Zomboid server breaks: config mistakes, removed and banned Workshop mods, load order, mod conflicts, out of memory, a port in use, a full disk, a JVM crash. Each comes with the files an owner has (the ini, the Workshop answer, mod.info, the log) and the answer a person who knows the game would give. A scenario counts only if the service names that cause first and blames no innocent mod.<br><br><b>One case in detail.</b> The server crashes for lack of memory, and the last mod in the log is Common Sense. The rule “the last loaded mod is to blame” would send the owner to remove an innocent mod. The service sees <code>OutOfMemoryError</code> in the log and advises giving the server more memory and leaving the mods alone.</p><pre>$ npm run bench
+PASS  mods-comma               expected LOG_MODS_NOT_LOADED   got LOG_MODS_NOT_LOADED
+PASS  item-banned              expected WORKSHOP_BANNED       got WORKSHOP_BANNED
+PASS  load-order               expected LOAD_ORDER            got LOAD_ORDER
+PASS  incompatible-pair        expected MOD_CONFLICT          got MOD_CONFLICT
+PASS  out-of-memory            expected LOG_OUT_OF_MEMORY     got LOG_OUT_OF_MEMORY     naive: BB_CommonSense
+PASS  port-in-use              expected LOG_PORT_IN_USE       got LOG_PORT_IN_USE       naive: BetterSorting
+PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICTIONARY  naive: BB_CommonSense
+...   (+23)
+
+30 of 30 right first; 0 wrongly blamed a mod; the last mod in the log is innocent in 9 of 17 logs</pre><p class="note">Run on 3 December 2026 with <code>npm run bench</code> in the repository. The scenarios are written in the game’s log format, based on public reports; they are not customer logs. I can run it live.</p></div>
 </div></section>
 
 <section id="en-ecstasy" class="band proj"><div class="wrap">
@@ -188,7 +234,7 @@ nav .sw{flex:none;margin-left:0}
 <div><strong>584</strong>tests in 143 files</div>
 <div><strong>188</strong>database tables, 100 migrations</div>
 <div><strong>202</strong>pages and 102 API routes</div>
-<div><strong>31,951</strong>monitoring page opens in November</div>
+<div><strong>31,951</strong>monitoring page opens, 10–30 November</div>
 <div><strong>5,109</strong>The Isle servers monitored</div>
 <div><strong>6.9M</strong>server polls since 9 November</div>
 </div></div>
@@ -238,42 +284,6 @@ nav .sw{flex:none;margin-left:0}
 <figure><img loading="lazy" src="img/ec-choose.jpg" alt=""><figcaption>Game choice: one site, two games</figcaption></figure>
 <figure class="tall"><img loading="lazy" src="img/ec-phone.jpg" alt=""><figcaption>Home page on a phone</figcaption></figure>
 </div></div>
-</div></section>
-
-<section id="en-doctor" class="band proj"><div class="wrap">
-<div class="head"><div>
-<h2>Zomboid Doctor: a mod update guard for Project Zomboid</h2>
-<p class="kicker">Live service · zomboid.ecstasyevrima.com · 1–3 December 2026</p>
-<p>After a mod updates on Steam, a Project Zomboid server often fails to start. The service runs a copy of the customer’s server on its own stand with the new mod versions and tells the owner on Discord: “safe to restart” or “this will break, mod X is at fault, here is the line and the fix”.</p>
-<ul class="tags"><li>Node.js 24 + TypeScript</li><li>Steam Web API</li><li>SteamCMD</li><li>Discord webhooks</li><li>Stripe</li><li>Pterodactyl / Pelican</li><li>PowerShell + Bash</li></ul>
-<div class="facts">
-<div><strong>100</strong>commits in 3 days</div>
-<div><strong>≈40k</strong>lines of code, 16k of them tests</div>
-<div><strong>612</strong>tests pass in 30 seconds</div>
-<div><strong>30/30</strong>in its own benchmark, no innocent mod blamed</div>
-<div><strong>143</strong>findings from two reviews closed</div>
-<div><strong>0</strong>third-party libraries at runtime</div>
-</div></div>
-<div class="hero"><img src="img/pz-home.jpg" alt="Current Zomboid Doctor home page"></div></div>
-<div class="cols"><div>
-<h3>Implementation highlights</h3>
-<ul class="feat">
-<li><b>Free log and config check</b><span>a parser for logs, ini and mod files tells 72 kinds of problems apart and shows the corrected lines right in the report.</span></li>
-<li><b>Malicious Lua scanner</b><span>8 kinds of suspicious code in mods: encoded inserts, a hard-coded foreign admin, network access.</span></li>
-<li><b>A stand copy of the server</b><span>separate ports, no passwords, a fresh world; runs to <code>SERVER STARTED</code> or to an error, then cleans up. The stand runs under a separate Windows user with no access to other folders.</span></li>
-<li><b>Culprit bisection and rollback</b><span>the breaking mod is found by halving, in at most log2(N) runs; then a return to the last working version.</span></li>
-<li><b>A sweep of popular mods</b><span>up to 600 of the most-subscribed Workshop mods are tested one at a time. One proven break warns every connected server.</span></li>
-<li><b>Priority queue</b><span>6 ranks, task ageing and deadlines.</span></li>
-<li><b>Pre-release branch check</b><span>the owner learns about a break before the stable build ships.</span></li>
-<li><b>Restart through the panel</b><span>Pterodactyl and Pelican: warnings to players 10, 5 and 1 minute ahead, then a restart that saves the world.</span></li>
-<li><b>Abuse protection</b><span>hand-written protection against SSRF and DNS rebinding, customer secrets sealed with AES-256-GCM, input limits, request budgets for Steam and Discord.</span></li>
-<li><b>Payments in own code</b><span>Stripe signature checks, idempotent webhooks, refunds and disputes are written with no third-party libraries. There is a cabinet for hosters.</span></li>
-</ul>
-</div>
-<div class="ai"><h3>How AI was used</h3>
-<p>The service was built in three days with Claude Code and Codex together: 45 commits are authored as Claude, and all 100 carry its co-author line. I write Codex a brief for an independent review: read only, do not open secrets, do not touch production, a code line and a scenario for every finding.</p>
-<p>The 1 December review produced 51 confirmed findings, and a separate abuse review another 92; all are closed. The comparison with a competitor was run on four real logs.</p>
-<ul class="proof"><li>git: 100 commits, 45 of them authored as Claude</li><li><code>docs/review-2026-12-01.md</code>, <code>docs/abuse-2026-12-01.md</code></li><li><code>docs/review-task-codex-2026-12-02.md</code>: rules for the reviewer</li><li><code>bench/</code>: a reproducible benchmark</li><li><code>docs/compare-supercraft-2026-12-01.md</code></li></ul></div></div>
 </div></section>
 
 <section id="en-mage" class="band proj"><div class="wrap">
@@ -343,7 +353,7 @@ nav .sw{flex:none;margin-left:0}
 <div class="facts">
 <div><strong>41.5k</strong>lines of Luau in 114 scripts</div>
 <div><strong>$40.68</strong>for 19 tasks and 10,470 lines from the pipeline</div>
-<div><strong>157</strong>problems found by the bug hunt, 72 fixed</div>
+<div><strong>157</strong>problems found by the bug hunt, all 5 critical ones fixed</div>
 <div><strong>68.9k</strong>translated rows in 7 languages</div>
 <div><strong>2,315</strong>flower memory lines</div>
 <div><strong>5</strong>pipelines on the Claude API</div>
@@ -354,8 +364,8 @@ nav .sw{flex:none;margin-left:0}
 <ul class="feat">
 <li><b>My own development pipeline on the Claude API</b><span><code>razrabotka.py</code>: tasks by priority, each with a draft, a sceptical review and a repair step when needed; a hard spending cap and resume from where it stopped. Result: 19 tasks, 462 edits, 10,470 lines of new scripts.</span></li>
 <li><b>Atomic patch install</b><span>the installer applies a task completely or not at all: exact fragment match and a compile check.</span></li>
-<li><b>Automated bug hunt</b><span><code>bughunt.py</code> went through 14 areas and found 157 problems, 5 of them critical, including a flower duplication during a sale. 72 are fixed, with the full diff kept.</span></li>
-<li><b>Sceptic pass</b><span>in the market audit a second pass tried to refute every finding: 30 of 37 were confirmed and three rejected.</span></li>
+<li><b>Automated bug hunt</b><span><code>bughunt.py</code> went through 14 areas and found 157 problems. All 5 critical ones are fixed, including a flower duplication during a sale; 72 fixed in total, with a recorded decision for the rest. The full diff is kept.</span></li>
+<li><b>Sceptic pass</b><span>in the market audit a second pass tried to refute every finding: of 37, 30 were confirmed, 4 stayed uncertain and 3 were rejected.</span></li>
 <li><b>Flower memory</b><span>I selected 128 situations, the model wrote 2,690 lines, and a strict critique kept 2,315.</span></li>
 <li><b>Translation into 7 languages</b><span>9,837 rows per language, glossaries, a checking script and a separate translation audit.</span></li>
 <li><b>Economy simulations in Python</b><span>a 14-day flower care model at one-minute steps and a 90-day player progression model.</span></li>
@@ -378,7 +388,7 @@ nav .sw{flex:none;margin-left:0}
 <section id="en-storms" class="band proj"><div class="wrap">
 <div class="head"><div>
 <h2>50 Storms: co-op survival on a lighthouse</h2>
-<p class="kicker">Roblox · place published, version 33 · first act playable</p>
+<p class="kicker">Roblox · place published · first act playable (version 33), campaign in development</p>
 <p>1–5 players in an endless night gather resources in the dark sea between storms, keep the lighthouse lit and fight off what the storm brings. The campaign goal: survive 50 storms, with the bosses Claw, Siren, Kraken and the Fog King.</p>
 <ul class="tags"><li>Roblox</li><li>Luau</li><li>Meshy AI</li><li>Blender</li><li>Open Cloud</li><li>Game design</li><li>F2P economy</li></ul>
 <div class="facts">
@@ -454,11 +464,35 @@ nav .sw{flex:none;margin-left:0}
 </div></div>
 </div></section>
 
+<section id="en-method" class="band method"><div class="wrap">
+<h2>How I direct AI</h2>
+<p class="lead">The model writes the code, the 3D models and the copy, but decisions, acceptance and responsibility stay with me. The process is the same in all six projects, and its traces are in the repositories.</p>
+<div class="steps">
+<div><h3>Project contract</h3><p>The game projects carry a <code>CLAUDE.md</code> and an <code>AGENTS.md</code>: current state, architecture and my standing rules. For example: “never publish, only save”, “keys only in environment variables”, “log every decision in the register”.</p></div>
+<div><h3>Cross-review</h3><p>Code written by Claude is reviewed by Codex under my brief: read only, no edits, do not open secrets. Every finding needs a code line and a concrete scenario. Fixes land as a separate commit that cites the review.</p></div>
+<div><h3>Sceptic pass</h3><p>What one model finds, a second one tries to refute. In the My Little Flower market audit, of 37 findings 30 were confirmed, 4 stayed uncertain and 3 were rejected. Only the confirmed ones went into work.</p></div>
+<div><h3>Decision register and audits</h3><p>Every finding and every decision of mine gets a number. The Mage Wars quality register has grown to 450+ entries, and 8 themed audits ran before release. In the ECSTASY code, 626 comments cite a decision of mine with its date.</p></div>
+<div><h3>Checks in the real environment</h3><p>Automated tests, benchmarks, runs in Roblox Studio over MCP, a mod check on a server with no player. Before a large change a backup is made, and the journal records separately what was verified and what was not yet.</p></div>
+<div><h3>A budget in dollars</h3><p>My Claude API scripts do not start a task unless there is money left for its review. The five My Little Flower pipelines cost $84.21. Of that, 19 development tasks produced 10,470 lines of code for $40.68.</p></div>
+</div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Tool</th><th>What I use it for</th></tr></thead>
+<tbody>
+<tr><td data-l="Tool"><b>Claude Code</b></td><td data-l="What I use it for">Main development: web, backend, Luau, mods in Lua and C++, installers; a custom skill and parallel worktree branches</td></tr>
+<tr><td data-l="Tool"><b>Codex / GPT</b></td><td data-l="What I use it for">Independent review, optimisation, a work journal (<code>GPT.md</code>), covers and art from my briefs</td></tr>
+<tr><td data-l="Tool"><b>Claude API</b></td><td data-l="What I use it for">Five Python pipelines of my own: Batch API, JSON-schema output, prompt caching, a budget cap</td></tr>
+<tr><td data-l="Tool"><b>Claude Agent SDK</b></td><td data-l="What I use it for">A script that runs audits and tasks from files with a dollar limit: 23 task files, 22 run logs</td></tr>
+<tr><td data-l="Tool"><b>Meshy AI</b></td><td data-l="What I use it for">3D models of heroes, creatures and bosses: batch generation over the API, rigs and animations</td></tr>
+<tr><td data-l="Tool"><b>Blender + Roblox Studio MCP</b></td><td data-l="What I use it for">Building, rigging and checking models; tests and scenes right in Studio; uploads through Open Cloud</td></tr>
+<tr><td data-l="Tool"><b>Image, video and music generation</b></td><td data-l="What I use it for">Covers, icons, banners, 13 ad videos for TikTok, a song for the trailer</td></tr>
+</tbody></table></div>
+</div></section>
+
 <section id="en-proof" class="band method"><div class="wrap">
 <h2>What I can show in an interview</h2>
 <p class="lead">Everything on this page can be checked: the numbers were recounted from the repositories and the database on 3 December 2026, and the screenshots come from my own projects. Live, I can show the following:</p>
 <h3 class="sth">Audience</h3><p class="note">ECSTASY site counter, data as of 3 December 2026.</p>
-<div class="stats"><figure class="num"><strong>31,951</strong><span>opens of the ecstasyevrima.com monitoring page in November 2026. The counter started on 10 November: about 1,500 opens a day on average.</span></figure><figure class="num"><strong>20,804</strong><span>server card impressions in the monitoring list in November 2026.</span></figure></div>
+<div class="stats"><figure class="num"><strong>31,951</strong><span>opens of the ecstasyevrima.com monitoring page from 10 to 30 November 2026: the counter started on 10 November, about 1,500 opens a day on average.</span></figure><figure class="num"><strong>20,804</strong><span>server card impressions in the monitoring list in November 2026.</span></figure></div>
 <div class="scroll"><table class="stack">
 <thead><tr><th>Proof</th><th>Where</th><th>What it confirms</th></tr></thead>
 <tbody>
@@ -474,55 +508,80 @@ nav .sw{flex:none;margin-left:0}
 </tbody></table></div>
 </div></section>
 
-<footer id="en-contact" class="band"><div class="wrap"><h2>Contact</h2><p class="lead">Open to work as a producer, game designer or AI game developer. Write or call.</p><p class="contact"><span class="ci"><span>Phone</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Email</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Stanislav · portfolio, December 2026 · all projects built from scratch by a human and AI together</p></div></footer>
+<footer id="en-contact" class="band"><div class="wrap"><h2>Contact</h2><p class="lead">Looking for a role as a technical producer for games and game services. Also open to game designer and AI game developer roles. Write or call.</p><p class="contact"><span class="ci"><span>Phone</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Email</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Stanislav · portfolio, December 2026 · all projects built from scratch by a human and AI together</p></div></footer>
 </div>
 <div class="L" data-lang="de" lang="de">
-<nav><div class="wrap"><b>Stanislav</b><span class="links"><a href="#de-ecstasy">ECSTASY</a><a href="#de-doctor">Zomboid Doctor</a><a href="#de-mage">Mage Wars</a><a href="#de-flower">My Little Flower</a><a href="#de-storms">50 Storms</a><a href="#de-doner">Döner Nacht</a><a href="#de-proof">Nachweise</a><a href="#de-contact">Kontakt</a></span><div class="sw" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="de" aria-pressed="true">DE</button><button type="button" data-set="ru" aria-pressed="false">RU</button></div></div></nav>
+<nav><div class="wrap"><b>Stanislav</b><span class="links"><a href="#de-doctor">Zomboid Doctor</a><a href="#de-ecstasy">ECSTASY</a><a href="#de-mage">Mage Wars</a><a href="#de-flower">My Little Flower</a><a href="#de-storms">50 Storms</a><a href="#de-doner">Döner Nacht</a><a href="#de-proof">Nachweise</a><a href="#de-contact">Kontakt</a></span><div class="sw" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="de" aria-pressed="true">DE</button><button type="button" data-set="ru" aria-pressed="false">RU</button></div></div></nav>
 
 <header class="band"><div class="wrap">
-<h1>Sechs Spiele und Dienste, mit KI gebaut, von der Idee bis zum Release</h1>
-<p class="lead">Ich heiße Stanislav. Ich bin Producer und Game Designer und baue Produkte, bei denen KI-Modelle die Handarbeit machen. Ich stelle die Aufgabe, schreibe die Regeln für die Modelle und nehme jeden Schritt anhand von Tests und Audits ab. Was veröffentlicht wird, entscheide ich. Oktober bis Dezember 2026: zwei laufende Webdienste, drei Roblox-Spiele und ein Mobilspiel bei Google Play.</p>
+<p class="role">Portfolio · Dezember 2026</p>
+<h1>Stanislav, Technical Producer für Spiele und Spieledienste</h1>
+<p class="lead">Ich entwerfe Spielsysteme, lege die Abnahmekriterien fest und entscheide, was veröffentlicht wird. Code, 3D-Modelle und Texte schreiben KI-Agenten nach meinen Regeln. Ein Beispiel: Für Project-Zomboid-Server habe ich einen Dienst gebaut, der ein Mod-Update auf einem eigenen Prüfstand testet, bevor der Server neu startet. Oktober bis Dezember 2026: zwei laufende Dienste, zwei Roblox-Spiele, der erste Akt eines dritten und ein Spiel bei Google Play.</p>
+<p class="cta"><a href="#de-bench" class="pri">Diagnose-Benchmark von Zomboid Doctor</a><a href="#de-mage">So funktioniert der Kampf in Mage Wars</a><a href="#de-contact">Kontakt aufnehmen</a></p>
 <p class="contact"><span class="ci"><span>Telefon</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>E-Mail</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p>
 <div class="mosaic">
-<a class="tile" href="#de-ecstasy"><img src="img/ec-card-isle.jpg" alt="ECSTASY-Cover für The Isle Evrima"><span>ECSTASY<small>Plattform für The-Isle-Server</small></span></a>
-<a class="tile" href="#de-doctor"><img src="img/pz-card.jpg" alt="Cover des Dienstes für Project Zomboid"><span>Zomboid Doctor<small>Wächter für Mod-Updates</small></span></a>
-<a class="tile" href="#de-mage"><img src="img/mw-cover.jpg" alt="Cover von Mage Wars: Ascension"><span>Mage Wars: Ascension<small>PvP-Magierarena, Roblox</small></span></a>
-<a class="tile" href="#de-flower"><img src="img/mlf-talk.jpg" alt="Sprechende Sonnenblume aus My Little Flower"><span>My Little Flower<small>Pflege einer lebendigen Blume, Roblox</small></span></a>
-<a class="tile" href="#de-storms"><img src="img/st-thumb1.jpg" alt="Ein Team auf dem Leuchtturm gegen ein Ungeheuer, 50 Storms"><span>50 Storms<small>Koop-Überleben am Leuchtturm, Roblox</small></span></a>
-<a class="tile sq" href="#de-doner"><img src="img/dn-icon.jpg" alt="App-Icon von Döner Nacht aus Google Play"><span>Döner Nacht<small>Mobilspiel, Android</small></span></a>
+<a class="tile" href="#de-doctor"><img src="img/pz-card.jpg" alt="Cover des Dienstes für Project Zomboid"><span>Zomboid Doctor<small>Laufender Dienst seit 1. Dezember</small></span></a>
+<a class="tile" href="#de-ecstasy"><img src="img/ec-card-isle.jpg" alt="ECSTASY-Cover für The Isle Evrima"><span>ECSTASY<small>Laufender Dienst seit 20. Oktober</small></span></a>
+<a class="tile" href="#de-mage"><img src="img/mw-cover.jpg" alt="Cover von Mage Wars: Ascension"><span>Mage Wars: Ascension<small>Auf Roblox erschienen am 19. November</small></span></a>
+<a class="tile" href="#de-flower"><img src="img/mlf-talk.jpg" alt="Sprechende Sonnenblume aus My Little Flower"><span>My Little Flower<small>Auf Roblox veröffentlicht, Version 537</small></span></a>
+<a class="tile" href="#de-storms"><img src="img/st-thumb1.jpg" alt="Ein Team auf dem Leuchtturm gegen ein Ungeheuer, 50 Storms"><span>50 Storms<small>Roblox: erster Akt spielbar</small></span></a>
+<a class="tile sq" href="#de-doner"><img src="img/dn-icon.jpg" alt="App-Icon von Döner Nacht aus Google Play"><span>Döner Nacht<small>Google Play, Version 1.3</small></span></a>
 </div>
 <div class="figs">
 <div><strong>370k+</strong>Zeilen Code in vier Projekten, ohne Übersetzungswörterbücher</div>
 <div><strong>570+</strong>Git-Commits in 6 Wochen</div>
 <div><strong>≈1.200</strong>automatische Tests in den zwei Webdiensten</div>
-<div><strong>4</strong>Spiele veröffentlicht: Roblox und Google Play</div>
+<div><strong>3 + 1</strong>Spiele veröffentlicht, beim vierten ist der erste Akt spielbar</div>
 <div><strong>5</strong>eigene Pipelines auf der Claude API</div>
 <div><strong>6+</strong>KI-Werkzeuge in einer Kette</div>
 </div>
 </div></header>
 
-<section class="band method"><div class="wrap">
-<h2>So steuere ich die KI</h2>
-<p class="lead">Das Modell schreibt Code, 3D-Modelle und Texte, aber Entscheidungen, Abnahme und Verantwortung bleiben bei mir. Dieser Ablauf ist in allen sechs Projekten gleich, und seine Spuren liegen in den Repositories.</p>
-<div class="steps">
-<div><h3>Projektvertrag</h3><p>In den Spielprojekten liegen <code>CLAUDE.md</code> und <code>AGENTS.md</code>: Stand, Architektur und meine festen Regeln. Zum Beispiel: „nie veröffentlichen, nur speichern“, „Schlüssel nur in Umgebungsvariablen“, „jede Entscheidung ins Register eintragen“.</p></div>
-<div><h3>Gegenseitiges Review</h3><p>Code von Claude prüft Codex nach meinem Auftrag: nur lesen, nichts ändern, keine Geheimnisse öffnen. Jeder Fund braucht eine Codezeile und ein konkretes Szenario. Korrekturen kommen als eigener Commit mit Verweis auf das Review.</p></div>
-<div><h3>Skeptiker-Durchgang</h3><p>Was ein Modell findet, versucht ein zweites zu widerlegen. Im Marktaudit von My Little Flower wurden 30 von 37 Funden bestätigt, und nur diese gingen in die Arbeit.</p></div>
-<div><h3>Entscheidungsregister und Audits</h3><p>Jeder Fund und jede meiner Entscheidungen bekommt eine Nummer. Das Qualitätsregister von Mage Wars ist auf über 450 Einträge gewachsen, vor dem Release liefen 8 thematische Audits. Im Code von ECSTASY verweisen 626 Kommentare auf eine Entscheidung von mir mit Datum.</p></div>
-<div><h3>Prüfung in der echten Umgebung</h3><p>Automatische Tests, Benchmarks, Läufe in Roblox Studio über MCP, eine Mod-Prüfung auf dem Server ohne Spieler. Vor einer großen Änderung gibt es eine Sicherung, und im Journal steht getrennt, was geprüft ist und was noch nicht.</p></div>
-<div><h3>Ein Budget in Dollar</h3><p>Meine Skripte auf der Claude API beginnen keine Aufgabe, wenn das Geld nicht für ihre Prüfung reicht. Die fünf Pipelines von My Little Flower kosteten 84,21 $. Davon lieferten 19 Entwicklungsaufgaben 10.470 Zeilen Code für 40,68 $.</p></div>
+<section id="de-doctor" class="band proj"><div class="wrap">
+<div class="head"><div>
+<h2>Zomboid Doctor: Wächter für Mod-Updates in Project Zomboid</h2>
+<p class="kicker">Laufender Dienst · zomboid.ecstasyevrima.com · 1.–3. Dezember 2026</p>
+<p>Nach einem Mod-Update auf Steam startet ein Project-Zomboid-Server oft nicht mehr. Der Dienst startet eine Kopie des Kundenservers auf dem eigenen Prüfstand mit den neuen Mod-Versionen und schreibt dem Betreiber in Discord: „Neustart ist sicher“ oder „das geht kaputt, schuld ist Mod X, hier sind Zeile und Korrektur“.</p>
+<ul class="tags"><li>Node.js 24 + TypeScript</li><li>Steam Web API</li><li>SteamCMD</li><li>Discord webhooks</li><li>Stripe</li><li>Pterodactyl / Pelican</li><li>PowerShell + Bash</li></ul>
+<div class="facts">
+<div><strong>30/30</strong>Fehlerszenarien: richtige Ursache zuerst, keine unschuldige Mod beschuldigt</div>
+<div><strong>9 von 17</strong>Logs, bei denen „die letzte Mod ist schuld“ falsch läge</div>
+<div><strong>612</strong>Tests laufen in 30 Sekunden durch</div>
+<div><strong>143</strong>Funde aus zwei Reviews geschlossen</div>
+<div><strong>0</strong>Fremdbibliotheken im Betrieb</div>
+<div><strong>≈40.000</strong>Zeilen Code, davon 16.000 Tests</div>
+</div></div>
+<div class="hero"><img src="img/pz-home.jpg" alt="Aktuelle Startseite von Zomboid Doctor"></div></div>
+<div class="cols"><div>
+<h3>Besonderheiten der Umsetzung</h3>
+<ul class="feat">
+<li><b>Kostenlose Prüfung von Logs und Konfiguration</b><span>ein Parser für Logs, ini- und Mod-Dateien unterscheidet 72 Arten von Problemen und zeigt die korrigierten Zeilen direkt im Bericht.</span></li>
+<li><b>Scanner für schädliches Lua</b><span>8 Arten von verdächtigem Code in Mods: verschlüsselte Einschübe, ein fest eingetragener fremder Admin, Netzwerkzugriffe.</span></li>
+<li><b>Prüfstand-Kopie des Servers</b><span>eigene Ports, keine Passwörter, frische Welt; Lauf bis <code>SERVER STARTED</code> oder bis zum Fehler, danach Aufräumen. Der Prüfstand läuft unter einem eigenen Windows-Benutzer ohne Zugriff auf fremde Ordner.</span></li>
+<li><b>Bisektion des Verursachers und Rollback</b><span>die fehlerhafte Mod wird durch Halbieren gefunden, in höchstens log2(N) Läufen; danach Rückkehr zur letzten funktionierenden Version.</span></li>
+<li><b>Durchlauf beliebter Mods</b><span>bis zu 600 der meistabonnierten Workshop-Mods werden einzeln getestet. Ein nachgewiesener Fehler warnt alle angeschlossenen Server.</span></li>
+<li><b>Warteschlange mit Prioritäten</b><span>6 Ränge, Alterung der Aufgaben und Fristen.</span></li>
+<li><b>Prüfung des Pre-Release-Zweigs</b><span>der Betreiber erfährt vom Fehler, bevor die stabile Version erscheint.</span></li>
+<li><b>Neustart über das Panel</b><span>Pterodactyl und Pelican: Warnungen an Spieler 10, 5 und 1 Minute vorher, dann Neustart mit Speichern der Welt.</span></li>
+<li><b>Schutz vor Missbrauch</b><span>selbst geschriebener Schutz gegen SSRF und DNS-Rebinding, Kundengeheimnisse mit AES-256-GCM verschlüsselt, Eingabelimits, Anfragebudgets für Steam und Discord.</span></li>
+<li><b>Zahlungen in eigenem Code</b><span>Prüfung der Stripe-Signatur, idempotente Webhooks, Erstattungen und Streitfälle sind ohne Fremdbibliotheken geschrieben. Es gibt ein Kabinett für Hoster.</span></li>
+</ul>
 </div>
-<div class="scroll"><table class="stack">
-<thead><tr><th>Werkzeug</th><th>Wofür ich es einsetze</th></tr></thead>
-<tbody>
-<tr><td data-l="Werkzeug"><b>Claude Code</b></td><td data-l="Wofür ich es einsetze">Hauptentwicklung: Web, Backend, Luau, Mods in Lua und C++, Installer; ein eigener Skill und parallele Worktree-Branches</td></tr>
-<tr><td data-l="Werkzeug"><b>Codex / GPT</b></td><td data-l="Wofür ich es einsetze">Unabhängiges Review, Optimierung, Arbeitsjournal (<code>GPT.md</code>), Cover und Art nach meinen Briefings</td></tr>
-<tr><td data-l="Werkzeug"><b>Claude API</b></td><td data-l="Wofür ich es einsetze">Fünf eigene Python-Pipelines: Batch API, Ausgabe nach JSON-Schema, Prompt-Caching, Budgetgrenze</td></tr>
-<tr><td data-l="Werkzeug"><b>Claude Agent SDK</b></td><td data-l="Wofür ich es einsetze">Ein Skript, das Audits und Aufgaben aus Dateien mit Dollar-Limit startet: 23 Aufgabendateien, 22 Laufprotokolle</td></tr>
-<tr><td data-l="Werkzeug"><b>Meshy AI</b></td><td data-l="Wofür ich es einsetze">3D-Modelle von Helden, Kreaturen und Bossen: Stapelgenerierung über die API, Rigs und Animationen</td></tr>
-<tr><td data-l="Werkzeug"><b>Blender + Roblox Studio MCP</b></td><td data-l="Wofür ich es einsetze">Bau, Rigging und Prüfung der Modelle; Tests und Szenen direkt in Studio; Upload über Open Cloud</td></tr>
-<tr><td data-l="Werkzeug"><b>Bild-, Video- und Musikgenerierung</b></td><td data-l="Wofür ich es einsetze">Cover, Icons, Banner, 13 Werbevideos für TikTok, ein Song für den Trailer</td></tr>
-</tbody></table></div>
+<div class="ai"><h3>So hat die KI gearbeitet</h3>
+<p>Der Dienst entstand in drei Tagen im Zusammenspiel von Claude Code und Codex: 45 Commits tragen Claude als Autor, alle 100 seine Co-Autor-Zeile. Ich schreibe Codex einen Auftrag für ein unabhängiges Review: nur lesen, keine Geheimnisse öffnen, nicht mit der Produktion verbinden, zu jedem Fund eine Codezeile und ein Szenario.</p>
+<p>Das Review vom 1. Dezember ergab 51 bestätigte Funde, eine eigene Missbrauchsprüfung weitere 92; alle sind geschlossen. Der Vergleich mit einem Wettbewerber lief auf vier echten Logs.</p>
+<ul class="proof"><li>git: 100 Commits, 45 davon mit Claude als Autor</li><li><code>docs/review-2026-12-01.md</code>, <code>docs/abuse-2026-12-01.md</code></li><li><code>docs/review-task-codex-2026-12-02.md</code>: Regeln für den Reviewer</li><li><code>bench/</code>: reproduzierbarer Benchmark</li><li><code>docs/compare-supercraft-2026-12-01.md</code></li></ul></div></div>
+<div class="demo" id="de-bench"><h3>Diagnose-Benchmark: 30 Fehlerszenarien</h3><p>Er enthält 30 typische Arten, wie ein Project-Zomboid-Server kaputtgeht: Fehler in der Konfiguration, entfernte und gesperrte Workshop-Mods, Ladereihenfolge, Mod-Konflikte, zu wenig Speicher, belegter Port, volle Festplatte, JVM-Absturz. Zu jedem gehören die Dateien, die ein Betreiber hat (ini, Antwort des Workshops, mod.info, Log), und die Antwort, die ein Kenner des Spiels geben würde. Ein Szenario zählt nur, wenn der Dienst diese Ursache zuerst nennt und keine unschuldige Mod beschuldigt.<br><br><b>Ein Fall im Detail.</b> Der Server stürzt aus Speichermangel ab, und die letzte Mod im Log ist Common Sense. Die Regel „die zuletzt geladene Mod ist schuld“ würde den Betreiber eine unschuldige Mod entfernen lassen. Der Dienst erkennt <code>OutOfMemoryError</code> im Log und rät, dem Server mehr Speicher zu geben und die Mods in Ruhe zu lassen.</p><pre>$ npm run bench
+PASS  mods-comma               expected LOG_MODS_NOT_LOADED   got LOG_MODS_NOT_LOADED
+PASS  item-banned              expected WORKSHOP_BANNED       got WORKSHOP_BANNED
+PASS  load-order               expected LOAD_ORDER            got LOAD_ORDER
+PASS  incompatible-pair        expected MOD_CONFLICT          got MOD_CONFLICT
+PASS  out-of-memory            expected LOG_OUT_OF_MEMORY     got LOG_OUT_OF_MEMORY     naive: BB_CommonSense
+PASS  port-in-use              expected LOG_PORT_IN_USE       got LOG_PORT_IN_USE       naive: BetterSorting
+PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICTIONARY  naive: BB_CommonSense
+...   (+23)
+
+30 of 30 right first; 0 wrongly blamed a mod; the last mod in the log is innocent in 9 of 17 logs</pre><p class="note">Lauf am 3. Dezember 2026 mit <code>npm run bench</code> im Repository. Die Szenarien sind im Log-Format des Spiels nach öffentlichen Berichten geschrieben, es sind keine Kunden-Logs. Ich führe es gern live vor.</p></div>
 </div></section>
 
 <section id="de-ecstasy" class="band proj"><div class="wrap">
@@ -537,7 +596,7 @@ nav .sw{flex:none;margin-left:0}
 <div><strong>584</strong>Tests in 143 Dateien</div>
 <div><strong>188</strong>Datenbanktabellen, 100 Migrationen</div>
 <div><strong>202</strong>Seiten und 102 API-Routen</div>
-<div><strong>31.951</strong>Aufrufe der Monitoring-Seite im November</div>
+<div><strong>31.951</strong>Aufrufe der Monitoring-Seite, 10.–30. November</div>
 <div><strong>5.109</strong>The-Isle-Server im Monitoring</div>
 <div><strong>6,9 Mio.</strong>Serverabfragen seit 9. November</div>
 </div></div>
@@ -587,42 +646,6 @@ nav .sw{flex:none;margin-left:0}
 <figure><img loading="lazy" src="img/ec-choose.jpg" alt=""><figcaption>Spielauswahl: eine Website, zwei Spiele</figcaption></figure>
 <figure class="tall"><img loading="lazy" src="img/ec-phone.jpg" alt=""><figcaption>Startseite auf dem Handy</figcaption></figure>
 </div></div>
-</div></section>
-
-<section id="de-doctor" class="band proj"><div class="wrap">
-<div class="head"><div>
-<h2>Zomboid Doctor: Wächter für Mod-Updates in Project Zomboid</h2>
-<p class="kicker">Laufender Dienst · zomboid.ecstasyevrima.com · 1.–3. Dezember 2026</p>
-<p>Nach einem Mod-Update auf Steam startet ein Project-Zomboid-Server oft nicht mehr. Der Dienst startet eine Kopie des Kundenservers auf dem eigenen Prüfstand mit den neuen Mod-Versionen und schreibt dem Betreiber in Discord: „Neustart ist sicher“ oder „das geht kaputt, schuld ist Mod X, hier sind Zeile und Korrektur“.</p>
-<ul class="tags"><li>Node.js 24 + TypeScript</li><li>Steam Web API</li><li>SteamCMD</li><li>Discord webhooks</li><li>Stripe</li><li>Pterodactyl / Pelican</li><li>PowerShell + Bash</li></ul>
-<div class="facts">
-<div><strong>100</strong>Commits in 3 Tagen</div>
-<div><strong>≈40.000</strong>Zeilen Code, davon 16.000 Tests</div>
-<div><strong>612</strong>Tests laufen in 30 Sekunden durch</div>
-<div><strong>30/30</strong>im eigenen Benchmark, keine Mod zu Unrecht beschuldigt</div>
-<div><strong>143</strong>Funde aus zwei Reviews geschlossen</div>
-<div><strong>0</strong>Fremdbibliotheken im Betrieb</div>
-</div></div>
-<div class="hero"><img src="img/pz-home.jpg" alt="Aktuelle Startseite von Zomboid Doctor"></div></div>
-<div class="cols"><div>
-<h3>Besonderheiten der Umsetzung</h3>
-<ul class="feat">
-<li><b>Kostenlose Prüfung von Logs und Konfiguration</b><span>ein Parser für Logs, ini- und Mod-Dateien unterscheidet 72 Arten von Problemen und zeigt die korrigierten Zeilen direkt im Bericht.</span></li>
-<li><b>Scanner für schädliches Lua</b><span>8 Arten von verdächtigem Code in Mods: verschlüsselte Einschübe, ein fest eingetragener fremder Admin, Netzwerkzugriffe.</span></li>
-<li><b>Prüfstand-Kopie des Servers</b><span>eigene Ports, keine Passwörter, frische Welt; Lauf bis <code>SERVER STARTED</code> oder bis zum Fehler, danach Aufräumen. Der Prüfstand läuft unter einem eigenen Windows-Benutzer ohne Zugriff auf fremde Ordner.</span></li>
-<li><b>Bisektion des Verursachers und Rollback</b><span>die fehlerhafte Mod wird durch Halbieren gefunden, in höchstens log2(N) Läufen; danach Rückkehr zur letzten funktionierenden Version.</span></li>
-<li><b>Durchlauf beliebter Mods</b><span>bis zu 600 der meistabonnierten Workshop-Mods werden einzeln getestet. Ein nachgewiesener Fehler warnt alle angeschlossenen Server.</span></li>
-<li><b>Warteschlange mit Prioritäten</b><span>6 Ränge, Alterung der Aufgaben und Fristen.</span></li>
-<li><b>Prüfung des Pre-Release-Zweigs</b><span>der Betreiber erfährt vom Fehler, bevor die stabile Version erscheint.</span></li>
-<li><b>Neustart über das Panel</b><span>Pterodactyl und Pelican: Warnungen an Spieler 10, 5 und 1 Minute vorher, dann Neustart mit Speichern der Welt.</span></li>
-<li><b>Schutz vor Missbrauch</b><span>selbst geschriebener Schutz gegen SSRF und DNS-Rebinding, Kundengeheimnisse mit AES-256-GCM verschlüsselt, Eingabelimits, Anfragebudgets für Steam und Discord.</span></li>
-<li><b>Zahlungen in eigenem Code</b><span>Prüfung der Stripe-Signatur, idempotente Webhooks, Erstattungen und Streitfälle sind ohne Fremdbibliotheken geschrieben. Es gibt ein Kabinett für Hoster.</span></li>
-</ul>
-</div>
-<div class="ai"><h3>So hat die KI gearbeitet</h3>
-<p>Der Dienst entstand in drei Tagen im Zusammenspiel von Claude Code und Codex: 45 Commits tragen Claude als Autor, alle 100 seine Co-Autor-Zeile. Ich schreibe Codex einen Auftrag für ein unabhängiges Review: nur lesen, keine Geheimnisse öffnen, nicht mit der Produktion verbinden, zu jedem Fund eine Codezeile und ein Szenario.</p>
-<p>Das Review vom 1. Dezember ergab 51 bestätigte Funde, eine eigene Missbrauchsprüfung weitere 92; alle sind geschlossen. Der Vergleich mit einem Wettbewerber lief auf vier echten Logs.</p>
-<ul class="proof"><li>git: 100 Commits, 45 davon mit Claude als Autor</li><li><code>docs/review-2026-12-01.md</code>, <code>docs/abuse-2026-12-01.md</code></li><li><code>docs/review-task-codex-2026-12-02.md</code>: Regeln für den Reviewer</li><li><code>bench/</code>: reproduzierbarer Benchmark</li><li><code>docs/compare-supercraft-2026-12-01.md</code></li></ul></div></div>
 </div></section>
 
 <section id="de-mage" class="band proj"><div class="wrap">
@@ -692,7 +715,7 @@ nav .sw{flex:none;margin-left:0}
 <div class="facts">
 <div><strong>41.500</strong>Zeilen Luau in 114 Skripten</div>
 <div><strong>40,68 $</strong>für 19 Aufgaben und 10.470 Zeilen aus der Pipeline</div>
-<div><strong>157</strong>Probleme fand die Bug-Jagd, 72 behoben</div>
+<div><strong>157</strong>Probleme fand die Bug-Jagd, alle 5 kritischen behoben</div>
 <div><strong>68.900</strong>übersetzte Zeilen in 7 Sprachen</div>
 <div><strong>2.315</strong>Erinnerungssätze der Blume</div>
 <div><strong>5</strong>Pipelines auf der Claude API</div>
@@ -703,8 +726,8 @@ nav .sw{flex:none;margin-left:0}
 <ul class="feat">
 <li><b>Eigene Entwicklungs-Pipeline auf der Claude API</b><span><code>razrabotka.py</code>: Aufgaben nach Priorität, je ein Entwurf, eine skeptische Prüfung und bei Bedarf eine Reparatur; harte Kostengrenze und Fortsetzen an der Abbruchstelle. Ergebnis: 19 Aufgaben, 462 Änderungen, 10.470 Zeilen neuer Skripte.</span></li>
 <li><b>Atomare Installation von Patches</b><span>der Installer setzt eine Aufgabe ganz oder gar nicht um: exakte Suche des Fragments und Kompilierprüfung.</span></li>
-<li><b>Automatische Bug-Jagd</b><span><code>bughunt.py</code> ging 14 Bereiche durch und fand 157 Probleme, davon 5 kritische, darunter das Duplizieren einer Blume während des Verkaufs. 72 sind behoben, der vollständige Diff liegt vor.</span></li>
-<li><b>Skeptiker-Durchgang</b><span>im Marktaudit versuchte ein zweiter Durchgang, jeden Fund zu widerlegen: 30 von 37 wurden bestätigt, drei verworfen.</span></li>
+<li><b>Automatische Bug-Jagd</b><span><code>bughunt.py</code> ging 14 Bereiche durch und fand 157 Probleme. Alle 5 kritischen sind behoben, darunter das Duplizieren einer Blume während des Verkaufs; insgesamt 72 behoben, zu den übrigen ist eine Entscheidung notiert. Der vollständige Diff liegt vor.</span></li>
+<li><b>Skeptiker-Durchgang</b><span>im Marktaudit versuchte ein zweiter Durchgang, jeden Fund zu widerlegen: von 37 wurden 30 bestätigt, 4 blieben offen, 3 wurden verworfen.</span></li>
 <li><b>Gedächtnis der Blume</b><span>ich wählte 128 Situationen aus, das Modell schrieb 2.690 Sätze, eine strenge Kritik ließ 2.315 übrig.</span></li>
 <li><b>Übersetzung in 7 Sprachen</b><span>9.837 Zeilen pro Sprache, Glossare, ein Prüfskript und ein eigenes Übersetzungsaudit.</span></li>
 <li><b>Wirtschaftssimulationen in Python</b><span>ein Pflegemodell über 14 Tage in Minutenschritten und ein Fortschrittsmodell des Spielers über 90 Tage.</span></li>
@@ -727,7 +750,7 @@ nav .sw{flex:none;margin-left:0}
 <section id="de-storms" class="band proj"><div class="wrap">
 <div class="head"><div>
 <h2>50 Storms: Koop-Überleben auf einem Leuchtturm</h2>
-<p class="kicker">Roblox · Place veröffentlicht, Version 33 · erster Akt spielbar</p>
+<p class="kicker">Roblox · Place veröffentlicht · erster Akt spielbar (Version 33), Kampagne in Entwicklung</p>
 <p>1–5 Spieler sammeln in ewiger Nacht Ressourcen im dunklen Meer zwischen den Stürmen, halten das Licht des Leuchtturms am Leben und wehren ab, was der Sturm bringt. Ziel der Kampagne: 50 Stürme überstehen, mit den Bossen Schere, Sirene, Krake und Nebelkönig.</p>
 <ul class="tags"><li>Roblox</li><li>Luau</li><li>Meshy AI</li><li>Blender</li><li>Open Cloud</li><li>Game Design</li><li>F2P-Ökonomie</li></ul>
 <div class="facts">
@@ -803,11 +826,35 @@ nav .sw{flex:none;margin-left:0}
 </div></div>
 </div></section>
 
+<section id="de-method" class="band method"><div class="wrap">
+<h2>So steuere ich die KI</h2>
+<p class="lead">Das Modell schreibt Code, 3D-Modelle und Texte, aber Entscheidungen, Abnahme und Verantwortung bleiben bei mir. Dieser Ablauf ist in allen sechs Projekten gleich, und seine Spuren liegen in den Repositories.</p>
+<div class="steps">
+<div><h3>Projektvertrag</h3><p>In den Spielprojekten liegen <code>CLAUDE.md</code> und <code>AGENTS.md</code>: Stand, Architektur und meine festen Regeln. Zum Beispiel: „nie veröffentlichen, nur speichern“, „Schlüssel nur in Umgebungsvariablen“, „jede Entscheidung ins Register eintragen“.</p></div>
+<div><h3>Gegenseitiges Review</h3><p>Code von Claude prüft Codex nach meinem Auftrag: nur lesen, nichts ändern, keine Geheimnisse öffnen. Jeder Fund braucht eine Codezeile und ein konkretes Szenario. Korrekturen kommen als eigener Commit mit Verweis auf das Review.</p></div>
+<div><h3>Skeptiker-Durchgang</h3><p>Was ein Modell findet, versucht ein zweites zu widerlegen. Im Marktaudit von My Little Flower wurden von 37 Funden 30 bestätigt, 4 blieben offen und 3 wurden verworfen. In die Arbeit gingen nur die bestätigten.</p></div>
+<div><h3>Entscheidungsregister und Audits</h3><p>Jeder Fund und jede meiner Entscheidungen bekommt eine Nummer. Das Qualitätsregister von Mage Wars ist auf über 450 Einträge gewachsen, vor dem Release liefen 8 thematische Audits. Im Code von ECSTASY verweisen 626 Kommentare auf eine Entscheidung von mir mit Datum.</p></div>
+<div><h3>Prüfung in der echten Umgebung</h3><p>Automatische Tests, Benchmarks, Läufe in Roblox Studio über MCP, eine Mod-Prüfung auf dem Server ohne Spieler. Vor einer großen Änderung gibt es eine Sicherung, und im Journal steht getrennt, was geprüft ist und was noch nicht.</p></div>
+<div><h3>Ein Budget in Dollar</h3><p>Meine Skripte auf der Claude API beginnen keine Aufgabe, wenn das Geld nicht für ihre Prüfung reicht. Die fünf Pipelines von My Little Flower kosteten 84,21 $. Davon lieferten 19 Entwicklungsaufgaben 10.470 Zeilen Code für 40,68 $.</p></div>
+</div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Werkzeug</th><th>Wofür ich es einsetze</th></tr></thead>
+<tbody>
+<tr><td data-l="Werkzeug"><b>Claude Code</b></td><td data-l="Wofür ich es einsetze">Hauptentwicklung: Web, Backend, Luau, Mods in Lua und C++, Installer; ein eigener Skill und parallele Worktree-Branches</td></tr>
+<tr><td data-l="Werkzeug"><b>Codex / GPT</b></td><td data-l="Wofür ich es einsetze">Unabhängiges Review, Optimierung, Arbeitsjournal (<code>GPT.md</code>), Cover und Art nach meinen Briefings</td></tr>
+<tr><td data-l="Werkzeug"><b>Claude API</b></td><td data-l="Wofür ich es einsetze">Fünf eigene Python-Pipelines: Batch API, Ausgabe nach JSON-Schema, Prompt-Caching, Budgetgrenze</td></tr>
+<tr><td data-l="Werkzeug"><b>Claude Agent SDK</b></td><td data-l="Wofür ich es einsetze">Ein Skript, das Audits und Aufgaben aus Dateien mit Dollar-Limit startet: 23 Aufgabendateien, 22 Laufprotokolle</td></tr>
+<tr><td data-l="Werkzeug"><b>Meshy AI</b></td><td data-l="Wofür ich es einsetze">3D-Modelle von Helden, Kreaturen und Bossen: Stapelgenerierung über die API, Rigs und Animationen</td></tr>
+<tr><td data-l="Werkzeug"><b>Blender + Roblox Studio MCP</b></td><td data-l="Wofür ich es einsetze">Bau, Rigging und Prüfung der Modelle; Tests und Szenen direkt in Studio; Upload über Open Cloud</td></tr>
+<tr><td data-l="Werkzeug"><b>Bild-, Video- und Musikgenerierung</b></td><td data-l="Wofür ich es einsetze">Cover, Icons, Banner, 13 Werbevideos für TikTok, ein Song für den Trailer</td></tr>
+</tbody></table></div>
+</div></section>
+
 <section id="de-proof" class="band method"><div class="wrap">
 <h2>Was ich im Vorstellungsgespräch zeigen kann</h2>
 <p class="lead">Alles auf dieser Seite ist nachprüfbar: Die Zahlen wurden am 3. Dezember 2026 aus den Repositories und der Datenbank neu gezählt, die Screenshots stammen aus meinen Projekten. Live zeige ich gern Folgendes:</p>
 <h3 class="sth">Publikum</h3><p class="note">Zähler der ECSTASY-Website, Stand 3. Dezember 2026.</p>
-<div class="stats"><figure class="num"><strong>31.951</strong><span>Aufrufe der Monitoring-Seite von ecstasyevrima.com im November 2026. Der Zähler läuft seit 10. November: im Schnitt rund 1.500 Aufrufe pro Tag.</span></figure><figure class="num"><strong>20.804</strong><span>Einblendungen von Serverkarten in der Monitoring-Liste im November 2026.</span></figure></div>
+<div class="stats"><figure class="num"><strong>31.951</strong><span>Aufrufe der Monitoring-Seite von ecstasyevrima.com vom 10. bis 30. November 2026: Der Zähler läuft seit 10. November, im Schnitt rund 1.500 Aufrufe pro Tag.</span></figure><figure class="num"><strong>20.804</strong><span>Einblendungen von Serverkarten in der Monitoring-Liste im November 2026.</span></figure></div>
 <div class="scroll"><table class="stack">
 <thead><tr><th>Nachweis</th><th>Wo</th><th>Was er belegt</th></tr></thead>
 <tbody>
@@ -823,55 +870,80 @@ nav .sw{flex:none;margin-left:0}
 </tbody></table></div>
 </div></section>
 
-<footer id="de-contact" class="band"><div class="wrap"><h2>Kontakt</h2><p class="lead">Offen für Arbeit als Producer, Game Designer oder KI-Spieleentwickler. Schreiben Sie mir oder rufen Sie an.</p><p class="contact"><span class="ci"><span>Telefon</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>E-Mail</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Stanislav · Portfolio, Dezember 2026 · alle Projekte von Grund auf im Zusammenspiel von Mensch und KI entstanden</p></div></footer>
+<footer id="de-contact" class="band"><div class="wrap"><h2>Kontakt</h2><p class="lead">Ich suche eine Stelle als Technical Producer für Spiele und Spieledienste. Offen auch für Rollen als Game Designer und KI-Spieleentwickler. Schreiben Sie mir oder rufen Sie an.</p><p class="contact"><span class="ci"><span>Telefon</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>E-Mail</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Stanislav · Portfolio, Dezember 2026 · alle Projekte von Grund auf im Zusammenspiel von Mensch und KI entstanden</p></div></footer>
 </div>
 <div class="L" data-lang="ru" lang="ru">
-<nav><div class="wrap"><b>Станислав</b><span class="links"><a href="#ru-ecstasy">ECSTASY</a><a href="#ru-doctor">Zomboid Doctor</a><a href="#ru-mage">Mage Wars</a><a href="#ru-flower">My Little Flower</a><a href="#ru-storms">50 Storms</a><a href="#ru-doner">Döner Nacht</a><a href="#ru-proof">Доказательства</a><a href="#ru-contact">Контакты</a></span><div class="sw" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="de" aria-pressed="false">DE</button><button type="button" data-set="ru" aria-pressed="true">RU</button></div></div></nav>
+<nav><div class="wrap"><b>Станислав</b><span class="links"><a href="#ru-doctor">Zomboid Doctor</a><a href="#ru-ecstasy">ECSTASY</a><a href="#ru-mage">Mage Wars</a><a href="#ru-flower">My Little Flower</a><a href="#ru-storms">50 Storms</a><a href="#ru-doner">Döner Nacht</a><a href="#ru-proof">Доказательства</a><a href="#ru-contact">Контакты</a></span><div class="sw" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="de" aria-pressed="false">DE</button><button type="button" data-set="ru" aria-pressed="true">RU</button></div></div></nav>
 
 <header class="band"><div class="wrap">
-<h1>Шесть игр и сервисов, собранных с ИИ от идеи до релиза</h1>
-<p class="lead">Меня зовут Станислав. Я продюсер и геймдизайнер, который строит продукты руками нейросетей. Ставлю задачу, пишу правила для моделей, принимаю каждый шаг по тестам и аудитам. Сам решаю, что уходит в релиз. Октябрь — декабрь 2026: два живых веб-сервиса, три игры на Roblox и мобильная игра в Google Play.</p>
+<p class="role">Портфолио · декабрь 2026</p>
+<h1>Станислав, технический продюсер игр и игровых сервисов</h1>
+<p class="lead">Проектирую игровые системы, задаю критерии проверки и принимаю решение о выпуске. Код, модели и тексты пишут ИИ-агенты по моим правилам. Пример: для серверов Project Zomboid я сделал сервис, который проверяет обновление модов на отдельном стенде до перезапуска сервера. Октябрь — декабрь 2026: два живых сервиса, две игры на Roblox, первый акт третьей и игра в Google Play.</p>
+<p class="cta"><a href="#ru-bench" class="pri">Бенчмарк диагностики Zomboid Doctor</a><a href="#ru-mage">Как устроен бой в Mage Wars</a><a href="#ru-contact">Написать мне</a></p>
 <p class="contact"><span class="ci"><span>Телефон</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Почта</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p>
 <div class="mosaic">
-<a class="tile" href="#ru-ecstasy"><img src="img/ec-card-isle.jpg" alt="Обложка ECSTASY для The Isle Evrima"><span>ECSTASY<small>Платформа для серверов The Isle</small></span></a>
-<a class="tile" href="#ru-doctor"><img src="img/pz-card.jpg" alt="Обложка сервиса для Project Zomboid"><span>Zomboid Doctor<small>Страж обновлений модов</small></span></a>
-<a class="tile" href="#ru-mage"><img src="img/mw-cover.jpg" alt="Обложка Mage Wars: Ascension"><span>Mage Wars: Ascension<small>PvP-арена магов, Roblox</small></span></a>
-<a class="tile" href="#ru-flower"><img src="img/mlf-talk.jpg" alt="Говорящий подсолнух из My Little Flower"><span>My Little Flower<small>Уход за живым цветком, Roblox</small></span></a>
-<a class="tile" href="#ru-storms"><img src="img/st-thumb1.jpg" alt="Команда на маяке против чудовища, 50 Storms"><span>50 Storms<small>Кооп-выживание на маяке, Roblox</small></span></a>
-<a class="tile sq" href="#ru-doner"><img src="img/dn-icon.jpg" alt="Иконка Döner Nacht из Google Play"><span>Döner Nacht<small>Мобильная игра, Android</small></span></a>
+<a class="tile" href="#ru-doctor"><img src="img/pz-card.jpg" alt="Обложка сервиса для Project Zomboid"><span>Zomboid Doctor<small>Живой сервис с 1 декабря</small></span></a>
+<a class="tile" href="#ru-ecstasy"><img src="img/ec-card-isle.jpg" alt="Обложка ECSTASY для The Isle Evrima"><span>ECSTASY<small>Живой сервис с 20 октября</small></span></a>
+<a class="tile" href="#ru-mage"><img src="img/mw-cover.jpg" alt="Обложка Mage Wars: Ascension"><span>Mage Wars: Ascension<small>Опубликована на Roblox 19 ноября</small></span></a>
+<a class="tile" href="#ru-flower"><img src="img/mlf-talk.jpg" alt="Говорящий подсолнух из My Little Flower"><span>My Little Flower<small>Опубликована на Roblox, версия 537</small></span></a>
+<a class="tile" href="#ru-storms"><img src="img/st-thumb1.jpg" alt="Команда на маяке против чудовища, 50 Storms"><span>50 Storms<small>Roblox: играбелен первый акт</small></span></a>
+<a class="tile sq" href="#ru-doner"><img src="img/dn-icon.jpg" alt="Иконка Döner Nacht из Google Play"><span>Döner Nacht<small>Google Play, версия 1.3</small></span></a>
 </div>
 <div class="figs">
 <div><strong>370k+</strong>строк кода в четырёх проектах, без словарей переводов</div>
 <div><strong>570+</strong>коммитов в git за 6 недель</div>
 <div><strong>≈1 200</strong>автотестов в двух веб-сервисах</div>
-<div><strong>4</strong>игры опубликованы: Roblox и Google Play</div>
+<div><strong>3 + 1</strong>игры опубликованы, у четвёртой играбелен первый акт</div>
 <div><strong>5</strong>собственных конвейеров на Claude API</div>
 <div><strong>6+</strong>ИИ-инструментов в одной связке</div>
 </div>
 </div></header>
 
-<section class="band method"><div class="wrap">
-<h2>Как я управляю ИИ</h2>
-<p class="lead">Модель пишет код, модели и тексты, но решения, приёмка и ответственность остаются за мной. Этот порядок одинаков во всех шести проектах, и его следы лежат в репозиториях.</p>
-<div class="steps">
-<div><h3>Контракт проекта</h3><p>В игровых проектах лежат <code>CLAUDE.md</code> и <code>AGENTS.md</code>: состояние, архитектура, мои постоянные правила. Например: «никогда не публиковать, только сохранять», «ключи только в переменных окружения», «каждое решение записывать в реестр».</p></div>
-<div><h3>Перекрёстное ревью</h3><p>Код, написанный Claude, проверяет Codex по моему заданию: только чтение, без правок, секреты не открывать. К каждой находке нужна строка кода и конкретный сценарий. Исправления идут отдельным коммитом со ссылкой на ревью.</p></div>
-<div><h3>Проход скептика</h3><p>То, что нашла одна модель, вторая пытается опровергнуть. В аудите рынка My Little Flower из 37 находок подтвердилось 30, и в работу пошли только они.</p></div>
-<div><h3>Реестр решений и аудиты</h3><p>Каждая находка и каждое моё решение получает номер. В Mage Wars реестр качества вырос до 450+ записей, перед релизом прошло 8 тематических аудитов. В коде ECSTASY 626 комментариев ссылаются на моё решение с датой.</p></div>
-<div><h3>Проверка в реальной среде</h3><p>Автотесты, бенчмарки, прогоны в Roblox Studio через MCP, проверка мода на сервере без игрока. Перед крупной правкой делается резервная копия, а в журнале отдельно записано, что проверено и что ещё нет.</p></div>
-<div><h3>Бюджет в долларах</h3><p>Мои скрипты на Claude API не начинают задачу, если денег не хватит на её проверку. Пять конвейеров My Little Flower стоили $84,21. Из них 19 задач разработки дали 10 470 строк кода за $40,68.</p></div>
+<section id="ru-doctor" class="band proj"><div class="wrap">
+<div class="head"><div>
+<h2>Zomboid Doctor: страж обновлений модов для Project Zomboid</h2>
+<p class="kicker">Живой сервис · zomboid.ecstasyevrima.com · 1–3 декабря 2026</p>
+<p>После обновления мода в Steam сервер Project Zomboid часто не стартует. Сервис запускает копию сервера клиента на своём стенде с новыми версиями модов и пишет владельцу в Discord: «перезапускай спокойно» или «сломает, виноват мод X, вот строка и исправление».</p>
+<ul class="tags"><li>Node.js 24 + TypeScript</li><li>Steam Web API</li><li>SteamCMD</li><li>Discord webhooks</li><li>Stripe</li><li>Pterodactyl / Pelican</li><li>PowerShell + Bash</li></ul>
+<div class="facts">
+<div><strong>30/30</strong>сценариев поломок: верная причина первой, ни один невиновный мод не обвинён</div>
+<div><strong>9 из 17</strong>логов, где правило «виноват последний мод» ошиблось бы</div>
+<div><strong>612</strong>тестов проходят за 30 секунд</div>
+<div><strong>143</strong>находки двух ревью закрыты</div>
+<div><strong>0</strong>сторонних библиотек в работе сервиса</div>
+<div><strong>≈40 тыс.</strong>строк кода, из них 16 тыс. тесты</div>
+</div></div>
+<div class="hero"><img src="img/pz-home.jpg" alt="Актуальная главная Zomboid Doctor"></div></div>
+<div class="cols"><div>
+<h3>Фишки реализации</h3>
+<ul class="feat">
+<li><b>Бесплатная проверка логов и конфига</b><span>парсер логов, ini и файлов модов различает 72 вида проблем и показывает исправленные строки прямо в отчёте.</span></li>
+<li><b>Сканер вредоносного Lua</b><span>8 видов подозрительного кода в модах: зашифрованные вставки, зашитый чужой админ, обращения в сеть.</span></li>
+<li><b>Стенд-копия сервера</b><span>отдельные порты, без паролей, свежий мир; прогон до <code>SERVER STARTED</code> или до ошибки, затем уборка. Стенд работает под отдельным пользователем Windows без доступа к чужим папкам.</span></li>
+<li><b>Бисекция виновника и откат</b><span>сломавший мод находится делением пополам, не больше log2(N) запусков; затем возврат на последнюю рабочую версию.</span></li>
+<li><b>Обход популярных модов</b><span>до 600 самых популярных модов Workshop проверяются по одному. Одна доказанная поломка предупреждает все подключённые серверы.</span></li>
+<li><b>Очередь с приоритетами</b><span>6 рангов, старение задач и дедлайны.</span></li>
+<li><b>Проверка pre-release ветки игры</b><span>владелец узнаёт о поломке до выхода стабильной сборки.</span></li>
+<li><b>Перезапуск через панель</b><span>Pterodactyl и Pelican: предупреждения игрокам за 10, 5 и 1 минуту, затем рестарт с сохранением мира.</span></li>
+<li><b>Защита от злоупотреблений</b><span>собственная защита от SSRF и подмены DNS, секреты клиентов зашифрованы AES-256-GCM, лимиты ввода, бюджеты запросов к Steam и Discord.</span></li>
+<li><b>Оплата своим кодом</b><span>проверка подписи Stripe, идемпотентные вебхуки, возвраты и споры написаны без сторонних библиотек. Есть кабинет хостера.</span></li>
+</ul>
 </div>
-<div class="scroll"><table class="stack">
-<thead><tr><th>Инструмент</th><th>Для чего я его использую</th></tr></thead>
-<tbody>
-<tr><td data-l="Инструмент"><b>Claude Code</b></td><td data-l="Для чего я его использую">Основная разработка: веб, бэкенд, Luau, моды на Lua и C++, установщики; собственный навык и параллельные ветки worktree</td></tr>
-<tr><td data-l="Инструмент"><b>Codex / GPT</b></td><td data-l="Для чего я его использую">Независимое ревью, оптимизация, журнал работ (<code>GPT.md</code>), обложки и арт по брифам</td></tr>
-<tr><td data-l="Инструмент"><b>Claude API</b></td><td data-l="Для чего я его использую">Пять собственных конвейеров на Python: Batch API, ответ по JSON-схеме, кэш промптов, потолок бюджета</td></tr>
-<tr><td data-l="Инструмент"><b>Claude Agent SDK</b></td><td data-l="Для чего я его использую">Скрипт, который запускает аудиты и задачи из файлов с лимитом в долларах: 23 задания, 22 журнала прогонов</td></tr>
-<tr><td data-l="Инструмент"><b>Meshy AI</b></td><td data-l="Для чего я его использую">3D-модели героев, существ и боссов: пакетная генерация через API, риг и анимации</td></tr>
-<tr><td data-l="Инструмент"><b>Blender + Roblox Studio MCP</b></td><td data-l="Для чего я его использую">Сборка, риг и проверка моделей; тесты и сцены прямо в Studio; загрузка через Open Cloud</td></tr>
-<tr><td data-l="Инструмент"><b>Генерация изображений, видео и музыки</b></td><td data-l="Для чего я его использую">Обложки, иконки, баннеры, 13 рекламных роликов для TikTok, песня для трейлера</td></tr>
-</tbody></table></div>
+<div class="ai"><h3>Как работал ИИ</h3>
+<p>Сервис собран за три дня в связке Claude Code и Codex: 45 коммитов сделаны от имени Claude, все 100 помечены его соавторством. Я пишу Codex задание на независимое ревью: только чтение, секреты не открывать, к продакшену не подключаться, к каждой находке строка кода и сценарий.</p>
+<p>Ревью 1 декабря дало 51 подтверждённую находку, отдельный разбор злоупотреблений ещё 92; все закрыты. Сравнение с конкурентом проведено на четырёх реальных логах.</p>
+<ul class="proof"><li>git: 100 коммитов, 45 из них от имени Claude</li><li><code>docs/review-2026-12-01.md</code>, <code>docs/abuse-2026-12-01.md</code></li><li><code>docs/review-task-codex-2026-12-02.md</code>: правила для ревьюера</li><li><code>bench/</code>: воспроизводимый бенчмарк</li><li><code>docs/compare-supercraft-2026-12-01.md</code></li></ul></div></div>
+<div class="demo" id="ru-bench"><h3>Бенчмарк диагностики: 30 сценариев поломок</h3><p>Внутри 30 типичных способов сломать сервер Project Zomboid: ошибки в конфиге, удалённые и забаненные моды Workshop, порядок загрузки, конфликт модов, нехватка памяти, занятый порт, полный диск, падение JVM. Для каждого лежат файлы, которые есть у владельца (ini, ответ Workshop, mod.info, лог), и ответ, который дал бы знающий игру человек. Сценарий засчитывается, только если сервис назвал эту причину первой и не обвинил ни одного невиновного мода.<br><br><b>Разобранный случай.</b> Сервер падает от нехватки памяти, а последним в логе стоит мод Common Sense. Правило «виноват последний загруженный мод» отправило бы владельца удалять ни в чём не повинный мод. Сервис видит в логе <code>OutOfMemoryError</code> и советует дать серверу больше памяти, моды не трогать.</p><pre>$ npm run bench
+PASS  mods-comma               expected LOG_MODS_NOT_LOADED   got LOG_MODS_NOT_LOADED
+PASS  item-banned              expected WORKSHOP_BANNED       got WORKSHOP_BANNED
+PASS  load-order               expected LOAD_ORDER            got LOAD_ORDER
+PASS  incompatible-pair        expected MOD_CONFLICT          got MOD_CONFLICT
+PASS  out-of-memory            expected LOG_OUT_OF_MEMORY     got LOG_OUT_OF_MEMORY     naive: BB_CommonSense
+PASS  port-in-use              expected LOG_PORT_IN_USE       got LOG_PORT_IN_USE       naive: BetterSorting
+PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICTIONARY  naive: BB_CommonSense
+...   (+23)
+
+30 of 30 right first; 0 wrongly blamed a mod; the last mod in the log is innocent in 9 of 17 logs</pre><p class="note">Прогон 3 декабря 2026, команда <code>npm run bench</code> в репозитории. Сценарии написаны в формате логов игры по мотивам публичных отчётов, это не логи клиентов. Запуск покажу вживую.</p></div>
 </div></section>
 
 <section id="ru-ecstasy" class="band proj"><div class="wrap">
@@ -886,7 +958,7 @@ nav .sw{flex:none;margin-left:0}
 <div><strong>584</strong>теста в 143 файлах</div>
 <div><strong>188</strong>таблиц в базе, 100 миграций</div>
 <div><strong>202</strong>страницы и 102 маршрута API</div>
-<div><strong>31 951</strong>открытие мониторинга за ноябрь</div>
+<div><strong>31 951</strong>открытие страницы мониторинга с 10 по 30 ноября</div>
 <div><strong>5 109</strong>серверов The Isle в мониторинге</div>
 <div><strong>6,9 млн</strong>опросов серверов с 9 ноября</div>
 </div></div>
@@ -936,42 +1008,6 @@ nav .sw{flex:none;margin-left:0}
 <figure><img loading="lazy" src="img/ec-choose.jpg" alt=""><figcaption>Выбор игры: один сайт на две игры</figcaption></figure>
 <figure class="tall"><img loading="lazy" src="img/ec-phone.jpg" alt=""><figcaption>Главная на телефоне</figcaption></figure>
 </div></div>
-</div></section>
-
-<section id="ru-doctor" class="band proj"><div class="wrap">
-<div class="head"><div>
-<h2>Zomboid Doctor: страж обновлений модов для Project Zomboid</h2>
-<p class="kicker">Живой сервис · zomboid.ecstasyevrima.com · 1–3 декабря 2026</p>
-<p>После обновления мода в Steam сервер Project Zomboid часто не стартует. Сервис запускает копию сервера клиента на своём стенде с новыми версиями модов и пишет владельцу в Discord: «перезапускай спокойно» или «сломает, виноват мод X, вот строка и исправление».</p>
-<ul class="tags"><li>Node.js 24 + TypeScript</li><li>Steam Web API</li><li>SteamCMD</li><li>Discord webhooks</li><li>Stripe</li><li>Pterodactyl / Pelican</li><li>PowerShell + Bash</li></ul>
-<div class="facts">
-<div><strong>100</strong>коммитов за 3 дня</div>
-<div><strong>≈40 тыс.</strong>строк кода, из них 16 тыс. тесты</div>
-<div><strong>612</strong>тестов проходят за 30 секунд</div>
-<div><strong>30/30</strong>в своём бенчмарке, ни одного ложного обвинения</div>
-<div><strong>143</strong>находки двух ревью закрыты</div>
-<div><strong>0</strong>сторонних библиотек в работе сервиса</div>
-</div></div>
-<div class="hero"><img src="img/pz-home.jpg" alt="Актуальная главная Zomboid Doctor"></div></div>
-<div class="cols"><div>
-<h3>Фишки реализации</h3>
-<ul class="feat">
-<li><b>Бесплатная проверка логов и конфига</b><span>парсер логов, ini и файлов модов различает 72 вида проблем и показывает исправленные строки прямо в отчёте.</span></li>
-<li><b>Сканер вредоносного Lua</b><span>8 видов подозрительного кода в модах: зашифрованные вставки, зашитый чужой админ, обращения в сеть.</span></li>
-<li><b>Стенд-копия сервера</b><span>отдельные порты, без паролей, свежий мир; прогон до <code>SERVER STARTED</code> или до ошибки, затем уборка. Стенд работает под отдельным пользователем Windows без доступа к чужим папкам.</span></li>
-<li><b>Бисекция виновника и откат</b><span>сломавший мод находится делением пополам, не больше log2(N) запусков; затем возврат на последнюю рабочую версию.</span></li>
-<li><b>Обход популярных модов</b><span>до 600 самых популярных модов Workshop проверяются по одному. Одна доказанная поломка предупреждает все подключённые серверы.</span></li>
-<li><b>Очередь с приоритетами</b><span>6 рангов, старение задач и дедлайны.</span></li>
-<li><b>Проверка pre-release ветки игры</b><span>владелец узнаёт о поломке до выхода стабильной сборки.</span></li>
-<li><b>Перезапуск через панель</b><span>Pterodactyl и Pelican: предупреждения игрокам за 10, 5 и 1 минуту, затем рестарт с сохранением мира.</span></li>
-<li><b>Защита от злоупотреблений</b><span>собственная защита от SSRF и подмены DNS, секреты клиентов зашифрованы AES-256-GCM, лимиты ввода, бюджеты запросов к Steam и Discord.</span></li>
-<li><b>Оплата своим кодом</b><span>проверка подписи Stripe, идемпотентные вебхуки, возвраты и споры написаны без сторонних библиотек. Есть кабинет хостера.</span></li>
-</ul>
-</div>
-<div class="ai"><h3>Как работал ИИ</h3>
-<p>Сервис собран за три дня в связке Claude Code и Codex: 45 коммитов сделаны от имени Claude, все 100 помечены его соавторством. Я пишу Codex задание на независимое ревью: только чтение, секреты не открывать, к продакшену не подключаться, к каждой находке строка кода и сценарий.</p>
-<p>Ревью 1 декабря дало 51 подтверждённую находку, отдельный разбор злоупотреблений ещё 92; все закрыты. Сравнение с конкурентом проведено на четырёх реальных логах.</p>
-<ul class="proof"><li>git: 100 коммитов, 45 из них от имени Claude</li><li><code>docs/review-2026-12-01.md</code>, <code>docs/abuse-2026-12-01.md</code></li><li><code>docs/review-task-codex-2026-12-02.md</code>: правила для ревьюера</li><li><code>bench/</code>: воспроизводимый бенчмарк</li><li><code>docs/compare-supercraft-2026-12-01.md</code></li></ul></div></div>
 </div></section>
 
 <section id="ru-mage" class="band proj"><div class="wrap">
@@ -1041,7 +1077,7 @@ nav .sw{flex:none;margin-left:0}
 <div class="facts">
 <div><strong>41,5 тыс.</strong>строк Luau в 114 скриптах</div>
 <div><strong>$40,68</strong>за 19 задач и 10 470 строк от конвейера</div>
-<div><strong>157</strong>проблем нашла охота на баги, 72 исправлены</div>
+<div><strong>157</strong>проблем нашла охота на баги, все 5 критических исправлены</div>
 <div><strong>68,9 тыс.</strong>строк перевода на 7 языков</div>
 <div><strong>2 315</strong>реплик памяти цветка</div>
 <div><strong>5</strong>конвейеров на Claude API</div>
@@ -1052,8 +1088,8 @@ nav .sw{flex:none;margin-left:0}
 <ul class="feat">
 <li><b>Собственный конвейер разработки на Claude API</b><span><code>razrabotka.py</code>: задачи по приоритету, на каждую черновик, скептическая проверка и при необходимости починка; жёсткий потолок трат и продолжение с места остановки. Итог: 19 задач, 462 правки, 10 470 строк новых скриптов.</span></li>
 <li><b>Атомарная установка патчей</b><span>установщик ставит задачу целиком или никак: точный поиск фрагмента и проверка компиляции.</span></li>
-<li><b>Автоматическая охота на баги</b><span><code>bughunt.py</code> прошёл 14 областей и нашёл 157 проблем, из них 5 критических, включая дублирование цветка во время продажи. 72 исправлены, полный diff сохранён.</span></li>
-<li><b>Проход скептика</b><span>в аудите рынка второй проход пытался опровергнуть каждую находку: из 37 подтвердилось 30, три отвергнуты.</span></li>
+<li><b>Автоматическая охота на баги</b><span><code>bughunt.py</code> прошёл 14 областей и нашёл 157 проблем. Все 5 критических исправлены, включая дублирование цветка во время продажи; всего исправлено 72, по остальным записано решение. Полный diff сохранён.</span></li>
+<li><b>Проход скептика</b><span>в аудите рынка второй проход пытался опровергнуть каждую находку: из 37 подтвердились 30, 4 остались под вопросом, 3 отвергнуты.</span></li>
 <li><b>Память цветка</b><span>я отобрал 128 ситуаций, модель написала 2 690 реплик, строгая критика оставила 2 315.</span></li>
 <li><b>Перевод на 7 языков</b><span>9 837 строк на язык, словари терминов, проверяющий скрипт и отдельный аудит перевода.</span></li>
 <li><b>Симуляции экономики на Python</b><span>модель ухода за цветком на 14 дней с шагом в минуту и модель прогресса игрока на 90 дней.</span></li>
@@ -1076,7 +1112,7 @@ nav .sw{flex:none;margin-left:0}
 <section id="ru-storms" class="band proj"><div class="wrap">
 <div class="head"><div>
 <h2>50 Storms: кооперативное выживание на маяке</h2>
-<p class="kicker">Roblox · место опубликовано, версия 33 · первый акт играбелен</p>
+<p class="kicker">Roblox · место опубликовано · играбелен первый акт (версия 33), кампания в разработке</p>
 <p>1–5 игроков в вечной ночи добывают ресурсы в тёмном море между штормами, держат свет маяка и отбиваются от того, что приносит шторм. Цель кампании: пережить 50 штормов, с боссами Клешнёй, Сиреной, Кракеном и Королём тумана.</p>
 <ul class="tags"><li>Roblox</li><li>Luau</li><li>Meshy AI</li><li>Blender</li><li>Open Cloud</li><li>Геймдизайн</li><li>Экономика F2P</li></ul>
 <div class="facts">
@@ -1152,11 +1188,35 @@ nav .sw{flex:none;margin-left:0}
 </div></div>
 </div></section>
 
+<section id="ru-method" class="band method"><div class="wrap">
+<h2>Как я управляю ИИ</h2>
+<p class="lead">Модель пишет код, модели и тексты, но решения, приёмка и ответственность остаются за мной. Этот порядок одинаков во всех шести проектах, и его следы лежат в репозиториях.</p>
+<div class="steps">
+<div><h3>Контракт проекта</h3><p>В игровых проектах лежат <code>CLAUDE.md</code> и <code>AGENTS.md</code>: состояние, архитектура, мои постоянные правила. Например: «никогда не публиковать, только сохранять», «ключи только в переменных окружения», «каждое решение записывать в реестр».</p></div>
+<div><h3>Перекрёстное ревью</h3><p>Код, написанный Claude, проверяет Codex по моему заданию: только чтение, без правок, секреты не открывать. К каждой находке нужна строка кода и конкретный сценарий. Исправления идут отдельным коммитом со ссылкой на ревью.</p></div>
+<div><h3>Проход скептика</h3><p>То, что нашла одна модель, вторая пытается опровергнуть. В аудите рынка My Little Flower из 37 находок 30 подтвердились, 4 остались под вопросом, 3 отвергнуты. В работу пошли только подтверждённые.</p></div>
+<div><h3>Реестр решений и аудиты</h3><p>Каждая находка и каждое моё решение получает номер. В Mage Wars реестр качества вырос до 450+ записей, перед релизом прошло 8 тематических аудитов. В коде ECSTASY 626 комментариев ссылаются на моё решение с датой.</p></div>
+<div><h3>Проверка в реальной среде</h3><p>Автотесты, бенчмарки, прогоны в Roblox Studio через MCP, проверка мода на сервере без игрока. Перед крупной правкой делается резервная копия, а в журнале отдельно записано, что проверено и что ещё нет.</p></div>
+<div><h3>Бюджет в долларах</h3><p>Мои скрипты на Claude API не начинают задачу, если денег не хватит на её проверку. Пять конвейеров My Little Flower стоили $84,21. Из них 19 задач разработки дали 10 470 строк кода за $40,68.</p></div>
+</div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Инструмент</th><th>Для чего я его использую</th></tr></thead>
+<tbody>
+<tr><td data-l="Инструмент"><b>Claude Code</b></td><td data-l="Для чего я его использую">Основная разработка: веб, бэкенд, Luau, моды на Lua и C++, установщики; собственный навык и параллельные ветки worktree</td></tr>
+<tr><td data-l="Инструмент"><b>Codex / GPT</b></td><td data-l="Для чего я его использую">Независимое ревью, оптимизация, журнал работ (<code>GPT.md</code>), обложки и арт по брифам</td></tr>
+<tr><td data-l="Инструмент"><b>Claude API</b></td><td data-l="Для чего я его использую">Пять собственных конвейеров на Python: Batch API, ответ по JSON-схеме, кэш промптов, потолок бюджета</td></tr>
+<tr><td data-l="Инструмент"><b>Claude Agent SDK</b></td><td data-l="Для чего я его использую">Скрипт, который запускает аудиты и задачи из файлов с лимитом в долларах: 23 задания, 22 журнала прогонов</td></tr>
+<tr><td data-l="Инструмент"><b>Meshy AI</b></td><td data-l="Для чего я его использую">3D-модели героев, существ и боссов: пакетная генерация через API, риг и анимации</td></tr>
+<tr><td data-l="Инструмент"><b>Blender + Roblox Studio MCP</b></td><td data-l="Для чего я его использую">Сборка, риг и проверка моделей; тесты и сцены прямо в Studio; загрузка через Open Cloud</td></tr>
+<tr><td data-l="Инструмент"><b>Генерация изображений, видео и музыки</b></td><td data-l="Для чего я его использую">Обложки, иконки, баннеры, 13 рекламных роликов для TikTok, песня для трейлера</td></tr>
+</tbody></table></div>
+</div></section>
+
 <section id="ru-proof" class="band method"><div class="wrap">
 <h2>Что могу показать на собеседовании</h2>
 <p class="lead">Всё на этой странице проверяемо: цифры пересчитаны по репозиториям и базе 3 декабря 2026, скриншоты сняты из моих проектов. Вживую готов показать следующее:</p>
 <h3 class="sth">Аудитория</h3><p class="note">Счётчик сайта ECSTASY, данные на 3 декабря 2026.</p>
-<div class="stats"><figure class="num"><strong>31 951</strong><span>открытие страницы мониторинга ecstasyevrima.com за ноябрь 2026. Счётчик запущен 10 ноября: в среднем около 1 500 открытий в день.</span></figure><figure class="num"><strong>20 804</strong><span>показа карточек серверов в списке мониторинга за ноябрь 2026.</span></figure></div>
+<div class="stats"><figure class="num"><strong>31 951</strong><span>открытие страницы мониторинга ecstasyevrima.com с 10 по 30 ноября 2026: счётчик запущен 10 ноября, в среднем около 1 500 открытий в день.</span></figure><figure class="num"><strong>20 804</strong><span>показа карточек серверов в списке мониторинга за ноябрь 2026.</span></figure></div>
 <div class="scroll"><table class="stack">
 <thead><tr><th>Доказательство</th><th>Где</th><th>Что подтверждает</th></tr></thead>
 <tbody>
@@ -1172,7 +1232,7 @@ nav .sw{flex:none;margin-left:0}
 </tbody></table></div>
 </div></section>
 
-<footer id="ru-contact" class="band"><div class="wrap"><h2>Контакты</h2><p class="lead">Открыт к работе продюсером, геймдизайнером или AI-разработчиком игр. Пишите или звоните.</p><p class="contact"><span class="ci"><span>Телефон</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Почта</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Станислав · портфолио, декабрь 2026 · все проекты созданы с нуля в связке человек + ИИ</p></div></footer>
+<footer id="ru-contact" class="band"><div class="wrap"><h2>Контакты</h2><p class="lead">Ищу работу техническим продюсером игр и игровых сервисов. Рассматриваю и роли геймдизайнера и AI-разработчика игр. Пишите или звоните.</p><p class="contact"><span class="ci"><span>Телефон</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Почта</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Станислав · портфолио, декабрь 2026 · все проекты созданы с нуля в связке человек + ИИ</p></div></footer>
 </div>
 <script>
 {
@@ -1181,7 +1241,7 @@ nav .sw{flex:none;margin-left:0}
     if (!langs.includes(l)) l = 'en';
     const r = document.documentElement;
     r.classList.remove('l-en', 'l-de', 'l-ru'); r.classList.add('l-' + l); r.lang = l;
-    document.title = {en: 'Stanislav Portfolio', de: 'Portfolio Stanislav', ru: 'Портфолио Станислава'}[l];
+    document.title = {en: 'Stanislav, Technical Producer for Games and Game Services', de: 'Stanislav, Technical Producer für Spiele und Spieledienste', ru: 'Станислав, технический продюсер игр и игровых сервисов'}[l];
     if (save) { try { localStorage.setItem('pf-lang', l); } catch (e) {} }
   };
   const fade = () => { for (const n of document.querySelectorAll('nav .links')) n.classList.toggle('fade', n.scrollLeft + n.clientWidth < n.scrollWidth - 2); };
@@ -1192,7 +1252,18 @@ nav .sw{flex:none;margin-left:0}
   if (!start) { try { start = localStorage.getItem('pf-lang'); } catch (e) {} }
   apply(start || 'en', false); fade();
   addEventListener('hashchange', () => { const h = fromHash(); if (h) { apply(h, true); fade(); } });
-  for (const b of document.querySelectorAll('.sw button')) b.addEventListener('click', () => { apply(b.dataset.set, true); fade(); history.replaceState(null, '', '#' + b.dataset.set); scrollTo(0, 0); });
+  const anchors = l => [...document.querySelectorAll(`.L[data-lang=${l}] section[id], .L[data-lang=${l}] footer[id], .L[data-lang=${l}] .demo[id]`)];
+  const cur = () => langs.find(x => document.documentElement.classList.contains('l-' + x)) || 'en';
+  for (const b of document.querySelectorAll('.sw button')) b.addEventListener('click', () => {
+    const from = cur(), to = b.dataset.set;
+    let at = null, dy = 0;
+    for (const el of anchors(from)) { const t = el.getBoundingClientRect().top; if (t <= 120) { at = el.id.slice(3); dy = t; } }
+    apply(to, true); fade();
+    const target = at && document.getElementById(to + '-' + at);
+    history.replaceState(null, '', '#' + (target ? to + '-' + at : to));
+    if (target) scrollTo(0, target.getBoundingClientRect().top + scrollY - dy); else scrollTo(0, 0);
+  });
+  { const t = location.hash.length > 3 && document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
   for (const g of document.querySelectorAll('.gal')) {
     const s = g.querySelector('.strip');
     const go = d => s.scrollBy({left: d * s.clientWidth * 0.8, behavior: 'smooth'});
