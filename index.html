@@ -1257,7 +1257,7 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
   for (const b of document.querySelectorAll('.sw button')) b.addEventListener('click', () => {
     const from = cur(), to = b.dataset.set;
     let at = null, dy = 0;
-    for (const el of anchors(from)) { const t = el.getBoundingClientRect().top; if (t <= 120) { at = el.id.slice(3); dy = t; } }
+    for (const el of anchors(from)) { const t = el.getBoundingClientRect().top; if (t <= innerHeight * 0.4) { at = el.id.slice(3); dy = t; } }
     apply(to, true); fade();
     const target = at && document.getElementById(to + '-' + at);
     history.replaceState(null, '', '#' + (target ? to + '-' + at : to));
