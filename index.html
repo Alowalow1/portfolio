@@ -1263,7 +1263,10 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
     history.replaceState(null, '', '#' + (target ? to + '-' + at : to));
     if (target) scrollTo(0, target.getBoundingClientRect().top + scrollY - dy); else scrollTo(0, 0);
   });
-  { const t = location.hash.length > 3 && document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+  { const t = location.hash.length > 3 && document.getElementById(location.hash.slice(1)); if (t) { t.scrollIntoView(); addEventListener('load', () => { if (scrollY < t.offsetTop + 400) t.scrollIntoView(); }); } }
+  const arrows = () => { for (const g of document.querySelectorAll('.gal')) { const st = g.querySelector('.strip'), bar = g.querySelector('.galbar > div'); if (st.clientWidth) bar.style.visibility = st.scrollWidth > st.clientWidth + 2 ? '' : 'hidden'; } };
+  addEventListener('resize', arrows); addEventListener('load', arrows);
+  for (const b of document.querySelectorAll('.sw button')) b.addEventListener('click', arrows);
   for (const g of document.querySelectorAll('.gal')) {
     const s = g.querySelector('.strip');
     const go = d => s.scrollBy({left: d * s.clientWidth * 0.8, behavior: 'smooth'});
