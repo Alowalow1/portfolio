@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stanislav, Technical Producer for AI-Driven Game Development</title>
-<meta name="description" content="Portfolio: two live web services and four games built with AI agents in Oct–Dec 2026. Case studies, numbers and proof in EN, DE and RU.">
+<title>Stanislav, Technical Producer for Games and Game Services</title>
+<meta name="description" content="Portfolio: two live game services and four games, October to December 2026. Case studies, numbers and proof in EN, DE and RU.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://alowalow1.github.io/portfolio/">
-<meta property="og:title" content="Stanislav, Technical Producer for AI-Driven Game Development">
-<meta property="og:description" content="Portfolio: two live web services and four games built with AI agents in Oct–Dec 2026. Case studies, numbers and proof in EN, DE and RU.">
+<meta property="og:title" content="Stanislav, Technical Producer for Games and Game Services">
+<meta property="og:description" content="Portfolio: two live game services and four games, October to December 2026. Case studies, numbers and proof in EN, DE and RU.">
 <meta property="og:image" content="https://alowalow1.github.io/portfolio/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -17,7 +17,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE  occasion: a personal portfolio, confident, the work does the talking
-   IDEA   a release sheet per project: key art, what it is, the tricks inside, how the AI was steered, the receipts
+   IDEA   a release sheet per project: key art, what it is, the tricks inside, how it was checked and released, the receipts
    PICTURE the six projects' own key art as a large mosaic in the first screen, then a gallery per project
    COLOUR white / near-black ground, ink, one sharp signal red for proof marks, project art brings the rest
    TYPE   Unbounded 800 for titles + Golos Text (both carry Cyrillic)
@@ -171,8 +171,8 @@ nav .sw{flex:none;margin-left:0}
 
 <header class="band"><div class="wrap">
 <p class="role">Portfolio · December 2026</p>
-<h1>Stanislav, technical producer for AI-driven game development</h1>
-<p class="lead">I design game systems, set the acceptance criteria and decide what ships. Code, 3D models and copy are written by AI agents under my rules. One example: for Project Zomboid servers I built a service that tests a mod update on a separate stand before the server restarts. October to December 2026: two live services, two Roblox games, the first act of a third and a game on Google Play.</p>
+<h1>Stanislav, technical producer for games and game services</h1>
+<p class="lead">I design game systems, set the acceptance criteria and decide what ships. One example: for Project Zomboid servers I built a service that tests a mod update on a separate stand before the server restarts. October to December 2026: two live services, two Roblox games, the first act of a third and a game on Google Play.</p>
 <p class="cta"><a href="#en-bench" class="pri">Zomboid Doctor diagnosis benchmark</a><a href="#en-mage">How combat works in Mage Wars</a><a href="#en-contact">Get in touch</a></p>
 <p class="contact"><span class="ci"><span>Phone</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Email</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p>
 <div class="mosaic">
@@ -184,12 +184,12 @@ nav .sw{flex:none;margin-left:0}
 <a class="tile sq" href="#en-doner"><img src="img/dn-icon.jpg" alt="Döner Nacht app icon from Google Play"><span>Döner Nacht<small>Google Play, version 1.3</small></span></a>
 </div>
 <div class="figs">
-<div><strong>370k+</strong>lines of code in four projects, translation dictionaries excluded</div>
-<div><strong>570+</strong>git commits in 6 weeks</div>
-<div><strong>≈1,200</strong>automated tests in the two web services</div>
 <div><strong>3 + 1</strong>games published, the fourth has a playable first act</div>
-<div><strong>5</strong>pipelines of my own on the Claude API</div>
-<div><strong>6+</strong>AI tools working as one chain</div>
+<div><strong>5,109</strong>The Isle servers monitored live by ECSTASY</div>
+<div><strong>30/30</strong>breakage scenarios diagnosed right in the Zomboid Doctor benchmark</div>
+<div><strong>≈1,200</strong>automated tests in the two web services</div>
+<div><strong>570+</strong>git commits in 6 weeks</div>
+<div><strong>370k+</strong>lines of code in four projects, translation dictionaries excluded</div>
 </div>
 </div></header>
 
@@ -223,10 +223,9 @@ nav .sw{flex:none;margin-left:0}
 <li><b>Payments in own code</b><span>Stripe signature checks, idempotent webhooks, refunds and disputes are written with no third-party libraries. There is a cabinet for hosters.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>How AI was used</h3>
-<p>The service was built in three days with Claude Code and Codex together: 45 commits are authored as Claude, and all 100 carry its co-author line. I write Codex a brief for an independent review: read only, do not open secrets, do not touch production, a code line and a scenario for every finding.</p>
-<p>The 1 December review produced 51 confirmed findings, and a separate abuse review another 92; all are closed. The comparison with a competitor was run on four real logs.</p>
-<ul class="proof"><li>git: 100 commits, 45 of them authored as Claude</li><li><code>docs/review-2026-12-01.md</code>, <code>docs/abuse-2026-12-01.md</code></li><li><code>docs/review-task-codex-2026-12-02.md</code>: rules for the reviewer</li><li><code>bench/</code>: a reproducible benchmark</li><li><code>docs/compare-supercraft-2026-12-01.md</code></li></ul></div></div>
+<div class="ai"><h3>Review and release</h3>
+<p>Before launch on 1 December the code went through two independent reviews: 51 confirmed findings in the general one and 92 in a separate abuse review. All 143 are closed, and each fix cites its finding. The comparison with a competitor was run on four real logs.</p>
+<ul class="proof"><li>git: 100 commits in three days</li><li><code>docs/review-2026-12-01.md</code>, <code>docs/abuse-2026-12-01.md</code></li><li><code>bench/</code>: a reproducible benchmark</li><li><code>docs/compare-supercraft-2026-12-01.md</code></li></ul></div></div>
 <details class="deep"><summary><span>How it works inside</span><small>culprit search, log engine, disposable server copy, rollback store, hardening</small></summary>
 <p class="dintro">The core is a guard that runs the owner’s exact server on a disposable copy before a restart, and a checker that reads logs the way an experienced admin would. Plain Node, no runtime dependencies.</p>
 <div class="dgrid">
@@ -301,10 +300,9 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <li><b>The service watches itself</b><span>a watchdog restarts hung processes every minute and posts to Discord, encrypted backups go to the cloud every hour, buyers’ sites update themselves.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>How AI was used</h3>
-<p>The code was written by Claude Code: parallel worktree branches and my own <code>ean-finding</code> skill for analysing cheats. The model keeps a journal of conclusions where each entry is tagged “measured”, “from source” or “inferred”.</p>
-<p>I make the decisions, and the code shows it: 626 comments cite a decision of mine with its date, another 122 cite audits and reviews. Codex reviews changes independently. The market analysis, the UX audit and 13 TikTok ad videos were produced by AI from my briefs.</p>
-<ul class="proof"><li>git: 471 commits, 20 Oct – 3 Dec 2026</li><li><code>docs/</code>: 74 files: launch, VPS, market research, legal drafts</li><li><code>docs/ean-conclusions.md</code> and a 534-line cheat catalogue</li><li><code>.claude/skills/ean-finding</code>: my skill for the agent</li></ul></div></div>
+<div class="ai"><h3>Review and release</h3>
+<p>I make the decisions, and the code shows it: 626 comments cite a decision of mine with its date, another 122 cite audits and reviews. In the anti-cheat research every conclusion is tagged “measured”, “from source” or “inferred”, and a ban rule ships only after a replay over stored hits flags no honest player.</p>
+<ul class="proof"><li>git: 471 commits, 20 Oct – 3 Dec 2026</li><li><code>docs/</code>: 74 files: launch, VPS, market research, legal drafts</li><li><code>docs/ean-conclusions.md</code> and a 534-line cheat catalogue</li></ul></div></div>
 <details class="deep"><summary><span>How it works inside: the game and Unreal Engine</span><small>native C++ mods, Linux hosting, file bridge, game models and shader in the browser, 3D island</small></summary>
 <p class="dintro">The platform does not just read a game server from outside. It runs its own mods inside The Isle Evrima, a UE5 game, on Windows and Linux hosts, and rebuilds the game’s models, skin shader and island in the browser.</p>
 <div class="dgrid">
@@ -345,7 +343,7 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <h2>Mage Wars: Ascension, a PvP mage arena on Roblox</h2>
 <p class="kicker">Released 19 November 2026 · Roblox · Luau + Rojo</p>
 <p>Dark fantasy: the player picks one of 24 elements, builds a spell kit and fights in gothic night arenas. Modes: FFA, 8v8 teams, zombie survival, duels and a world boss dragon. The interface comes in 16 languages.</p>
-<ul class="tags"><li>Luau</li><li>Rojo</li><li>DataStore</li><li>MemoryStore</li><li>EditableMesh</li><li>Meshy AI</li><li>Claude Agent SDK</li><li>Roblox Studio MCP</li></ul>
+<ul class="tags"><li>Luau</li><li>Rojo</li><li>DataStore</li><li>MemoryStore</li><li>EditableMesh</li><li>Meshy AI</li><li>Roblox Studio MCP</li></ul>
 <div class="facts">
 <div><strong>≈112k</strong>lines of Luau in 278 files</div>
 <div><strong>264</strong>moves: 24 elements × 11</div>
@@ -381,10 +379,9 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <li><b>An art pipeline in code</b><span>178 scripts: batch generation in Meshy, auto-skinning, recolouring and a mandatory pose check before upload.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>How AI was used</h3>
-<p>Claude Code wrote and checked the code right in Studio over MCP; the test bridge has 53 commands. Audits are run by my script on the Claude Agent SDK: 23 task files, each with a dollar limit, and 22 run logs.</p>
-<p>Codex keeps its own journal, <code>GPT.md</code>, which states plainly which test turned out invalid and what is still unverified. My rule in the project contract: AI only saves the place, I publish it myself.</p>
-<ul class="proof"><li><code>CLAUDE.md</code>, <code>AGENTS.md</code>, <code>GPT.md</code>: contracts and journals</li><li><code>docs/audits/</code>: 8 release audits</li><li><code>docs/QC_REGISTER.md</code>: 450+ findings and decisions</li><li><code>tools/agent/</code>: task files and run logs</li><li>55 backups made before large changes</li></ul></div></div>
+<div class="ai"><h3>Review and release</h3>
+<p>The release on 19 November was gated by a quality register: 450+ findings and decisions, 8 themed audits and 56 fixes. The project rule: tooling may only save the place, I publish it myself. The work journal states plainly which test turned out invalid and what is still unverified.</p>
+<ul class="proof"><li><code>docs/audits/</code>: 8 release audits</li><li><code>docs/QC_REGISTER.md</code>: 450+ findings and decisions</li><li>a test bridge into Studio with 53 commands</li><li>55 backups made before large changes</li></ul></div></div>
 <details class="deep"><summary><span>How it works inside</span><small>authoritative combat, network and movement anti-cheat, saves, cinematics, dragon rig</small></summary>
 <p class="dintro">The client only says “cast X at this point”. Everything else, from range and line of sight to stuns and damage, is decided on the server.</p>
 <div class="dgrid">
@@ -440,9 +437,8 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <li><b>Safety and Roblox rules</b><span>a purchase is granted exactly once, the cross-server market runs on MemoryStore, text is filtered. <code>PolicyService</code>: where paid random items are restricted, they are not sold.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>How AI was used</h3>
-<p>Here I built my own orchestrator: the model gets the task, the plan and only the scripts it needs, and never touches the network or the game directly. The result comes back as a report and a patch that I install in Studio myself. All five pipelines run on the Batch API with JSON-schema output and cost $84.21.</p>
-<p>After launch I went through the newcomer funnel step by step: the audit gave 96 findings, each rechecked by a second agent. The sunflower and cactus models were made in Meshy, the trailer is cut by a script, the song is AI-generated.</p>
+<div class="ai"><h3>Review and release</h3>
+<p>After the bug-hunt fixes I re-read the whole diff against the snapshot from before and caught a regression the tests had missed: coins were silently dropped from saves. Fixed and re-tested before release. After launch I went through the newcomer funnel step by step: 96 findings, each checked a second time.</p>
 <ul class="proof"><li><code>razrabotka/razrabotka.py</code>, <code>zadanie.md</code>, work journal</li><li><code>bughunt/rezultat/</code>: report and diff of fixes</li><li><code>razrabotka/09_Audit.md</code>, <code>10_Audit_i_plan_v_top.md</code></li><li>8 documents on design, economy and market</li></ul></div></div>
 <details class="deep"><summary><span>How it works inside</span><small>AI development pipeline, atomic installer, bug hunt, market safety, flower memory</small></summary>
 <p class="dintro">Most of the game’s code was written through my own pipeline on the Claude API: a model writes, a second pass checks, and nothing reaches the place unless it applies cleanly and compiles.</p>
@@ -484,20 +480,20 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <ul class="feat">
 <li><b>A playable first act</b><span>prologue, port, gathering by boat, storm waves, harpoon and class abilities, upgrades, the Claw boss on storm five. Version 33 runs from start to finish with no script errors.</span></li>
 <li><b>A producer-level design document</b><span>game loop, progression, monetisation, retention by day of player life, a 12-week live-ops plan and a table of 8 churn signals.</span></li>
-<li><b>An architecture contract for AI coders</b><span><code>ARCHITECTURE.md</code>: what “done” means, phases, numbers from the design, rules for monetisation, saves and server-side checks.</span></li>
+<li><b>An architecture contract before code</b><span><code>ARCHITECTURE.md</code>: what “done” means, phases, numbers from the design, rules for monetisation, saves and server-side checks.</span></li>
 <li><b>A bestiary from Meshy</b><span>14 monsters are rigged in Blender, verified by re-import, uploaded through Open Cloud and passed moderation. Walk and run are ready for the Drowned, the Fogling and the Siren.</span></li>
 <li><b>Localisation from day one</b><span>1,153 keys with plural forms in Russian, English, Spanish and Portuguese. The rule: no text in code.</span></li>
 <li><b>Anti-cheat by contract</b><span>every network event goes through a wrapper with limits, type checks and decoy events.</span></li>
 <li><b>A full set of store art</b><span>EN/RU logos, 8 covers, 36 products, 17 badges, icons and passes.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>How AI was used</h3>
-<p>First, AI helped break the design and economy down into six documents. From those I assembled the contract that agents follow when they write code right in Studio; <code>API.md</code> describes 19 server services. The models and art were generated and selected by me.</p>
+<div class="ai"><h3>Review and release</h3>
+<p>Design and economy came first, as six documents. From them I fixed an architecture contract before any code: what “done” means, phases, numbers from the design, rules for saves and server checks; <code>API.md</code> describes 19 server services. Every model and piece of art was selected and checked by me.</p>
 <ul class="proof"><li><code>00_ОГЛАВЛЕНИЕ.md</code> … <code>06_*.md</code></li><li><code>game/ARCHITECTURE.md</code>, <code>API.md</code></li><li><code>models/rigged/RIGS.md</code>: a sheet for every rig</li><li><code>models/</code>: 41 FBX and textures</li></ul></div></div>
 <details class="deep"><summary><span>How it works inside</span><small>network contract, run director, model pipeline, localisation</small></summary>
-<p class="dintro">A 1 to 5 player game with an authoritative server. Several AI agents write it in parallel, so the architecture contract was fixed first and the code came after.</p>
+<p class="dintro">A 1 to 5 player game with an authoritative server. Several parts are built in parallel, so the architecture contract was fixed first and the code came after.</p>
 <div class="dgrid">
-<article><h4>Network contract and anti-cheat</h4><p class="dprob">Several agents write one co-op game. It needs an interface that does not drift and a server that cannot be fed someone else’s data.</p><ol><li>A fixed tree: shared modules Config, Net, Util and Loc; everything a run spawns lives in one folder that is wiped at the end.</li><li>Shared state lives as attributes on a <code>GameState</code> object (24 of them: phase, its end time on the server clock, storm, act, fuel, light radius, boss health). Each attribute has exactly one owning service; clients only read.</li><li>Remote names are fixed in advance: 24 client to server, 10 server to client, 1 function. Every one passes through the <code>Net.OnServer</code> wrapper: 10 per second with a ×2 burst, typed argument checks (11 types, including finite numbers, valid UTF-8 and unit vectors) and no extra arguments.</li><li>Honeypots: remotes such as <code>AdminGiveShells</code> that an honest client never calls. Every violation goes to the anti-cheat, which escalates from a warning to removal from the run to a kick.</li><li>Robustness rules: services do not require each other at load time (no cycles), every start is wrapped in <code>pcall</code>, and every balance number lives in config, not in code.</li></ol><p class="dnum">24 + 10 + 1 remotes, each with one owner</p><p class="dsrc">game/ARCHITECTURE.md, game/API.md</p></article>
+<article><h4>Network contract and anti-cheat</h4><p class="dprob">Several parts of one co-op game are built in parallel. It needs an interface that does not drift and a server that cannot be fed someone else’s data.</p><ol><li>A fixed tree: shared modules Config, Net, Util and Loc; everything a run spawns lives in one folder that is wiped at the end.</li><li>Shared state lives as attributes on a <code>GameState</code> object (24 of them: phase, its end time on the server clock, storm, act, fuel, light radius, boss health). Each attribute has exactly one owning service; clients only read.</li><li>Remote names are fixed in advance: 24 client to server, 10 server to client, 1 function. Every one passes through the <code>Net.OnServer</code> wrapper: 10 per second with a ×2 burst, typed argument checks (11 types, including finite numbers, valid UTF-8 and unit vectors) and no extra arguments.</li><li>Honeypots: remotes such as <code>AdminGiveShells</code> that an honest client never calls. Every violation goes to the anti-cheat, which escalates from a warning to removal from the run to a kick.</li><li>Robustness rules: services do not require each other at load time (no cycles), every start is wrapped in <code>pcall</code>, and every balance number lives in config, not in code.</li></ol><p class="dnum">24 + 10 + 1 remotes, each with one owner</p><p class="dsrc">game/ARCHITECTURE.md, game/API.md</p></article>
 <article><h4>Run director: phases, waves, bosses</h4><p class="dprob">A run of 5-storm acts across a 50-storm campaign needs one director, with every other system reacting to its signals.</p><ol><li>19 server services start in a fixed order, from analytics and saves to the port and the tutorial.</li><li>RunDirector is a state machine: lull 150 s, omen 15 s, storm 135 s (boss 180 s), summary 10 s. Every duration is divided by a time scale for fast testing.</li><li>Wave budget = 10 × storm number × team multiplier; each creature costs 1, 2, 3 or 5 points. Difficulty inside an act is a sawtooth: storms 1 and 3 lighter, 2 and 4 heavier, 5 is the boss.</li><li>Each boss is a plug-in module with the same interface (Init, Tick, ModifyDamage, OnBlind, OnDeath). Weak points are separate models, and the server resolves a harpoon hit by its impact point. Wind-ups are telegraphed for at least 1.2 s.</li><li>Purchases are idempotent: the profile is saved with a session lock, and granting returns “granted”, “already” or “failed”.</li></ol><p class="dnum">19 services, 16 boss effect kinds</p><p class="dsrc">game/API.md, 01_Концепция_и_геймплей.md</p></article>
 <article><h4>3D model pipeline: rigging, upload, checks</h4><p class="dprob">AI-generated models arrive without a skeleton or with bad weights, and in Roblox they must move without tearing.</p><ol><li>Each model gets a skeleton with a root bone at floor level and documented rotation axes.</li><li>Each FBX is re-imported into Blender and checked: every vertex weighted, at most 4 influences, normalised weights, a 2048² texture, about 1 m on the longest side.</li><li>Weight fixes: mesh islands are limited to their own bones, tentacles get geodesic (surface distance) weights, and the jellyfish got 4 bell bones so it can pulse.</li><li>Upload to Roblox goes through Open Cloud. Scale and rotation after import are measured, not guessed: the model is loaded outside the world, its bounds and vertices are read, the centre is compared with the source, and the copy is destroyed.</li><li>Open Cloud does not take animations as FBX, so creatures are animated procedurally on the client, with attack wind-ups synced from the server through attributes.</li></ol><p class="dnum">14 rigs, 355 bones, all 14 approved by moderation</p><p class="dsrc">models/rigged/RIGS.md, models/assets.json</p></article>
 <article><h4>Localisation through tokens</h4><p class="dprob">The source language is Russian, which has three plural forms, and the server must not build text in the player’s language.</p><ol><li>The server sends a token instead of text: a key plus arguments. A token can go into a notification, an attribute or a sign above an object.</li><li>The client watches text properties in the interface and swaps tokens for strings in that player’s language.</li><li>Plural forms are picked from the first number in the arguments: one/few/many for Russian, one/other for English.</li><li>Strings carry context for translators (length limits, placeholder rules), and boss names have grammatical cases.</li></ol><p class="dnum">1,153 keys × 4 languages, 116 plural keys</p><p class="dsrc">game/loc/source_ru.json, en.json, es.json, pt.json</p></article>
@@ -541,8 +537,8 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <li><b>One-command build</b><span>a 91-line <code>build.mjs</code> with no bundler or framework builds the offline version with fonts, the website with privacy, Impressum and <code>app-ads.txt</code>, and the browser version.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>How AI was used</h3>
-<p>The game, the website, the listing copy and the step-by-step publishing guide were written by AI under my control. I accepted the store screenshots and graphics against Google Play requirements: character limits and sizes.</p>
+<div class="ai"><h3>Review and release</h3>
+<p>I accepted the release against Google Play requirements: listing character limits, screenshot sizes, GDPR consent and the switch from test to live ads. The store copy and the step-by-step publishing guide are in the repository.</p>
 <ul class="proof"><li><code>PLAY-RELEASE.md</code>: publishing guide</li><li><code>store/listing.md</code>: DE/EN copy</li><li><a href="https://play.google.com/store/apps/details?id=de.donernacht.app">Google Play page</a></li></ul></div></div>
 <details class="deep"><summary><span>How it works inside</span><small>code-drawn graphics, synthesized audio, beat detection, ads and purchases</small></summary>
 <p class="dintro">One HTML file of about 4,000 lines, wrapped as an Android app with Capacitor. No sprite sheets: everything on screen is drawn by code.</p>
@@ -561,27 +557,14 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 </div></section>
 
 <section id="en-method" class="band method"><div class="wrap">
-<h2>How I direct AI</h2>
-<p class="lead">The model writes the code, the 3D models and the copy, but decisions, acceptance and responsibility stay with me. The process is the same in all six projects, and its traces are in the repositories.</p>
+<h2>How I work</h2>
+<p class="lead">I build with AI coding agents (Claude Code, Codex, the Claude API). The part I own is what they cannot do: the spec, the acceptance criteria, the review and the decision to ship. The process is the same in all six projects, and its traces are in the repositories.</p>
 <div class="steps">
-<div><h3>Project contract</h3><p>The game projects carry a <code>CLAUDE.md</code> and an <code>AGENTS.md</code>: current state, architecture and my standing rules. For example: “never publish, only save”, “keys only in environment variables”, “log every decision in the register”.</p></div>
-<div><h3>Cross-review</h3><p>Code written by Claude is reviewed by Codex under my brief: read only, no edits, do not open secrets. Every finding needs a code line and a concrete scenario. Fixes land as a separate commit that cites the review.</p></div>
-<div><h3>Sceptic pass</h3><p>What one model finds, a second one tries to refute. In the My Little Flower market audit, of 37 findings 30 were confirmed, 4 stayed uncertain and 3 were rejected. Only the confirmed ones went into work.</p></div>
-<div><h3>Decision register and audits</h3><p>Every finding and every decision of mine gets a number. The Mage Wars quality register has grown to 450+ entries, and 8 themed audits ran before release. In the ECSTASY code, 626 comments cite a decision of mine with its date.</p></div>
-<div><h3>Checks in the real environment</h3><p>Automated tests, benchmarks, runs in Roblox Studio over MCP, a mod check on a server with no player. Before a large change a backup is made, and the journal records separately what was verified and what was not yet.</p></div>
-<div><h3>A budget in dollars</h3><p>My Claude API scripts do not start a task unless there is money left for its review. The five My Little Flower pipelines cost $84.21. Of that, 19 development tasks produced 10,470 lines of code for $40.68.</p></div>
+<div><h3>Spec and acceptance criteria</h3><p>Every project carries a contract file: current state, architecture and my standing rules. For example: “never publish, only save”, “keys only in environment variables”, “log every decision in the register”. A task is done when it meets the criteria, not when the code compiles.</p></div>
+<div><h3>I read the diff, not only the tests</h3><p>In My Little Flower all tests were green after a round of fixes. Reading the full diff against the snapshot from before showed that coins were silently dropped from saves. Fixed and re-tested before release.</p></div>
+<div><h3>Independent review and refutation</h3><p>A second reviewer works under my brief: read only, no edits, do not open secrets, a code line and a concrete scenario for every finding. What does not survive an attempt to refute it is dropped: in one market audit 30 of 37 findings were confirmed and 3 rejected.</p></div>
+<div><h3>Release decision and budget</h3><p>Every finding and decision gets a number: 450+ entries in the Mage Wars register, 626 dated decisions in the ECSTASY code. The journal separates what is verified from what is not yet. Model costs are capped per task: five pipelines for My Little Flower cost $84.21.</p></div>
 </div>
-<div class="scroll"><table class="stack">
-<thead><tr><th>Tool</th><th>What I use it for</th></tr></thead>
-<tbody>
-<tr><td data-l="Tool"><b>Claude Code</b></td><td data-l="What I use it for">Main development: web, backend, Luau, mods in Lua and C++, installers; a custom skill and parallel worktree branches</td></tr>
-<tr><td data-l="Tool"><b>Codex / GPT</b></td><td data-l="What I use it for">Independent review, optimisation, a work journal (<code>GPT.md</code>), covers and art from my briefs</td></tr>
-<tr><td data-l="Tool"><b>Claude API</b></td><td data-l="What I use it for">Five Python pipelines of my own: Batch API, JSON-schema output, prompt caching, a budget cap</td></tr>
-<tr><td data-l="Tool"><b>Claude Agent SDK</b></td><td data-l="What I use it for">A script that runs audits and tasks from files with a dollar limit: 23 task files, 22 run logs</td></tr>
-<tr><td data-l="Tool"><b>Meshy AI</b></td><td data-l="What I use it for">3D models of heroes, creatures and bosses: batch generation over the API, rigs and animations</td></tr>
-<tr><td data-l="Tool"><b>Blender + Roblox Studio MCP</b></td><td data-l="What I use it for">Building, rigging and checking models; tests and scenes right in Studio; uploads through Open Cloud</td></tr>
-<tr><td data-l="Tool"><b>Image, video and music generation</b></td><td data-l="What I use it for">Covers, icons, banners, 13 ad videos for TikTok, a song for the trailer</td></tr>
-</tbody></table></div>
 </div></section>
 
 <section id="en-proof" class="band method"><div class="wrap">
@@ -592,27 +575,25 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <div class="scroll"><table class="stack">
 <thead><tr><th>Proof</th><th>Where</th><th>What it confirms</th></tr></thead>
 <tbody>
-<tr><td data-l="Proof">Git history</td><td data-l="Where">ECSTASY (471), Zomboid Doctor (100)</td><td data-l="What it confirms">Day-by-day progress with dates; 45 commits are authored as Claude</td></tr>
-<tr><td data-l="Proof">Rules for AI</td><td data-l="Where"><code>CLAUDE.md</code>, <code>AGENTS.md</code>, <code>GPT.md</code>, the <code>ean-finding</code> skill, review briefs</td><td data-l="What it confirms">My rules for the models and a journal of what they did</td></tr>
-<tr><td data-l="Proof">Reviews and audits</td><td data-l="Where">Codex reviews (51 + 92 findings), 8 Mage Wars audits, a register of 450+ entries, the bug hunt (157)</td><td data-l="What it confirms">Every AI step was checked, not accepted blindly</td></tr>
+<tr><td data-l="Proof">Git history</td><td data-l="Where">ECSTASY (471), Zomboid Doctor (100)</td><td data-l="What it confirms">Day-by-day progress with dates</td></tr>
+<tr><td data-l="Proof">Reviews and audits</td><td data-l="Where">Two code reviews (51 + 92 findings), 8 Mage Wars audits, a register of 450+ entries, the bug hunt (157)</td><td data-l="What it confirms">Every change was checked before release, not accepted blindly</td></tr>
 <tr><td data-l="Proof">Tests in front of you</td><td data-l="Where"><code>npm test</code>: 612 tests in 30 seconds; the 30/30 benchmark</td><td data-l="What it confirms">Quality can be checked by running it, not taken on trust</td></tr>
-<tr><td data-l="Proof">AI bills</td><td data-l="Where">Logs of five Claude API pipelines: $84.21, broken down by task</td><td data-l="What it confirms">I manage the model budget and know what each task costs</td></tr>
 <tr><td data-l="Proof">Published games</td><td data-l="Where"><a href="https://www.roblox.com/games/85986572372951">Mage Wars</a>, <a href="https://www.roblox.com/games/100600992202687">My Little Flower</a>, <a href="https://www.roblox.com/games/134959823888556">50 Storms</a></td><td data-l="What it confirms">A working product with a version history on Roblox</td></tr>
 <tr><td data-l="Proof">Google Play</td><td data-l="Where"><a href="https://play.google.com/store/apps/details?id=de.donernacht.app">Döner Nacht</a></td><td data-l="What it confirms">A published Android app with ads, GDPR consent and purchases</td></tr>
 <tr><td data-l="Proof">Live services</td><td data-l="Where"><a href="https://ecstasyevrima.com">ecstasyevrima.com</a>, <a href="https://zomboid.ecstasyevrima.com">zomboid.ecstasyevrima.com</a></td><td data-l="What it confirms">Production with payments, deployment and monitoring</td></tr>
-<tr><td data-l="Proof">Source assets</td><td data-l="Where">Meshy models (.glb, .fbx), .blend files, the Google Play build</td><td data-l="What it confirms">The pipeline from generation to game</td></tr>
+<tr><td data-l="Proof">Source assets</td><td data-l="Where">Meshy models (.glb, .fbx), .blend files, the Google Play build</td><td data-l="What it confirms">The art pipeline from model to game</td></tr>
 </tbody></table></div>
 </div></section>
 
-<footer id="en-contact" class="band"><div class="wrap"><h2>Contact</h2><p class="lead">Looking for a role as a technical producer for AI-driven game development: at a studio with live games and services, at a game server host, or in a team building its development on AI agents. Also open to game designer roles. Write or call.</p><p class="contact"><span class="ci"><span>Phone</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Email</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Stanislav · portfolio, December 2026 · all projects built from scratch by a human and AI together</p></div></footer>
+<footer id="en-contact" class="band"><div class="wrap"><h2>Contact</h2><p class="lead">Looking for a role as a technical producer for games and game services: at a studio with live games, at a game server host, or in a team that builds with AI agents. Also open to game designer roles. Write or call.</p><p class="contact"><span class="ci"><span>Phone</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Email</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Stanislav · portfolio, December 2026</p></div></footer>
 </div>
 <div class="L" data-lang="de" lang="de">
 <nav><div class="wrap"><b>Stanislav</b><span class="links"><a href="#de-doctor">Zomboid Doctor</a><a href="#de-ecstasy">ECSTASY</a><a href="#de-mage">Mage Wars</a><a href="#de-flower">My Little Flower</a><a href="#de-storms">50 Storms</a><a href="#de-doner">Döner Nacht</a><a href="#de-proof">Nachweise</a><a href="#de-contact">Kontakt</a></span><div class="sw" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="de" aria-pressed="true">DE</button><button type="button" data-set="ru" aria-pressed="false">RU</button></div></div></nav>
 
 <header class="band"><div class="wrap">
 <p class="role">Portfolio · Dezember 2026</p>
-<h1>Stanislav, Technical Producer für KI-gestützte Spieleentwicklung</h1>
-<p class="lead">Ich entwerfe Spielsysteme, lege die Abnahmekriterien fest und entscheide, was veröffentlicht wird. Code, 3D-Modelle und Texte schreiben KI-Agenten nach meinen Regeln. Ein Beispiel: Für Project-Zomboid-Server habe ich einen Dienst gebaut, der ein Mod-Update auf einem eigenen Prüfstand testet, bevor der Server neu startet. Oktober bis Dezember 2026: zwei laufende Dienste, zwei Roblox-Spiele, der erste Akt eines dritten und ein Spiel bei Google Play.</p>
+<h1>Stanislav, Technical Producer für Spiele und Spieledienste</h1>
+<p class="lead">Ich entwerfe Spielsysteme, lege die Abnahmekriterien fest und entscheide, was veröffentlicht wird. Ein Beispiel: Für Project-Zomboid-Server habe ich einen Dienst gebaut, der ein Mod-Update auf einem eigenen Prüfstand testet, bevor der Server neu startet. Oktober bis Dezember 2026: zwei laufende Dienste, zwei Roblox-Spiele, der erste Akt eines dritten und ein Spiel bei Google Play.</p>
 <p class="cta"><a href="#de-bench" class="pri">Diagnose-Benchmark von Zomboid Doctor</a><a href="#de-mage">So funktioniert der Kampf in Mage Wars</a><a href="#de-contact">Kontakt aufnehmen</a></p>
 <p class="contact"><span class="ci"><span>Telefon</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>E-Mail</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p>
 <div class="mosaic">
@@ -624,12 +605,12 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <a class="tile sq" href="#de-doner"><img src="img/dn-icon.jpg" alt="App-Icon von Döner Nacht aus Google Play"><span>Döner Nacht<small>Google Play, Version 1.3</small></span></a>
 </div>
 <div class="figs">
-<div><strong>370k+</strong>Zeilen Code in vier Projekten, ohne Übersetzungswörterbücher</div>
-<div><strong>570+</strong>Git-Commits in 6 Wochen</div>
-<div><strong>≈1.200</strong>automatische Tests in den zwei Webdiensten</div>
 <div><strong>3 + 1</strong>Spiele veröffentlicht, beim vierten ist der erste Akt spielbar</div>
-<div><strong>5</strong>eigene Pipelines auf der Claude API</div>
-<div><strong>6+</strong>KI-Werkzeuge in einer Kette</div>
+<div><strong>5.109</strong>The-Isle-Server, die ECSTASY live überwacht</div>
+<div><strong>30/30</strong>Fehlerszenarien im Benchmark von Zomboid Doctor richtig diagnostiziert</div>
+<div><strong>≈1.200</strong>automatische Tests in den zwei Webdiensten</div>
+<div><strong>570+</strong>Git-Commits in 6 Wochen</div>
+<div><strong>370k+</strong>Zeilen Code in vier Projekten, ohne Übersetzungswörterbücher</div>
 </div>
 </div></header>
 
@@ -663,10 +644,9 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <li><b>Zahlungen in eigenem Code</b><span>Prüfung der Stripe-Signatur, idempotente Webhooks, Erstattungen und Streitfälle sind ohne Fremdbibliotheken geschrieben. Es gibt ein Kabinett für Hoster.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>So hat die KI gearbeitet</h3>
-<p>Der Dienst entstand in drei Tagen im Zusammenspiel von Claude Code und Codex: 45 Commits tragen Claude als Autor, alle 100 seine Co-Autor-Zeile. Ich schreibe Codex einen Auftrag für ein unabhängiges Review: nur lesen, keine Geheimnisse öffnen, nicht mit der Produktion verbinden, zu jedem Fund eine Codezeile und ein Szenario.</p>
-<p>Das Review vom 1. Dezember ergab 51 bestätigte Funde, eine eigene Missbrauchsprüfung weitere 92; alle sind geschlossen. Der Vergleich mit einem Wettbewerber lief auf vier echten Logs.</p>
-<ul class="proof"><li>git: 100 Commits, 45 davon mit Claude als Autor</li><li><code>docs/review-2026-12-01.md</code>, <code>docs/abuse-2026-12-01.md</code></li><li><code>docs/review-task-codex-2026-12-02.md</code>: Regeln für den Reviewer</li><li><code>bench/</code>: reproduzierbarer Benchmark</li><li><code>docs/compare-supercraft-2026-12-01.md</code></li></ul></div></div>
+<div class="ai"><h3>Prüfung und Release</h3>
+<p>Vor dem Start am 1. Dezember lief der Code durch zwei unabhängige Reviews: 51 bestätigte Funde im allgemeinen und 92 in einer eigenen Missbrauchsprüfung. Alle 143 sind geschlossen, jede Korrektur verweist auf ihren Fund. Der Vergleich mit einem Wettbewerber lief auf vier echten Logs.</p>
+<ul class="proof"><li>git: 100 Commits in drei Tagen</li><li><code>docs/review-2026-12-01.md</code>, <code>docs/abuse-2026-12-01.md</code></li><li><code>bench/</code>: reproduzierbarer Benchmark</li><li><code>docs/compare-supercraft-2026-12-01.md</code></li></ul></div></div>
 <details class="deep"><summary><span>So funktioniert es intern</span><small>Verursachersuche, Log-Engine, Wegwerf-Serverkopie, Rollback-Speicher, Härtung</small></summary>
 <p class="dintro">Den Kern bilden ein Wächter, der vor einem Neustart exakt den Server des Betreibers auf einer Wegwerfkopie startet, und ein Prüfer, der Logs so liest wie ein erfahrener Admin. Reines Node, keine Laufzeitabhängigkeiten.</p>
 <div class="dgrid">
@@ -741,10 +721,9 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <li><b>Der Dienst überwacht sich selbst</b><span>ein Wächter startet hängende Prozesse jede Minute neu und meldet es in Discord, verschlüsselte Backups gehen stündlich in die Cloud, die Websites der Käufer aktualisieren sich selbst.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>So hat die KI gearbeitet</h3>
-<p>Den Code schrieb Claude Code: parallele Worktree-Branches und mein eigener Skill <code>ean-finding</code> zur Analyse von Cheats. Das Modell führt ein Journal seiner Schlüsse, in dem jeder Eintrag als „gemessen“, „aus Quelle“ oder „abgeleitet“ markiert ist.</p>
-<p>Die Entscheidungen treffe ich, und das sieht man im Code: 626 Kommentare verweisen auf eine Entscheidung von mir mit Datum, weitere 122 auf Audits und Reviews. Codex prüft Änderungen unabhängig. Marktanalyse, UX-Audit und 13 Werbevideos für TikTok erstellte die KI nach meinen Briefings.</p>
-<ul class="proof"><li>git: 471 Commits, 20.10. – 03.12.2026</li><li><code>docs/</code>: 74 Dateien: Start, VPS, Marktforschung, juristische Entwürfe</li><li><code>docs/ean-conclusions.md</code> und ein Cheat-Katalog mit 534 Zeilen</li><li><code>.claude/skills/ean-finding</code>: mein Skill für den Agenten</li></ul></div></div>
+<div class="ai"><h3>Prüfung und Release</h3>
+<p>Die Entscheidungen treffe ich, und das sieht man im Code: 626 Kommentare verweisen auf eine Entscheidung von mir mit Datum, weitere 122 auf Audits und Reviews. In der Anti-Cheat-Forschung ist jeder Schluss als „gemessen“, „aus Quelle“ oder „abgeleitet“ markiert, und eine Bann-Regel geht erst live, wenn ein Replay über gespeicherte Treffer keinen ehrlichen Spieler erfasst.</p>
+<ul class="proof"><li>git: 471 Commits, 20.10. – 03.12.2026</li><li><code>docs/</code>: 74 Dateien: Start, VPS, Marktforschung, juristische Entwürfe</li><li><code>docs/ean-conclusions.md</code> und ein Cheat-Katalog mit 534 Zeilen</li></ul></div></div>
 <details class="deep"><summary><span>So funktioniert es intern: das Spiel und die Unreal Engine</span><small>native C++-Mods, Linux-Hosting, Dateibrücke, Spielmodelle und Shader im Browser, 3D-Insel</small></summary>
 <p class="dintro">Die Plattform liest einen Spielserver nicht nur von außen aus. Sie betreibt eigene Mods in The Isle Evrima, einem UE5-Spiel, auf Windows- und Linux-Hosts und baut die Modelle, den Haut-Shader und die Insel des Spiels im Browser nach.</p>
 <div class="dgrid">
@@ -785,7 +764,7 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <h2>Mage Wars: Ascension, eine PvP-Magierarena auf Roblox</h2>
 <p class="kicker">Erschienen am 19. November 2026 · Roblox · Luau + Rojo</p>
 <p>Dark Fantasy: Der Spieler wählt eines von 24 Elementen, stellt ein Zauber-Set zusammen und kämpft in nächtlichen gotischen Arenen. Modi: FFA, Teams 8 gegen 8, Überleben gegen Zombies, Duelle und ein Weltboss-Drache. Die Oberfläche gibt es in 16 Sprachen.</p>
-<ul class="tags"><li>Luau</li><li>Rojo</li><li>DataStore</li><li>MemoryStore</li><li>EditableMesh</li><li>Meshy AI</li><li>Claude Agent SDK</li><li>Roblox Studio MCP</li></ul>
+<ul class="tags"><li>Luau</li><li>Rojo</li><li>DataStore</li><li>MemoryStore</li><li>EditableMesh</li><li>Meshy AI</li><li>Roblox Studio MCP</li></ul>
 <div class="facts">
 <div><strong>≈112.000</strong>Zeilen Luau in 278 Dateien</div>
 <div><strong>264</strong>Aktionen: 24 Elemente × 11</div>
@@ -821,10 +800,9 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <li><b>Eine Art-Pipeline im Code</b><span>178 Skripte: Stapelgenerierung in Meshy, Auto-Skinning, Umfärben und eine Pflichtprüfung der Posen vor dem Upload.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>So hat die KI gearbeitet</h3>
-<p>Claude Code schrieb und prüfte den Code direkt in Studio über MCP; die Testbrücke hat 53 Befehle. Audits startet mein Skript auf dem Claude Agent SDK: 23 Aufgabendateien, jede mit Dollar-Limit, und 22 Laufprotokolle.</p>
-<p>Codex führt sein eigenes Journal <code>GPT.md</code>, in dem offen steht, welcher Test ungültig war und was noch ungeprüft ist. Meine Regel im Projektvertrag: Die KI speichert den Place nur, veröffentlichen tue ich selbst.</p>
-<ul class="proof"><li><code>CLAUDE.md</code>, <code>AGENTS.md</code>, <code>GPT.md</code>: Verträge und Journale</li><li><code>docs/audits/</code>: 8 Release-Audits</li><li><code>docs/QC_REGISTER.md</code>: über 450 Funde und Entscheidungen</li><li><code>tools/agent/</code>: Aufgaben und Laufprotokolle</li><li>55 Sicherungen vor großen Änderungen</li></ul></div></div>
+<div class="ai"><h3>Prüfung und Release</h3>
+<p>Das Release am 19. November hing an einem Qualitätsregister: über 450 Funde und Entscheidungen, 8 thematische Audits und 56 Korrekturen. Die Projektregel: Werkzeuge dürfen den Place nur speichern, veröffentlichen tue ich selbst. Im Arbeitsjournal steht offen, welcher Test ungültig war und was noch ungeprüft ist.</p>
+<ul class="proof"><li><code>docs/audits/</code>: 8 Release-Audits</li><li><code>docs/QC_REGISTER.md</code>: über 450 Funde und Entscheidungen</li><li>eine Testbrücke in Studio mit 53 Befehlen</li><li>55 Sicherungen vor großen Änderungen</li></ul></div></div>
 <details class="deep"><summary><span>So funktioniert es intern</span><small>autoritativer Kampf, Netzwerk- und Bewegungs-Anti-Cheat, Spielstände, Cinematics, Drachen-Rig</small></summary>
 <p class="dintro">Der Client sagt nur „wirke X auf diesen Punkt“. Alles andere, von Reichweite und Sichtlinie bis zu Betäubungen und Schaden, entscheidet der Server.</p>
 <div class="dgrid">
@@ -880,9 +858,8 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <li><b>Sicherheit und Roblox-Regeln</b><span>ein Kauf wird genau einmal gutgeschrieben, der Markt zwischen Servern läuft über MemoryStore, Text wird gefiltert. <code>PolicyService</code>: Wo bezahlte Zufallsgegenstände eingeschränkt sind, werden sie nicht verkauft.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>So hat die KI gearbeitet</h3>
-<p>Hier habe ich einen eigenen Orchestrator gebaut: Das Modell bekommt Aufgabe, Plan und nur die nötigen Skripte und fasst Netz und Spiel nie direkt an. Das Ergebnis kommt als Bericht und Patch, den ich selbst in Studio einspiele. Alle fünf Pipelines laufen über die Batch API mit Ausgabe nach JSON-Schema und kosteten 84,21 $.</p>
-<p>Nach dem Start habe ich den Trichter der Neulinge Schritt für Schritt ausgewertet: Das Audit ergab 96 Funde, jeden prüfte ein zweiter Agent nach. Die Modelle von Sonnenblume und Kaktus stammen aus Meshy, den Trailer schneidet ein Skript, der Song ist KI-generiert.</p>
+<div class="ai"><h3>Prüfung und Release</h3>
+<p>Nach den Korrekturen aus der Bug-Jagd habe ich den ganzen Diff gegen den Stand davor gelesen und eine Regression gefunden, die die Tests übersehen hatten: Coins gingen still aus Spielständen verloren. Vor dem Release behoben und neu getestet. Nach dem Start habe ich den Trichter der Neulinge Schritt für Schritt ausgewertet: 96 Funde, jeder ein zweites Mal geprüft.</p>
 <ul class="proof"><li><code>razrabotka/razrabotka.py</code>, <code>zadanie.md</code>, Arbeitsjournal</li><li><code>bughunt/rezultat/</code>: Bericht und Diff der Korrekturen</li><li><code>razrabotka/09_Audit.md</code>, <code>10_Audit_i_plan_v_top.md</code></li><li>8 Dokumente zu Design, Wirtschaft und Markt</li></ul></div></div>
 <details class="deep"><summary><span>So funktioniert es intern</span><small>KI-Entwicklungspipeline, atomarer Installer, Fehlersuche, Marktsicherheit, Blumengedächtnis</small></summary>
 <p class="dintro">Der Großteil des Spielcodes entstand über meine eigene Pipeline auf der Claude API: Ein Modell schreibt, ein zweiter Durchgang prüft, und nichts gelangt in den Place, wenn es sich nicht sauber anwenden lässt und kompiliert.</p>
@@ -924,20 +901,20 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <ul class="feat">
 <li><b>Ein spielbarer erster Akt</b><span>Prolog, Hafen, Sammeln mit dem Boot, Sturmwellen, Harpune und Klassenfähigkeiten, Upgrades, der Boss Schere im fünften Sturm. Version 33 läuft von Anfang bis Ende ohne Skriptfehler.</span></li>
 <li><b>Design-Dokument auf Producer-Niveau</b><span>Spielschleife, Progression, Monetarisierung, Bindung nach Lebenstagen des Spielers, ein Live-Ops-Plan für 12 Wochen und eine Tabelle mit 8 Abwanderungssignalen.</span></li>
-<li><b>Architekturvertrag für KI-Coder</b><span><code>ARCHITECTURE.md</code>: was „fertig“ heißt, Phasen, Zahlen aus dem Design, Regeln für Monetarisierung, Speichern und Prüfung auf dem Server.</span></li>
+<li><b>Architekturvertrag vor dem Code</b><span><code>ARCHITECTURE.md</code>: was „fertig“ heißt, Phasen, Zahlen aus dem Design, Regeln für Monetarisierung, Speichern und Prüfung auf dem Server.</span></li>
 <li><b>Bestiarium aus Meshy</b><span>14 Monster sind in Blender geriggt, per Re-Import geprüft, über Open Cloud hochgeladen und haben die Moderation bestanden. Gehen und Laufen sind beim Ertrunkenen, beim Nebling und bei der Sirene fertig.</span></li>
 <li><b>Lokalisierung vom ersten Tag an</b><span>1.153 Schlüssel mit Pluralformen auf Russisch, Englisch, Spanisch und Portugiesisch. Die Regel: kein Text im Code.</span></li>
 <li><b>Anti-Cheat per Vertrag</b><span>jedes Netzwerk-Event läuft durch eine Hülle mit Limits, Typprüfung und Köder-Events.</span></li>
 <li><b>Vollständiges Store-Art-Paket</b><span>Logos EN/RU, 8 Cover, 36 Produkte, 17 Abzeichen, Icons und Pässe.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>So hat die KI gearbeitet</h3>
-<p>Zuerst half die KI, Design und Wirtschaft in sechs Dokumente zu gliedern. Daraus entstand der Vertrag, nach dem Agenten den Code direkt in Studio schreiben; <code>API.md</code> beschreibt 19 Server-Dienste. Modelle und Art sind generiert und von mir ausgewählt.</p>
+<div class="ai"><h3>Prüfung und Release</h3>
+<p>Zuerst kamen Design und Wirtschaft in sechs Dokumenten. Daraus habe ich vor dem ersten Code einen Architekturvertrag festgelegt: was „fertig“ heißt, Phasen, Zahlen aus dem Design, Regeln für Speichern und Serverprüfungen; <code>API.md</code> beschreibt 19 Server-Dienste. Jedes Modell und jedes Art-Asset habe ich ausgewählt und geprüft.</p>
 <ul class="proof"><li><code>00_ОГЛАВЛЕНИЕ.md</code> … <code>06_*.md</code></li><li><code>game/ARCHITECTURE.md</code>, <code>API.md</code></li><li><code>models/rigged/RIGS.md</code>: ein Steckbrief für jedes Rig</li><li><code>models/</code>: 41 FBX und Texturen</li></ul></div></div>
 <details class="deep"><summary><span>So funktioniert es intern</span><small>Netzwerkvertrag, Run-Director, Modell-Pipeline, Lokalisierung</small></summary>
-<p class="dintro">Ein Spiel für 1 bis 5 Spieler mit autoritativem Server. Mehrere KI-Agenten schreiben es parallel, deshalb wurde zuerst der Architekturvertrag festgelegt und erst danach Code geschrieben.</p>
+<p class="dintro">Ein Spiel für 1 bis 5 Spieler mit autoritativem Server. Mehrere Teile entstehen parallel, deshalb wurde zuerst der Architekturvertrag festgelegt und erst danach Code geschrieben.</p>
 <div class="dgrid">
-<article><h4>Netzwerkvertrag und Anti-Cheat</h4><p class="dprob">Mehrere Agenten schreiben ein Koop-Spiel. Es braucht eine Schnittstelle, die stabil bleibt, und einen Server, dem man keine fremden Daten unterschieben kann.</p><ol><li>Ein fester Baum: gemeinsame Module Config, Net, Util und Loc; alles, was ein Run erzeugt, liegt in einem Ordner, der am Ende geleert wird.</li><li>Der gemeinsame Zustand liegt als Attribute auf einem <code>GameState</code>-Objekt (24 Stück: Phase, ihr Ende nach Serveruhr, Sturm, Akt, Treibstoff, Lichtradius, Boss-Leben). Jedes Attribut hat genau einen besitzenden Dienst, Clients lesen nur.</li><li>Die Namen der Remotes stehen vorab fest: 24 vom Client, 10 zum Client, 1 Funktion. Jeder läuft durch den Wrapper <code>Net.OnServer</code>: 10 pro Sekunde mit ×2 Puffer, Typprüfung der Argumente (11 Typen, darunter endliche Zahlen, gültiges UTF-8 und Einheitsvektoren), keine überzähligen Argumente.</li><li>Honeypots: Remotes wie <code>AdminGiveShells</code>, die ein ehrlicher Client nie aufruft. Jeder Verstoß geht an den Anti-Cheat, der von Warnung über Ausschluss aus dem Run bis zum Kick eskaliert.</li><li>Regeln für Robustheit: Dienste laden einander nicht beim Start (keine Zyklen), jeder Start läuft in <code>pcall</code>, alle Balance-Zahlen stehen in der Konfiguration, nicht im Code.</li></ol><p class="dnum">24 + 10 + 1 Remotes, jeder mit einem Besitzer</p><p class="dsrc">game/ARCHITECTURE.md, game/API.md</p></article>
+<article><h4>Netzwerkvertrag und Anti-Cheat</h4><p class="dprob">Mehrere Teile eines Koop-Spiels entstehen parallel. Es braucht eine Schnittstelle, die stabil bleibt, und einen Server, dem man keine fremden Daten unterschieben kann.</p><ol><li>Ein fester Baum: gemeinsame Module Config, Net, Util und Loc; alles, was ein Run erzeugt, liegt in einem Ordner, der am Ende geleert wird.</li><li>Der gemeinsame Zustand liegt als Attribute auf einem <code>GameState</code>-Objekt (24 Stück: Phase, ihr Ende nach Serveruhr, Sturm, Akt, Treibstoff, Lichtradius, Boss-Leben). Jedes Attribut hat genau einen besitzenden Dienst, Clients lesen nur.</li><li>Die Namen der Remotes stehen vorab fest: 24 vom Client, 10 zum Client, 1 Funktion. Jeder läuft durch den Wrapper <code>Net.OnServer</code>: 10 pro Sekunde mit ×2 Puffer, Typprüfung der Argumente (11 Typen, darunter endliche Zahlen, gültiges UTF-8 und Einheitsvektoren), keine überzähligen Argumente.</li><li>Honeypots: Remotes wie <code>AdminGiveShells</code>, die ein ehrlicher Client nie aufruft. Jeder Verstoß geht an den Anti-Cheat, der von Warnung über Ausschluss aus dem Run bis zum Kick eskaliert.</li><li>Regeln für Robustheit: Dienste laden einander nicht beim Start (keine Zyklen), jeder Start läuft in <code>pcall</code>, alle Balance-Zahlen stehen in der Konfiguration, nicht im Code.</li></ol><p class="dnum">24 + 10 + 1 Remotes, jeder mit einem Besitzer</p><p class="dsrc">game/ARCHITECTURE.md, game/API.md</p></article>
 <article><h4>Run-Director: Phasen, Wellen, Bosse</h4><p class="dprob">Ein Run aus Akten zu 5 Stürmen in einer Kampagne mit 50 Stürmen braucht einen Regisseur, auf dessen Signale alle anderen Systeme reagieren.</p><ol><li>19 Serverdienste starten in fester Reihenfolge, von Analytik und Speicherständen bis zu Hafen und Tutorial.</li><li>RunDirector ist ein Zustandsautomat: Flaute 150 s, Omen 15 s, Sturm 135 s (Boss 180 s), Auswertung 10 s. Alle Dauern werden für schnelle Tests durch einen Zeitfaktor geteilt.</li><li>Wellenbudget = 10 × Sturmnummer × Teamfaktor; jede Kreatur kostet 1, 2, 3 oder 5 Punkte. Die Schwierigkeit im Akt verläuft als Sägezahn: Stürme 1 und 3 leichter, 2 und 4 schwerer, 5 ist der Boss.</li><li>Jeder Boss ist ein Plug-in-Modul mit derselben Schnittstelle (Init, Tick, ModifyDamage, OnBlind, OnDeath). Schwachstellen sind eigene Modelle, einen Harpunentreffer ordnet der Server über den Einschlagpunkt zu. Ausholbewegungen werden mindestens 1,2 s angekündigt.</li><li>Käufe sind idempotent: Das Profil wird mit Session-Lock gespeichert, die Vergabe meldet „vergeben“, „bereits vergeben“ oder „Fehler“.</li></ol><p class="dnum">19 Dienste, 16 Arten von Boss-Effekten</p><p class="dsrc">game/API.md, 01_Концепция_и_геймплей.md</p></article>
 <article><h4>3D-Modell-Pipeline: Rigging, Upload, Prüfung</h4><p class="dprob">KI-generierte Modelle kommen ohne Skelett oder mit schlechten Gewichten, in Roblox müssen sie sich aber ohne Risse bewegen.</p><ol><li>Jedes Modell bekommt ein Skelett mit Root-Knochen auf Bodenhöhe und dokumentierten Drehachsen.</li><li>Jedes FBX wird erneut in Blender importiert und geprüft: alle Vertices gewichtet, höchstens 4 Einflüsse, normalisierte Gewichte, Textur 2048², etwa 1 m an der längsten Seite.</li><li>Gewichtskorrekturen: Mesh-Inseln sind auf ihre eigenen Knochen beschränkt, Tentakel bekommen geodätische Gewichte (Abstand über die Oberfläche), die Qualle bekam 4 Schirmknochen zum Pulsieren.</li><li>Der Upload zu Roblox läuft über Open Cloud. Maßstab und Drehung nach dem Import werden gemessen, nicht geraten: Das Modell wird außerhalb der Welt geladen, Grenzen und Vertices werden gelesen, der Mittelpunkt mit der Quelle verglichen, die Kopie gelöscht.</li><li>Open Cloud nimmt keine Animationen als FBX an, deshalb werden Kreaturen prozedural im Client animiert, die Ausholbewegungen synchronisiert der Server über Attribute.</li></ol><p class="dnum">14 Rigs, 355 Knochen, alle 14 von der Moderation freigegeben</p><p class="dsrc">models/rigged/RIGS.md, models/assets.json</p></article>
 <article><h4>Lokalisierung über Tokens</h4><p class="dprob">Die Ausgangssprache ist Russisch mit drei Pluralformen, und der Server darf keinen Text in der Sprache des Spielers bauen.</p><ol><li>Der Server schickt statt Text ein Token: Schlüssel plus Argumente. Ein Token kann in eine Benachrichtigung, ein Attribut oder ein Schild über einem Objekt.</li><li>Der Client beobachtet die Texteigenschaften der Oberfläche und ersetzt Tokens durch Strings in der Sprache des jeweiligen Spielers.</li><li>Pluralformen werden nach der ersten Zahl in den Argumenten gewählt: one/few/many für Russisch, one/other für Englisch.</li><li>Strings tragen Kontext für Übersetzer (Längenlimits, Platzhalterregeln), Bossnamen haben grammatische Fälle.</li></ol><p class="dnum">1.153 Schlüssel × 4 Sprachen, 116 Plural-Schlüssel</p><p class="dsrc">game/loc/source_ru.json, en.json, es.json, pt.json</p></article>
@@ -981,8 +958,8 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <li><b>Build mit einem Befehl</b><span><code>build.mjs</code> mit 91 Zeilen, ohne Bundler und Framework, baut die Offline-Version mit Schriften, die Website mit Datenschutz, Impressum und <code>app-ads.txt</code> sowie die Browser-Version.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>So hat die KI gearbeitet</h3>
-<p>Spiel, Website, Store-Texte und die Schritt-für-Schritt-Anleitung zur Veröffentlichung schrieb die KI unter meiner Kontrolle. Screenshots und Grafiken habe ich nach den Vorgaben von Google Play abgenommen: Zeichenlimits und Größen.</p>
+<div class="ai"><h3>Prüfung und Release</h3>
+<p>Das Release habe ich nach den Vorgaben von Google Play abgenommen: Zeichenlimits im Eintrag, Größen der Screenshots, DSGVO-Einwilligung und der Wechsel von Test- zu Live-Werbung. Store-Texte und die Schritt-für-Schritt-Anleitung zur Veröffentlichung liegen im Repository.</p>
 <ul class="proof"><li><code>PLAY-RELEASE.md</code>: Anleitung zur Veröffentlichung</li><li><code>store/listing.md</code>: Texte DE/EN</li><li><a href="https://play.google.com/store/apps/details?id=de.donernacht.app">Seite bei Google Play</a></li></ul></div></div>
 <details class="deep"><summary><span>So funktioniert es intern</span><small>per Code gezeichnete Grafik, synthetisierter Ton, Beat-Erkennung, Werbung und Käufe</small></summary>
 <p class="dintro">Eine HTML-Datei mit rund 4.000 Zeilen, mit Capacitor als Android-App verpackt. Keine Sprite-Sheets: Alles auf dem Bildschirm wird per Code gezeichnet.</p>
@@ -1001,27 +978,14 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 </div></section>
 
 <section id="de-method" class="band method"><div class="wrap">
-<h2>So steuere ich die KI</h2>
-<p class="lead">Das Modell schreibt Code, 3D-Modelle und Texte, aber Entscheidungen, Abnahme und Verantwortung bleiben bei mir. Dieser Ablauf ist in allen sechs Projekten gleich, und seine Spuren liegen in den Repositories.</p>
+<h2>So arbeite ich</h2>
+<p class="lead">Ich entwickle mit KI-Coding-Agenten (Claude Code, Codex, Claude API). Mein Teil ist das, was sie nicht können: Spezifikation, Abnahmekriterien, Review und die Entscheidung über das Release. Dieser Ablauf ist in allen sechs Projekten gleich, und seine Spuren liegen in den Repositories.</p>
 <div class="steps">
-<div><h3>Projektvertrag</h3><p>In den Spielprojekten liegen <code>CLAUDE.md</code> und <code>AGENTS.md</code>: Stand, Architektur und meine festen Regeln. Zum Beispiel: „nie veröffentlichen, nur speichern“, „Schlüssel nur in Umgebungsvariablen“, „jede Entscheidung ins Register eintragen“.</p></div>
-<div><h3>Gegenseitiges Review</h3><p>Code von Claude prüft Codex nach meinem Auftrag: nur lesen, nichts ändern, keine Geheimnisse öffnen. Jeder Fund braucht eine Codezeile und ein konkretes Szenario. Korrekturen kommen als eigener Commit mit Verweis auf das Review.</p></div>
-<div><h3>Skeptiker-Durchgang</h3><p>Was ein Modell findet, versucht ein zweites zu widerlegen. Im Marktaudit von My Little Flower wurden von 37 Funden 30 bestätigt, 4 blieben offen und 3 wurden verworfen. In die Arbeit gingen nur die bestätigten.</p></div>
-<div><h3>Entscheidungsregister und Audits</h3><p>Jeder Fund und jede meiner Entscheidungen bekommt eine Nummer. Das Qualitätsregister von Mage Wars ist auf über 450 Einträge gewachsen, vor dem Release liefen 8 thematische Audits. Im Code von ECSTASY verweisen 626 Kommentare auf eine Entscheidung von mir mit Datum.</p></div>
-<div><h3>Prüfung in der echten Umgebung</h3><p>Automatische Tests, Benchmarks, Läufe in Roblox Studio über MCP, eine Mod-Prüfung auf dem Server ohne Spieler. Vor einer großen Änderung gibt es eine Sicherung, und im Journal steht getrennt, was geprüft ist und was noch nicht.</p></div>
-<div><h3>Ein Budget in Dollar</h3><p>Meine Skripte auf der Claude API beginnen keine Aufgabe, wenn das Geld nicht für ihre Prüfung reicht. Die fünf Pipelines von My Little Flower kosteten 84,21 $. Davon lieferten 19 Entwicklungsaufgaben 10.470 Zeilen Code für 40,68 $.</p></div>
+<div><h3>Spezifikation und Abnahmekriterien</h3><p>Jedes Projekt hat eine Vertragsdatei: Stand, Architektur und meine festen Regeln. Zum Beispiel: „nie veröffentlichen, nur speichern“, „Schlüssel nur in Umgebungsvariablen“, „jede Entscheidung ins Register eintragen“. Eine Aufgabe ist fertig, wenn sie die Kriterien erfüllt, nicht wenn der Code kompiliert.</p></div>
+<div><h3>Ich lese den Diff, nicht nur die Tests</h3><p>In My Little Flower waren nach einer Runde Korrekturen alle Tests grün. Erst beim Lesen des ganzen Diffs gegen den Stand davor zeigte sich, dass Coins still aus Spielständen verloren gingen. Vor dem Release behoben und neu getestet.</p></div>
+<div><h3>Unabhängiges Review und Widerlegung</h3><p>Ein zweiter Reviewer arbeitet nach meinem Auftrag: nur lesen, nichts ändern, keine Geheimnisse öffnen, zu jedem Fund eine Codezeile und ein konkretes Szenario. Was einen Widerlegungsversuch nicht übersteht, fliegt raus: In einem Marktaudit wurden 30 von 37 Funden bestätigt und 3 verworfen.</p></div>
+<div><h3>Release-Entscheidung und Budget</h3><p>Jeder Fund und jede Entscheidung bekommt eine Nummer: über 450 Einträge im Register von Mage Wars, 626 datierte Entscheidungen im Code von ECSTASY. Im Journal steht getrennt, was geprüft ist und was noch nicht. Modellkosten haben pro Aufgabe eine Obergrenze: Fünf Pipelines für My Little Flower kosteten 84,21 $.</p></div>
 </div>
-<div class="scroll"><table class="stack">
-<thead><tr><th>Werkzeug</th><th>Wofür ich es einsetze</th></tr></thead>
-<tbody>
-<tr><td data-l="Werkzeug"><b>Claude Code</b></td><td data-l="Wofür ich es einsetze">Hauptentwicklung: Web, Backend, Luau, Mods in Lua und C++, Installer; ein eigener Skill und parallele Worktree-Branches</td></tr>
-<tr><td data-l="Werkzeug"><b>Codex / GPT</b></td><td data-l="Wofür ich es einsetze">Unabhängiges Review, Optimierung, Arbeitsjournal (<code>GPT.md</code>), Cover und Art nach meinen Briefings</td></tr>
-<tr><td data-l="Werkzeug"><b>Claude API</b></td><td data-l="Wofür ich es einsetze">Fünf eigene Python-Pipelines: Batch API, Ausgabe nach JSON-Schema, Prompt-Caching, Budgetgrenze</td></tr>
-<tr><td data-l="Werkzeug"><b>Claude Agent SDK</b></td><td data-l="Wofür ich es einsetze">Ein Skript, das Audits und Aufgaben aus Dateien mit Dollar-Limit startet: 23 Aufgabendateien, 22 Laufprotokolle</td></tr>
-<tr><td data-l="Werkzeug"><b>Meshy AI</b></td><td data-l="Wofür ich es einsetze">3D-Modelle von Helden, Kreaturen und Bossen: Stapelgenerierung über die API, Rigs und Animationen</td></tr>
-<tr><td data-l="Werkzeug"><b>Blender + Roblox Studio MCP</b></td><td data-l="Wofür ich es einsetze">Bau, Rigging und Prüfung der Modelle; Tests und Szenen direkt in Studio; Upload über Open Cloud</td></tr>
-<tr><td data-l="Werkzeug"><b>Bild-, Video- und Musikgenerierung</b></td><td data-l="Wofür ich es einsetze">Cover, Icons, Banner, 13 Werbevideos für TikTok, ein Song für den Trailer</td></tr>
-</tbody></table></div>
 </div></section>
 
 <section id="de-proof" class="band method"><div class="wrap">
@@ -1032,27 +996,25 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <div class="scroll"><table class="stack">
 <thead><tr><th>Nachweis</th><th>Wo</th><th>Was er belegt</th></tr></thead>
 <tbody>
-<tr><td data-l="Nachweis">Git-Historie</td><td data-l="Wo">ECSTASY (471), Zomboid Doctor (100)</td><td data-l="Was er belegt">Täglicher Arbeitsfortschritt mit Datum; 45 Commits tragen Claude als Autor</td></tr>
-<tr><td data-l="Nachweis">Regeln für die KI</td><td data-l="Wo"><code>CLAUDE.md</code>, <code>AGENTS.md</code>, <code>GPT.md</code>, der Skill <code>ean-finding</code>, Review-Aufträge</td><td data-l="Was er belegt">Meine Regeln für die Modelle und ein Journal dessen, was sie getan haben</td></tr>
-<tr><td data-l="Nachweis">Reviews und Audits</td><td data-l="Wo">Codex-Reviews (51 + 92 Funde), 8 Audits von Mage Wars, Register mit über 450 Einträgen, Bug-Jagd (157)</td><td data-l="Was er belegt">Jeder Schritt der KI wurde geprüft, nicht blind übernommen</td></tr>
+<tr><td data-l="Nachweis">Git-Historie</td><td data-l="Wo">ECSTASY (471), Zomboid Doctor (100)</td><td data-l="Was er belegt">Täglicher Arbeitsfortschritt mit Datum</td></tr>
+<tr><td data-l="Nachweis">Reviews und Audits</td><td data-l="Wo">Zwei Code-Reviews (51 + 92 Funde), 8 Audits von Mage Wars, Register mit über 450 Einträgen, Bug-Jagd (157)</td><td data-l="Was er belegt">Jede Änderung wurde vor dem Release geprüft, nicht blind übernommen</td></tr>
 <tr><td data-l="Nachweis">Tests vor Ihren Augen</td><td data-l="Wo"><code>npm test</code>: 612 Tests in 30 Sekunden; Benchmark 30/30</td><td data-l="Was er belegt">Qualität lässt sich durch Ausführen prüfen, nicht nur glauben</td></tr>
-<tr><td data-l="Nachweis">KI-Rechnungen</td><td data-l="Wo">Protokolle von fünf Claude-API-Pipelines: 84,21 $, nach Aufgaben aufgeschlüsselt</td><td data-l="Was er belegt">Ich steuere das Budget der Modelle und kenne den Preis jeder Aufgabe</td></tr>
 <tr><td data-l="Nachweis">Veröffentlichte Spiele</td><td data-l="Wo"><a href="https://www.roblox.com/games/85986572372951">Mage Wars</a>, <a href="https://www.roblox.com/games/100600992202687">My Little Flower</a>, <a href="https://www.roblox.com/games/134959823888556">50 Storms</a></td><td data-l="Was er belegt">Ein funktionierendes Produkt mit Versionshistorie in Roblox</td></tr>
 <tr><td data-l="Nachweis">Google Play</td><td data-l="Wo"><a href="https://play.google.com/store/apps/details?id=de.donernacht.app">Döner Nacht</a></td><td data-l="Was er belegt">Eine veröffentlichte Android-App mit Werbung, DSGVO-Einwilligung und Käufen</td></tr>
 <tr><td data-l="Nachweis">Laufende Dienste</td><td data-l="Wo"><a href="https://ecstasyevrima.com">ecstasyevrima.com</a>, <a href="https://zomboid.ecstasyevrima.com">zomboid.ecstasyevrima.com</a></td><td data-l="Was er belegt">Produktion mit Zahlung, Deployment und Monitoring</td></tr>
-<tr><td data-l="Nachweis">Quell-Assets</td><td data-l="Wo">Meshy-Modelle (.glb, .fbx), .blend-Dateien, der Build für Google Play</td><td data-l="Was er belegt">Die Pipeline von der Generierung bis ins Spiel</td></tr>
+<tr><td data-l="Nachweis">Quell-Assets</td><td data-l="Wo">Meshy-Modelle (.glb, .fbx), .blend-Dateien, der Build für Google Play</td><td data-l="Was er belegt">Die Art-Pipeline vom Modell bis ins Spiel</td></tr>
 </tbody></table></div>
 </div></section>
 
-<footer id="de-contact" class="band"><div class="wrap"><h2>Kontakt</h2><p class="lead">Ich suche eine Stelle als Technical Producer für KI-gestützte Spieleentwicklung: in einem Studio mit laufenden Spielen und Diensten, bei einem Hoster für Spieleserver oder in einem Team, das seine Entwicklung auf KI-Agenten aufbaut. Offen auch für Rollen als Game Designer. Schreiben Sie mir oder rufen Sie an.</p><p class="contact"><span class="ci"><span>Telefon</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>E-Mail</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Stanislav · Portfolio, Dezember 2026 · alle Projekte von Grund auf im Zusammenspiel von Mensch und KI entstanden</p></div></footer>
+<footer id="de-contact" class="band"><div class="wrap"><h2>Kontakt</h2><p class="lead">Ich suche eine Stelle als Technical Producer für Spiele und Spieledienste: in einem Studio mit laufenden Spielen, bei einem Hoster für Spieleserver oder in einem Team, das mit KI-Agenten entwickelt. Offen auch für Rollen als Game Designer. Schreiben Sie mir oder rufen Sie an.</p><p class="contact"><span class="ci"><span>Telefon</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>E-Mail</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Stanislav · Portfolio, Dezember 2026</p></div></footer>
 </div>
 <div class="L" data-lang="ru" lang="ru">
 <nav><div class="wrap"><b>Станислав</b><span class="links"><a href="#ru-doctor">Zomboid Doctor</a><a href="#ru-ecstasy">ECSTASY</a><a href="#ru-mage">Mage Wars</a><a href="#ru-flower">My Little Flower</a><a href="#ru-storms">50 Storms</a><a href="#ru-doner">Döner Nacht</a><a href="#ru-proof">Доказательства</a><a href="#ru-contact">Контакты</a></span><div class="sw" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="de" aria-pressed="false">DE</button><button type="button" data-set="ru" aria-pressed="true">RU</button></div></div></nav>
 
 <header class="band"><div class="wrap">
 <p class="role">Портфолио · декабрь 2026</p>
-<h1>Станислав, технический продюсер разработки игр на ИИ</h1>
-<p class="lead">Проектирую игровые системы, задаю критерии проверки и принимаю решение о выпуске. Код, модели и тексты пишут ИИ-агенты по моим правилам. Пример: для серверов Project Zomboid я сделал сервис, который проверяет обновление модов на отдельном стенде до перезапуска сервера. Октябрь — декабрь 2026: два живых сервиса, две игры на Roblox, первый акт третьей и игра в Google Play.</p>
+<h1>Станислав, технический продюсер игр и игровых сервисов</h1>
+<p class="lead">Проектирую игровые системы, задаю критерии проверки и принимаю решение о выпуске. Пример: для серверов Project Zomboid я сделал сервис, который проверяет обновление модов на отдельном стенде до перезапуска сервера. Октябрь — декабрь 2026: два живых сервиса, две игры на Roblox, первый акт третьей и игра в Google Play.</p>
 <p class="cta"><a href="#ru-bench" class="pri">Бенчмарк диагностики Zomboid Doctor</a><a href="#ru-mage">Как устроен бой в Mage Wars</a><a href="#ru-contact">Написать мне</a></p>
 <p class="contact"><span class="ci"><span>Телефон</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Почта</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p>
 <div class="mosaic">
@@ -1064,12 +1026,12 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <a class="tile sq" href="#ru-doner"><img src="img/dn-icon.jpg" alt="Иконка Döner Nacht из Google Play"><span>Döner Nacht<small>Google Play, версия 1.3</small></span></a>
 </div>
 <div class="figs">
-<div><strong>370k+</strong>строк кода в четырёх проектах, без словарей переводов</div>
-<div><strong>570+</strong>коммитов в git за 6 недель</div>
-<div><strong>≈1 200</strong>автотестов в двух веб-сервисах</div>
 <div><strong>3 + 1</strong>игры опубликованы, у четвёртой играбелен первый акт</div>
-<div><strong>5</strong>собственных конвейеров на Claude API</div>
-<div><strong>6+</strong>ИИ-инструментов в одной связке</div>
+<div><strong>5 109</strong>серверов The Isle под живым мониторингом ECSTASY</div>
+<div><strong>30/30</strong>сценариев поломки верно диагностированы в бенчмарке Zomboid Doctor</div>
+<div><strong>≈1 200</strong>автотестов в двух веб-сервисах</div>
+<div><strong>570+</strong>коммитов в git за 6 недель</div>
+<div><strong>370k+</strong>строк кода в четырёх проектах, без словарей переводов</div>
 </div>
 </div></header>
 
@@ -1103,10 +1065,9 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <li><b>Оплата своим кодом</b><span>проверка подписи Stripe, идемпотентные вебхуки, возвраты и споры написаны без сторонних библиотек. Есть кабинет хостера.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>Как работал ИИ</h3>
-<p>Сервис собран за три дня в связке Claude Code и Codex: 45 коммитов сделаны от имени Claude, все 100 помечены его соавторством. Я пишу Codex задание на независимое ревью: только чтение, секреты не открывать, к продакшену не подключаться, к каждой находке строка кода и сценарий.</p>
-<p>Ревью 1 декабря дало 51 подтверждённую находку, отдельный разбор злоупотреблений ещё 92; все закрыты. Сравнение с конкурентом проведено на четырёх реальных логах.</p>
-<ul class="proof"><li>git: 100 коммитов, 45 из них от имени Claude</li><li><code>docs/review-2026-12-01.md</code>, <code>docs/abuse-2026-12-01.md</code></li><li><code>docs/review-task-codex-2026-12-02.md</code>: правила для ревьюера</li><li><code>bench/</code>: воспроизводимый бенчмарк</li><li><code>docs/compare-supercraft-2026-12-01.md</code></li></ul></div></div>
+<div class="ai"><h3>Проверка и выпуск</h3>
+<p>До запуска 1 декабря код прошёл два независимых ревью: 51 подтверждённая находка в общем и 92 в отдельном разборе злоупотреблений. Все 143 закрыты, каждое исправление ссылается на свою находку. Сравнение с конкурентом проведено на четырёх реальных логах.</p>
+<ul class="proof"><li>git: 100 коммитов за три дня</li><li><code>docs/review-2026-12-01.md</code>, <code>docs/abuse-2026-12-01.md</code></li><li><code>bench/</code>: воспроизводимый бенчмарк</li><li><code>docs/compare-supercraft-2026-12-01.md</code></li></ul></div></div>
 <details class="deep"><summary><span>Как устроено изнутри</span><small>поиск виновника, движок разбора логов, одноразовая копия сервера, хранилище отката, защита</small></summary>
 <p class="dintro">Ядро — страж, который перед рестартом запускает точную копию сервера владельца на одноразовом стенде, и проверка, читающая логи так, как читал бы их опытный админ. Чистый Node, без зависимостей в рантайме.</p>
 <div class="dgrid">
@@ -1181,10 +1142,9 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <li><b>Сервис следит за собой</b><span>сторож раз в минуту перезапускает зависшие процессы и пишет в Discord, шифрованные бэкапы уходят в облако каждый час, сайты покупателей обновляются сами.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>Как работал ИИ</h3>
-<p>Код писал Claude Code: параллельные ветки worktree и собственный навык <code>ean-finding</code> для разбора читов. Модель ведёт журнал выводов, где каждая запись помечена «измерено», «из источника» или «выведено».</p>
-<p>Решения принимаю я, и это видно в коде: 626 комментариев ссылаются на моё решение с датой, ещё 122 на аудиты и ревью. Codex независимо ревьюит изменения. Рыночный анализ, UX-аудит и 13 рекламных роликов для TikTok ИИ готовил по моим брифам.</p>
-<ul class="proof"><li>git: 471 коммит, 20.10 — 03.12.2026</li><li><code>docs/</code>: 74 файла: запуск, VPS, исследование рынка, юридические черновики</li><li><code>docs/ean-conclusions.md</code> и каталог читов на 534 строки</li><li><code>.claude/skills/ean-finding</code>: мой навык для агента</li></ul></div></div>
+<div class="ai"><h3>Проверка и выпуск</h3>
+<p>Решения принимаю я, и это видно в коде: 626 комментариев ссылаются на моё решение с датой, ещё 122 на аудиты и ревью. В исследовании античита каждый вывод помечен «измерено», «из источника» или «выведено», а правило бана выходит в работу только после того, как прогон по сохранённым ударам не задел ни одного честного игрока.</p>
+<ul class="proof"><li>git: 471 коммит, 20.10 — 03.12.2026</li><li><code>docs/</code>: 74 файла: запуск, VPS, исследование рынка, юридические черновики</li><li><code>docs/ean-conclusions.md</code> и каталог читов на 534 строки</li></ul></div></div>
 <details class="deep"><summary><span>Как устроено изнутри: игра и Unreal Engine</span><small>нативные моды на C++, хостинг на Linux, файловый мост, модели и шейдер игры в браузере, 3D-остров</small></summary>
 <p class="dintro">Платформа не просто читает игровой сервер снаружи. Она запускает собственные моды внутри The Isle Evrima, игры на UE5, на хостах с Windows и Linux и воссоздаёт в браузере модели игры, шейдер кожи и остров.</p>
 <div class="dgrid">
@@ -1225,7 +1185,7 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <h2>Mage Wars: Ascension, PvP-арена магов на Roblox</h2>
 <p class="kicker">Вышла 19 ноября 2026 · Roblox · Luau + Rojo</p>
 <p>Тёмное фэнтези: игрок выбирает одну из 24 стихий, собирает набор заклинаний и сражается на ночных готических аренах. Режимы FFA, команды 8×8, выживание против зомби, дуэли и мировой босс-дракон. Интерфейс на 16 языках.</p>
-<ul class="tags"><li>Luau</li><li>Rojo</li><li>DataStore</li><li>MemoryStore</li><li>EditableMesh</li><li>Meshy AI</li><li>Claude Agent SDK</li><li>Roblox Studio MCP</li></ul>
+<ul class="tags"><li>Luau</li><li>Rojo</li><li>DataStore</li><li>MemoryStore</li><li>EditableMesh</li><li>Meshy AI</li><li>Roblox Studio MCP</li></ul>
 <div class="facts">
 <div><strong>≈112 тыс.</strong>строк Luau в 278 файлах</div>
 <div><strong>264</strong>приёма: 24 стихии × 11</div>
@@ -1261,10 +1221,9 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <li><b>Конвейер арта в коде</b><span>178 скриптов: пакетная генерация в Meshy, авто-скиннинг, перекраска и обязательная проверка поз перед загрузкой.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>Как работал ИИ</h3>
-<p>Claude Code писал и проверял код прямо в Studio через MCP: в тестовом мосте 53 команды. Аудиты запускает мой скрипт на Claude Agent SDK: 23 файла заданий, у каждого лимит в долларах, 22 журнала прогонов.</p>
-<p>Codex ведёт свой журнал <code>GPT.md</code>, где прямо записано, какой тест оказался негодным и что ещё не проверено. Моё правило в контракте проекта: ИИ только сохраняет место, публикую я сам.</p>
-<ul class="proof"><li><code>CLAUDE.md</code>, <code>AGENTS.md</code>, <code>GPT.md</code>: контракты и журналы</li><li><code>docs/audits/</code>: 8 релизных аудитов</li><li><code>docs/QC_REGISTER.md</code>: 450+ находок и решений</li><li><code>tools/agent/</code>: задания и журналы прогонов</li><li>55 резервных копий перед крупными правками</li></ul></div></div>
+<div class="ai"><h3>Проверка и выпуск</h3>
+<p>Релиз 19 ноября шёл через реестр качества: 450+ находок и решений, 8 тематических аудитов и 56 исправлений. Правило проекта: инструменты только сохраняют место, публикую я сам. В журнале работ прямо записано, какой тест оказался негодным и что ещё не проверено.</p>
+<ul class="proof"><li><code>docs/audits/</code>: 8 релизных аудитов</li><li><code>docs/QC_REGISTER.md</code>: 450+ находок и решений</li><li>тестовый мост в Studio на 53 команды</li><li>55 резервных копий перед крупными правками</li></ul></div></div>
 <details class="deep"><summary><span>Как устроено изнутри</span><small>авторитетный сервер в бою, античит сети и перемещения, сохранения, синематики, риг дракона</small></summary>
 <p class="dintro">Клиент сообщает только «примени X в эту точку». Всё остальное, от дальности и прямой видимости до оглушений и урона, решает сервер.</p>
 <div class="dgrid">
@@ -1320,9 +1279,8 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <li><b>Безопасность и правила Roblox</b><span>покупка выдаётся ровно один раз, рынок между серверами работает через MemoryStore, текст фильтруется. <code>PolicyService</code>: где платные случайные предметы запрещены, они не продаются.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>Как работал ИИ</h3>
-<p>Здесь я построил собственный оркестратор: модель получает задание, план и только нужные скрипты, а сеть и игру напрямую не трогает. Результат приходит отчётом и патчем, который я ставлю в Studio сам. Все пять конвейеров идут через Batch API с ответом по JSON-схеме и стоили $84,21.</p>
-<p>После запуска я разобрал воронку новичков по шагам: аудит дал 96 находок, каждую перепроверил второй агент. Модели подсолнуха и кактуса сделаны в Meshy, трейлер смонтирован скриптом, песня сгенерирована ИИ.</p>
+<div class="ai"><h3>Проверка и выпуск</h3>
+<p>После исправлений по охоте на баги я перечитал весь diff против снимка «до» и поймал регрессию, которую тесты пропустили: монеты молча пропадали из сохранений. Исправлено и перепроверено до релиза. После запуска я разобрал воронку новичков по шагам: 96 находок, каждая проверена второй раз.</p>
 <ul class="proof"><li><code>razrabotka/razrabotka.py</code>, <code>zadanie.md</code>, журнал работ</li><li><code>bughunt/rezultat/</code>: отчёт и diff правок</li><li><code>razrabotka/09_Audit.md</code>, <code>10_Audit_i_plan_v_top.md</code></li><li>8 документов по дизайну, экономике и рынку</li></ul></div></div>
 <details class="deep"><summary><span>Как устроено изнутри</span><small>конвейер разработки на ИИ, атомарный установщик, охота на баги, безопасность рынка, память цветка</small></summary>
 <p class="dintro">Большая часть кода игры написана через мой собственный конвейер на Claude API: модель пишет, второй проход проверяет, и ничего не попадает в плейс, если не применяется чисто и не компилируется.</p>
@@ -1364,20 +1322,20 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <ul class="feat">
 <li><b>Играбельный первый акт</b><span>пролог, порт, добыча на лодке, волны шторма, гарпун и способности классов, улучшения, босс Клешня на пятом шторме. Версия 33 проходит от начала до конца без ошибок скриптов.</span></li>
 <li><b>Дизайн-документ продюсерского уровня</b><span>игровой цикл, прогрессия, монетизация, удержание по дням жизни игрока, план лайв-опса на 12 недель и таблица из 8 сигналов оттока.</span></li>
-<li><b>Архитектурный контракт для ИИ-кодеров</b><span><code>ARCHITECTURE.md</code>: что значит «готово», фазы, числа из дизайна, правила монетизации, сохранений и проверки на сервере.</span></li>
+<li><b>Архитектурный контракт до кода</b><span><code>ARCHITECTURE.md</code>: что значит «готово», фазы, числа из дизайна, правила монетизации, сохранений и проверки на сервере.</span></li>
 <li><b>Бестиарий из Meshy</b><span>14 монстров заригованы в Blender, проверены повторным импортом, загружены через Open Cloud и прошли модерацию. Ходьба и бег готовы у Утопленника, Туманника и Сирены.</span></li>
 <li><b>Локализация с первого дня</b><span>1 153 ключа с формами множественного числа на русском, английском, испанском и португальском. Правило: никакого текста в коде.</span></li>
 <li><b>Античит по контракту</b><span>каждое сетевое событие идёт через обёртку с лимитами, проверкой типов и событиями-приманками.</span></li>
 <li><b>Полный набор стор-арта</b><span>логотипы EN/RU, 8 обложек, 36 товаров, 17 значков, иконки и пропуска.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>Как работал ИИ</h3>
-<p>Сначала ИИ помог разложить дизайн и экономику на шесть документов. Потом из них собран контракт, по которому агенты пишут код прямо в Studio; <code>API.md</code> описывает 19 серверных сервисов. Модели и арт сгенерированы и отобраны мной.</p>
+<div class="ai"><h3>Проверка и выпуск</h3>
+<p>Сначала дизайн и экономика были разложены на шесть документов. Из них до первой строки кода я зафиксировал контракт архитектуры: что значит «готово», фазы, числа из дизайна, правила сохранений и серверных проверок; <code>API.md</code> описывает 19 серверных сервисов. Каждую модель и каждый арт я отбирал и проверял сам.</p>
 <ul class="proof"><li><code>00_ОГЛАВЛЕНИЕ.md</code> … <code>06_*.md</code></li><li><code>game/ARCHITECTURE.md</code>, <code>API.md</code></li><li><code>models/rigged/RIGS.md</code>: паспорт каждого рига</li><li><code>models/</code>: 41 FBX и текстуры</li></ul></div></div>
 <details class="deep"><summary><span>Как устроено изнутри</span><small>сетевой контракт, директор забега, конвейер моделей, локализация</small></summary>
-<p class="dintro">Игра для 1–5 игроков с авторитетным сервером. Её пишут несколько ИИ-агентов параллельно, поэтому сначала был зафиксирован контракт архитектуры, и только потом код.</p>
+<p class="dintro">Игра для 1–5 игроков с авторитетным сервером. Несколько частей пишутся параллельно, поэтому сначала был зафиксирован контракт архитектуры, и только потом код.</p>
 <div class="dgrid">
-<article><h4>Сетевой контракт и защита от читов</h4><p class="dprob">Несколько агентов пишут одну кооперативную игру. Нужен неизменный интерфейс и сервер, которому нельзя навязать чужие данные.</p><ol><li>Фиксированное дерево: общие модули Config, Net, Util, Loc; всё, что создаёт забег, живёт в одной папке и стирается в конце.</li><li>Общее состояние лежит атрибутами на объекте <code>GameState</code> (24 атрибута: фаза, время её конца по серверным часам, шторм, акт, топливо, радиус света, здоровье босса). У каждого атрибута ровно один сервис-владелец, клиент только читает.</li><li>Имена удалённых вызовов заданы заранее: 24 от клиента, 10 к клиенту, 1 функция. Каждый проходит через обёртку <code>Net.OnServer</code>: лимит 10 в секунду с запасом ×2, проверка типов аргументов (11 типов, включая конечные числа, валидный UTF-8 и единичные векторы), запрет лишних аргументов.</li><li>Ловушки: вызовы вроде <code>AdminGiveShells</code>, которые честный клиент никогда не делает. Любое нарушение уходит в античит, который повышает меру: предупреждение, удаление из забега, кик.</li><li>Правила надёжности: сервисы не подключают друг друга при загрузке (нет циклов), каждый старт обёрнут в <code>pcall</code>, все числа баланса лежат в конфиге, а не в коде.</li></ol><p class="dnum">24 + 10 + 1 удалённых вызова, у каждого один владелец</p><p class="dsrc">game/ARCHITECTURE.md, game/API.md</p></article>
+<article><h4>Сетевой контракт и защита от читов</h4><p class="dprob">Части одной кооперативной игры пишутся параллельно. Нужен неизменный интерфейс и сервер, которому нельзя навязать чужие данные.</p><ol><li>Фиксированное дерево: общие модули Config, Net, Util, Loc; всё, что создаёт забег, живёт в одной папке и стирается в конце.</li><li>Общее состояние лежит атрибутами на объекте <code>GameState</code> (24 атрибута: фаза, время её конца по серверным часам, шторм, акт, топливо, радиус света, здоровье босса). У каждого атрибута ровно один сервис-владелец, клиент только читает.</li><li>Имена удалённых вызовов заданы заранее: 24 от клиента, 10 к клиенту, 1 функция. Каждый проходит через обёртку <code>Net.OnServer</code>: лимит 10 в секунду с запасом ×2, проверка типов аргументов (11 типов, включая конечные числа, валидный UTF-8 и единичные векторы), запрет лишних аргументов.</li><li>Ловушки: вызовы вроде <code>AdminGiveShells</code>, которые честный клиент никогда не делает. Любое нарушение уходит в античит, который повышает меру: предупреждение, удаление из забега, кик.</li><li>Правила надёжности: сервисы не подключают друг друга при загрузке (нет циклов), каждый старт обёрнут в <code>pcall</code>, все числа баланса лежат в конфиге, а не в коде.</li></ol><p class="dnum">24 + 10 + 1 удалённых вызова, у каждого один владелец</p><p class="dsrc">game/ARCHITECTURE.md, game/API.md</p></article>
 <article><h4>Директор забега: фазы, волны, боссы</h4><p class="dprob">Забег из актов по 5 штормов на кампанию в 50 штормов должен вести один режиссёр, а остальные системы реагировать на его сигналы.</p><ol><li>19 серверных сервисов запускаются в фиксированном порядке: от аналитики и сохранений до порта и обучения.</li><li>RunDirector — машина состояний: затишье 150 с, предзнаменование 15 с, шторм 135 с (босс 180 с), итоги 10 с. Все длительности делятся на коэффициент ускорения для быстрых тестов.</li><li>Бюджет волны = 10 × номер шторма × множитель команды; каждое существо стоит 1, 2, 3 или 5 очков. Сложность внутри акта идёт пилой: 1 и 3 легче, 2 и 4 тяжелее, 5 — босс.</li><li>Каждый босс — модуль-плагин с одинаковым интерфейсом (Init, Tick, ModifyDamage, OnBlind, OnDeath). Слабые места — отдельные модели, попадание гарпуна сервер разбирает по точке удара. Замах телеграфируется не короче 1,2 с.</li><li>Покупки идемпотентны: профиль сохраняется с блокировкой сессии, выдача покупки возвращает «выдано», «уже выдано» или «ошибка».</li></ol><p class="dnum">19 сервисов, 16 типов эффектов боссов</p><p class="dsrc">game/API.md, 01_Концепция_и_геймплей.md</p></article>
 <article><h4>Конвейер 3D-моделей: риггинг, загрузка, проверка</h4><p class="dprob">Сгенерированные ИИ модели приходят без скелета или с плохими весами, а в Roblox они должны двигаться без разрывов.</p><ol><li>Каждой модели строится скелет с корневой костью на уровне пола и задокументированными осями поворота.</li><li>Каждый FBX заново импортируется в Blender и проверяется: все вершины привязаны, не больше 4 влияний, веса нормализованы, текстура 2048², около 1 м по длинной стороне.</li><li>Исправления весов: острова меша ограничены своими костями, для щупалец — веса по геодезическому расстоянию по поверхности, медузе добавлены 4 кости купола для пульсации.</li><li>Загрузка в Roblox через Open Cloud. Масштаб и поворот после импорта измеряются, а не угадываются: модель грузится в объект вне мира, считываются габариты и вершины, центр сравнивается с исходником, копия удаляется.</li><li>Open Cloud не принимает анимации из FBX, поэтому существа анимируются процедурно на клиенте, а замах атаки синхронизирован атрибутами с сервера.</li></ol><p class="dnum">14 скелетов, 355 костей, все 14 прошли модерацию</p><p class="dsrc">models/rigged/RIGS.md, models/assets.json</p></article>
 <article><h4>Локализация через токены</h4><p class="dprob">Исходный язык русский, в нём три формы множественного числа, и сервер не должен собирать текст на языке игрока.</p><ol><li>Сервер отдаёт не текст, а токен: ключ плюс аргументы. Токен можно положить в уведомление, атрибут, табличку над объектом.</li><li>Клиент следит за текстовыми свойствами интерфейса и подменяет токены на строки языка конкретного игрока.</li><li>Формы множественного числа выбираются по первому числу в аргументах: для русского one/few/many, для английского one/other.</li><li>У строк есть контекст для переводчика: лимит длины и правила подстановок; у имён боссов есть падежи.</li></ol><p class="dnum">1153 ключа × 4 языка, 116 ключей множественного числа</p><p class="dsrc">game/loc/source_ru.json, en.json, es.json, pt.json</p></article>
@@ -1421,8 +1379,8 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <li><b>Сборка одной командой</b><span><code>build.mjs</code> на 91 строку без сборщика и фреймворков собирает офлайн-версию со шрифтами, сайт с privacy, Impressum и <code>app-ads.txt</code>, а также браузерную версию.</span></li>
 </ul>
 </div>
-<div class="ai"><h3>Как работал ИИ</h3>
-<p>Игра, сайт, тексты листинга и пошаговая инструкция публикации написаны ИИ под моим контролем. Скриншоты для стора и графику я принимал по требованиям Google Play: лимиты символов и размеры.</p>
+<div class="ai"><h3>Проверка и выпуск</h3>
+<p>Релиз я принимал по требованиям Google Play: лимиты символов в листинге, размеры скриншотов, согласие GDPR и переключение рекламы с тестовой на боевую. Тексты стора и пошаговая инструкция публикации лежат в репозитории.</p>
 <ul class="proof"><li><code>PLAY-RELEASE.md</code>: инструкция публикации</li><li><code>store/listing.md</code>: тексты DE/EN</li><li><a href="https://play.google.com/store/apps/details?id=de.donernacht.app">Страница в Google Play</a></li></ul></div></div>
 <details class="deep"><summary><span>Как устроено изнутри</span><small>графика кодом, синтезированный звук, детекция дропов, реклама и покупки</small></summary>
 <p class="dintro">Один HTML-файл примерно на 4 000 строк, обёрнутый в Android-приложение через Capacitor. Никаких спрайт-листов: всё на экране рисуется кодом.</p>
@@ -1441,27 +1399,14 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 </div></section>
 
 <section id="ru-method" class="band method"><div class="wrap">
-<h2>Как я управляю ИИ</h2>
-<p class="lead">Модель пишет код, модели и тексты, но решения, приёмка и ответственность остаются за мной. Этот порядок одинаков во всех шести проектах, и его следы лежат в репозиториях.</p>
+<h2>Как я работаю</h2>
+<p class="lead">Я разрабатываю вместе с ИИ-агентами (Claude Code, Codex, Claude API). Моя часть — то, чего они не умеют: спецификация, критерии приёмки, ревью и решение о выпуске. Этот порядок одинаков во всех шести проектах, и его следы лежат в репозиториях.</p>
 <div class="steps">
-<div><h3>Контракт проекта</h3><p>В игровых проектах лежат <code>CLAUDE.md</code> и <code>AGENTS.md</code>: состояние, архитектура, мои постоянные правила. Например: «никогда не публиковать, только сохранять», «ключи только в переменных окружения», «каждое решение записывать в реестр».</p></div>
-<div><h3>Перекрёстное ревью</h3><p>Код, написанный Claude, проверяет Codex по моему заданию: только чтение, без правок, секреты не открывать. К каждой находке нужна строка кода и конкретный сценарий. Исправления идут отдельным коммитом со ссылкой на ревью.</p></div>
-<div><h3>Проход скептика</h3><p>То, что нашла одна модель, вторая пытается опровергнуть. В аудите рынка My Little Flower из 37 находок 30 подтвердились, 4 остались под вопросом, 3 отвергнуты. В работу пошли только подтверждённые.</p></div>
-<div><h3>Реестр решений и аудиты</h3><p>Каждая находка и каждое моё решение получает номер. В Mage Wars реестр качества вырос до 450+ записей, перед релизом прошло 8 тематических аудитов. В коде ECSTASY 626 комментариев ссылаются на моё решение с датой.</p></div>
-<div><h3>Проверка в реальной среде</h3><p>Автотесты, бенчмарки, прогоны в Roblox Studio через MCP, проверка мода на сервере без игрока. Перед крупной правкой делается резервная копия, а в журнале отдельно записано, что проверено и что ещё нет.</p></div>
-<div><h3>Бюджет в долларах</h3><p>Мои скрипты на Claude API не начинают задачу, если денег не хватит на её проверку. Пять конвейеров My Little Flower стоили $84,21. Из них 19 задач разработки дали 10 470 строк кода за $40,68.</p></div>
+<div><h3>Спецификация и критерии приёмки</h3><p>В каждом проекте есть файл-контракт: состояние, архитектура, мои постоянные правила. Например: «никогда не публиковать, только сохранять», «ключи только в переменных окружения», «каждое решение записывать в реестр». Задача готова, когда выполнены критерии, а не когда код скомпилировался.</p></div>
+<div><h3>Читаю diff, а не только тесты</h3><p>В My Little Flower после раунда исправлений все тесты были зелёными. Только при чтении всего diff против снимка «до» стало видно, что монеты молча пропадают из сохранений. Исправлено и перепроверено до релиза.</p></div>
+<div><h3>Независимое ревью и опровержение</h3><p>Второй ревьюер работает по моему заданию: только чтение, без правок, секреты не открывать, к каждой находке строка кода и конкретный сценарий. Что не выдерживает попытки опровержения, отбрасывается: в одном аудите рынка из 37 находок подтвердились 30, а 3 отвергнуты.</p></div>
+<div><h3>Решение о выпуске и бюджет</h3><p>Каждая находка и каждое решение получает номер: 450+ записей в реестре Mage Wars, 626 решений с датой в коде ECSTASY. В журнале отдельно записано, что проверено и что ещё нет. Расходы на модели ограничены на каждую задачу: пять конвейеров My Little Flower стоили $84,21.</p></div>
 </div>
-<div class="scroll"><table class="stack">
-<thead><tr><th>Инструмент</th><th>Для чего я его использую</th></tr></thead>
-<tbody>
-<tr><td data-l="Инструмент"><b>Claude Code</b></td><td data-l="Для чего я его использую">Основная разработка: веб, бэкенд, Luau, моды на Lua и C++, установщики; собственный навык и параллельные ветки worktree</td></tr>
-<tr><td data-l="Инструмент"><b>Codex / GPT</b></td><td data-l="Для чего я его использую">Независимое ревью, оптимизация, журнал работ (<code>GPT.md</code>), обложки и арт по брифам</td></tr>
-<tr><td data-l="Инструмент"><b>Claude API</b></td><td data-l="Для чего я его использую">Пять собственных конвейеров на Python: Batch API, ответ по JSON-схеме, кэш промптов, потолок бюджета</td></tr>
-<tr><td data-l="Инструмент"><b>Claude Agent SDK</b></td><td data-l="Для чего я его использую">Скрипт, который запускает аудиты и задачи из файлов с лимитом в долларах: 23 задания, 22 журнала прогонов</td></tr>
-<tr><td data-l="Инструмент"><b>Meshy AI</b></td><td data-l="Для чего я его использую">3D-модели героев, существ и боссов: пакетная генерация через API, риг и анимации</td></tr>
-<tr><td data-l="Инструмент"><b>Blender + Roblox Studio MCP</b></td><td data-l="Для чего я его использую">Сборка, риг и проверка моделей; тесты и сцены прямо в Studio; загрузка через Open Cloud</td></tr>
-<tr><td data-l="Инструмент"><b>Генерация изображений, видео и музыки</b></td><td data-l="Для чего я его использую">Обложки, иконки, баннеры, 13 рекламных роликов для TikTok, песня для трейлера</td></tr>
-</tbody></table></div>
 </div></section>
 
 <section id="ru-proof" class="band method"><div class="wrap">
@@ -1472,19 +1417,17 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
 <div class="scroll"><table class="stack">
 <thead><tr><th>Доказательство</th><th>Где</th><th>Что подтверждает</th></tr></thead>
 <tbody>
-<tr><td data-l="Доказательство">История git</td><td data-l="Где">ECSTASY (471), Zomboid Doctor (100)</td><td data-l="Что подтверждает">Ежедневный ход работы с датами; 45 коммитов сделаны от имени Claude</td></tr>
-<tr><td data-l="Доказательство">Правила для ИИ</td><td data-l="Где"><code>CLAUDE.md</code>, <code>AGENTS.md</code>, <code>GPT.md</code>, навык <code>ean-finding</code>, задания на ревью</td><td data-l="Что подтверждает">Мои правила для моделей и журнал того, что они делали</td></tr>
-<tr><td data-l="Доказательство">Ревью и аудиты</td><td data-l="Где">Ревью Codex (51 + 92 находки), 8 аудитов Mage Wars, реестр на 450+ записей, охота на баги (157)</td><td data-l="Что подтверждает">Каждый шаг ИИ проверялся, а не принимался вслепую</td></tr>
+<tr><td data-l="Доказательство">История git</td><td data-l="Где">ECSTASY (471), Zomboid Doctor (100)</td><td data-l="Что подтверждает">Ежедневный ход работы с датами</td></tr>
+<tr><td data-l="Доказательство">Ревью и аудиты</td><td data-l="Где">Два ревью кода (51 + 92 находки), 8 аудитов Mage Wars, реестр на 450+ записей, охота на баги (157)</td><td data-l="Что подтверждает">Каждое изменение проверялось до релиза, а не принималось вслепую</td></tr>
 <tr><td data-l="Доказательство">Тесты при вас</td><td data-l="Где"><code>npm test</code>: 612 тестов за 30 секунд; бенчмарк 30/30</td><td data-l="Что подтверждает">Качество можно проверить запуском, а не на слово</td></tr>
-<tr><td data-l="Доказательство">Счета за ИИ</td><td data-l="Где">Журналы пяти конвейеров Claude API: $84,21 с разбивкой по задачам</td><td data-l="Что подтверждает">Я управляю бюджетом моделей и знаю цену каждой задачи</td></tr>
 <tr><td data-l="Доказательство">Опубликованные игры</td><td data-l="Где"><a href="https://www.roblox.com/games/85986572372951">Mage Wars</a>, <a href="https://www.roblox.com/games/100600992202687">My Little Flower</a>, <a href="https://www.roblox.com/games/134959823888556">50 Storms</a></td><td data-l="Что подтверждает">Работающий продукт с историей версий в Roblox</td></tr>
 <tr><td data-l="Доказательство">Google Play</td><td data-l="Где"><a href="https://play.google.com/store/apps/details?id=de.donernacht.app">Döner Nacht</a></td><td data-l="Что подтверждает">Опубликованное Android-приложение с рекламой, согласием GDPR и покупками</td></tr>
 <tr><td data-l="Доказательство">Живые сервисы</td><td data-l="Где"><a href="https://ecstasyevrima.com">ecstasyevrima.com</a>, <a href="https://zomboid.ecstasyevrima.com">zomboid.ecstasyevrima.com</a></td><td data-l="Что подтверждает">Продакшн с оплатой, деплоем и мониторингом</td></tr>
-<tr><td data-l="Доказательство">Исходные ассеты</td><td data-l="Где">Модели Meshy (.glb, .fbx), файлы .blend, сборка для Google Play</td><td data-l="Что подтверждает">Конвейер от генерации до игры</td></tr>
+<tr><td data-l="Доказательство">Исходные ассеты</td><td data-l="Где">Модели Meshy (.glb, .fbx), файлы .blend, сборка для Google Play</td><td data-l="Что подтверждает">Арт-конвейер от модели до игры</td></tr>
 </tbody></table></div>
 </div></section>
 
-<footer id="ru-contact" class="band"><div class="wrap"><h2>Контакты</h2><p class="lead">Ищу работу технического продюсера разработки игр на ИИ: в студии с живыми играми и сервисами, в хостинге игровых серверов или в команде, которая строит разработку на ИИ-агентах. Рассматриваю и роли геймдизайнера. Пишите или звоните.</p><p class="contact"><span class="ci"><span>Телефон</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Почта</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Станислав · портфолио, декабрь 2026 · все проекты созданы с нуля в связке человек + ИИ</p></div></footer>
+<footer id="ru-contact" class="band"><div class="wrap"><h2>Контакты</h2><p class="lead">Ищу работу технического продюсера игр и игровых сервисов: в студии с живыми играми, в хостинге игровых серверов или в команде, которая разрабатывает с ИИ-агентами. Рассматриваю и роли геймдизайнера. Пишите или звоните.</p><p class="contact"><span class="ci"><span>Телефон</span><a href="tel:+4917683083831">+49 176 83083831</a></span> <span class="ci"><span>Почта</span><a href="mailto:stanislavtrambetskii@gmail.com">stanislavtrambetskii@gmail.com</a></span></p><p class="note">Станислав · портфолио, декабрь 2026</p></div></footer>
 </div>
 <script>
 {
@@ -1493,7 +1436,7 @@ PASS  save-needs-removed-mod   expected LOG_WORLD_DICTIONARY  got LOG_WORLD_DICT
     if (!langs.includes(l)) l = 'en';
     const r = document.documentElement;
     r.classList.remove('l-en', 'l-de', 'l-ru'); r.classList.add('l-' + l); r.lang = l;
-    document.title = {en: 'Stanislav, Technical Producer for AI-Driven Game Development', de: 'Stanislav, Technical Producer für KI-gestützte Spieleentwicklung', ru: 'Станислав, технический продюсер разработки игр на ИИ'}[l];
+    document.title = {en: 'Stanislav, Technical Producer for Games and Game Services', de: 'Stanislav, Technical Producer für Spiele und Spieledienste', ru: 'Станислав, технический продюсер игр и игровых сервисов'}[l];
     if (save) { try { localStorage.setItem('pf-lang', l); } catch (e) {} }
   };
   const fade = () => { for (const n of document.querySelectorAll('nav .links')) n.classList.toggle('fade', n.scrollLeft + n.clientWidth < n.scrollWidth - 2); };
